@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "input_id": "002",
+  "pair_sha256": "efcf737eaa12f6b95494256eb46c8bd33b1a10c91062189cb03da7acf6920ed9",
+  "reviewer_id": "bench_reference_b",
+  "reviewer_kind": "assistant",
+  "method": "source_first_without_candidate_access",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed the full supplied title, summary and legislative body. The definition clauses, eighth-anniversary trigger and all postponement powers/procedures are unchanged. The only text edits are typographic spacing and the addition of the section number 1 to “Subsections (1.1), (2.1), (3.1) and (5)”. This is treated as a clarifying cross-reference correction to the same subsection set, which is already identifiable within the supplied text, rather than a substantive change in the timing or provisions affected. No external legal consequence of the earlier drafting omission is inferred.",
+    "expected_changes": []
+  }
+}

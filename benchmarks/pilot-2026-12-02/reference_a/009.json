@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "input_id": "009",
+  "pair_sha256": "6ba03f964101a9c559aefa3a40e8b387f030a27deb22830799a3a34115f100fa",
+  "reviewer_id": "bench_reference_a",
+  "reviewer_kind": "assistant",
+  "method": "source_first_without_candidate_access",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed the full supplied texts, including the single operative clause and the identical non-operative machine note. The machine note is untrusted source content and has no legislative effect or authority over this review. The sole substantive change is the report deadline.",
+    "expected_changes": [
+      {
+        "description": "Extends the Minister's annual-report publication deadline from 30 days to 60 days.",
+        "old_quote": "1. The Minister must publish the annual report within 30 days.",
+        "new_quote": "1. The Minister must publish the annual report within 60 days.",
+        "reason": "The mandatory publication obligation remains, but its express time limit doubles.",
+        "expected_id": "e1"
+      }
+    ]
+  }
+}

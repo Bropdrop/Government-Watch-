@@ -60,28 +60,60 @@ _BUNDLE_SCOPE_NOTE = (
     "explicit omissions are recorded below. Accepted findings compare bill wording; "
     "they do not establish legal effects."
 )
+_DIRECTIONAL_CONTROLS = {
+    "\u061c": "ARABIC LETTER MARK", "\u200e": "LEFT-TO-RIGHT MARK", "\u200f": "RIGHT-TO-LEFT MARK",
+    "\u202a": "LEFT-TO-RIGHT EMBEDDING", "\u202b": "RIGHT-TO-LEFT EMBEDDING",
+    "\u202c": "POP DIRECTIONAL FORMATTING", "\u202d": "LEFT-TO-RIGHT OVERRIDE",
+    "\u202e": "RIGHT-TO-LEFT OVERRIDE", "\u2066": "LEFT-TO-RIGHT ISOLATE",
+    "\u2067": "RIGHT-TO-LEFT ISOLATE", "\u2068": "FIRST STRONG ISOLATE", "\u2069": "POP DIRECTIONAL ISOLATE",
+}
+_DISPLAY_NOTE = (
+    "Directional formatting controls are displayed as visible Unicode code-point labels. "
+    "Original quotation strings and offsets remain unchanged in report.json."
+)
 
 
 def _text(value: Any) -> str:
     return "" if value is None else str(value)
 
 
+def _visible_text(value: Any) -> str:
+    return "".join(f"⟦U+{ord(char):04X} {_DIRECTIONAL_CONTROLS[char]}⟧"
+                   if char in _DIRECTIONAL_CONTROLS else char for char in _text(value))
+
+
+def _has_directional_controls(value: Any) -> bool:
+    pending, seen = [value], set()
+    while pending:
+        item = pending.pop()
+        if isinstance(item, str) and any(char in _DIRECTIONAL_CONTROLS for char in item):
+            return True
+        if isinstance(item, (Mapping, list, tuple)) and id(item) not in seen:
+            seen.add(id(item))
+            if isinstance(item, Mapping):
+                pending.extend(item.keys())
+                pending.extend(item.values())
+            else:
+                pending.extend(item)
+    return False
+
+
 def _h(value: Any) -> str:
     # Literal CR is normalized by HTML parsers; a character reference preserves
     # it in quoted evidence, including CRLF text, after parsing.
-    return html.escape(_text(value), quote=True).replace("\r", "&#13;")
+    return html.escape(_visible_text(value), quote=True).replace("\r", "&#13;")
 
 
 def _md(value: Any) -> str:
     """Escape an untrusted value as one Markdown text line, not Markdown syntax."""
-    value = " ".join(_text(value).splitlines())
+    value = " ".join(_visible_text(value).splitlines())
     value = html.escape(value, quote=False)
     return re.sub(r"([\\`*_{}\[\]()#+.!|>~=-])", r"\\\1", value)
 
 
 def _fence(value: Any) -> str:
     """Keep exact evidence inside a fence that its contents cannot terminate."""
-    value = _text(value)
+    value = _visible_text(value)
     longest = max((len(match.group()) for match in re.finditer(r"`+", value)), default=0)
     fence = "`" * max(3, longest + 1)
     return f"{fence}text\n{value}\n{fence}"
@@ -90,6 +122,8 @@ def _fence(value: Any) -> str:
 def _safe_https(value: Any) -> str | None:
     """Allow ordinary absolute HTTPS URLs, with no credentials or parser ambiguity."""
     if not isinstance(value, str) or not value or "\\" in value:
+        return None
+    if any(char in _DIRECTIONAL_CONTROLS for char in value):
         return None
     if any(ord(char) <= 32 or ord(char) == 127 for char in value):
         return None
@@ -322,6 +356,8 @@ def render_html(report: Mapping[str, Any]) -> str:
     ]
     if pair.get("origin") == "synthetic":
         chunks.append('<p><strong>Illustrative fixture only.</strong> The text below is synthetic and does not describe an actual bill.</p>')
+    if _has_directional_controls(report):
+        chunks.append(f'<p class="audit-note">{_h(_DISPLAY_NOTE)}</p>')
     chunks.extend([
         '</div></header>',
         f'<section class="status {kind}" aria-labelledby="status-heading"><h2 id="status-heading">{status_title}</h2><p>{status_detail}</p></section>',
@@ -421,6 +457,8 @@ def render_markdown(report: Mapping[str, Any]) -> str:
     ]
     if pair.get("origin") == "synthetic":
         lines.extend(["**Illustrative fixture only.** The text below is synthetic and does not describe an actual bill.", ""])
+    if _has_directional_controls(report):
+        lines.extend([_DISPLAY_NOTE, ""])
     lines.extend([f"## {status_title}", "", status_detail, "", "| Review count | Total |", "| --- | ---: |"])
     for key, label in (("proposed", "Proposed candidates"), ("approved", "Accepted by checks"), ("rejected", "Held or rejected"), ("unreviewed", "Unreviewed candidates")):
         lines.append(f"| {label} | {_number(counts.get(key))} |")

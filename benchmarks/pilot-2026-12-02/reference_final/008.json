@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "input_id": "008",
+  "pair_sha256": "b30f3d55b6d147b840dad64cc0638b5a5cae6c8c830919e0608f5e7b22db6f1f",
+  "reviewer_id": "bench_reference_consensus",
+  "reviewer_kind": "assistant",
+  "method": "source_first_reference_adjudication_before_candidates",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed all three supplied synthetic clauses and matched their operative wording across versions. Only numbering and order change. Annual publication, warrant-only dwelling entry and seven-year record retention retain the same wording; no altered cross-reference or dependency appears in the supplied scope. This is an assistant-authored source inventory, not human or legal validation.",
+    "expected_changes": []
+  },
+  "adjudication": {
+    "reference_a_sha256": "3377fe0916519c290b606a9e29b2183accbe9425b9b6f7d0bc8d11f416a4dc1c",
+    "reference_b_sha256": "95bb205db96c3defc5be8c7f81f3d32c73ba430c06052095d33ef83bd9cd2300",
+    "decisions": [
+      {
+        "topic": "Renumbering and reordering",
+        "resolution": "Both references count zero changes. Retain that result because each old clause has an unchanged operative counterpart in the new text. Do not treat movement as deletion plus addition.",
+        "source_basis": "Old clause 1 corresponds to new clause 6, old clause 2 to new clause 7, and old clause 3 to new clause 8. The new display order is 8, 6, 7. The retained sentences contain no clause-number references or order-dependent conditions."
+      }
+    ]
+  }
+}

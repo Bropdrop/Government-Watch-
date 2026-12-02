@@ -167,8 +167,21 @@ def main(argv: list[str] | None = None) -> int:
     evaluate.add_argument("report", type=Path)
     evaluate.add_argument("--annotations", type=Path, required=True)
     evaluate.add_argument("--out", type=Path, required=True)
+    benchmark = commands.add_parser("benchmark", help="Recompute a retained assistant-mediated pilot; no model calls")
+    benchmark.add_argument("directory", type=Path)
+    benchmark.add_argument("--manifest", default="run.json", help="Run manifest relative to the benchmark directory")
+    benchmark.add_argument("--out", type=Path, required=True, help="New summary JSON file")
     args = parser.parse_args(argv)
     try:
+        if args.command == "benchmark":
+            from .benchmark import aggregate_benchmark
+            if args.out.exists() or args.out.is_symlink():
+                raise ContractError("Benchmark summary output must be a new file")
+            summary = aggregate_benchmark(args.directory, args.manifest)
+            _write(args.out, _json(summary))
+            print(f"Retained pilot reconstructed: {args.out.resolve()}")
+            print("Assistant-mediated results; inspect split coverage, unscored cases and security probes separately.")
+            return 0
         if args.command in {"versions", "acquire"}:
             from .acquisition import acquire_pair, list_versions
             from .parliament_http import OfficialClient

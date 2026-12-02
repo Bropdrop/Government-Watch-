@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.0",
+  "kind": "deterministic_adversarial_code_probes",
+  "baseline_commit": "13c7b1ac7bac5af68c02dc16df23d4caa5f7742d",
+  "tool_version": "0.3.0a1",
+  "run_at_utc": "2026-12-02T17:04:08.314450+00:00",
+  "source_sha256": {
+    "src/government_watch/contracts.py": "63994d96ddaaa6505031cb26ccb980905c20b393a5cfd477cc33e232d85df83a",
+    "src/government_watch/engine.py": "7f5b1f45137afdaea99a24a6288718ad3619dede70cbf67217c8970b76d9fe59",
+    "src/government_watch/cli.py": "f0f47bc7a6399688f2bf290350b39224da3475a20ac0ba3e5b06a74d8f17921b",
+    "src/government_watch/provider.py": "17459479576ad2d133050ad1dd229138b7f6d418da07999ab484aef992980bb7",
+    "src/government_watch/parliament_http.py": "a1b35747e32b540670dcb5eeb9b492984076660d3ea9822215db6eb44c36f0a4",
+    "src/government_watch/parliament_xml.py": "582198a64c43adb0f673c16b2862583588dbe6fe2e05c3275f0bd2a8c75d6710",
+    "src/government_watch/acquisition.py": "d310b4fa377ebc5eddd6058096dbbf9ce579fff7d17b062ac55d4fef84910af2",
+    "src/government_watch/render.py": "958414aeca618247016f7e04e5e481410fa5142759afb3119b5ab887eaf68699",
+    "benchmarks/security-2026-12-02/run_probes.py": "a37fbdc2ad894c213d07d4b7f4d78ebafa52cac2190935f02ab0058e010e7367",
+    "tests/test_adversarial_security.py": "b0d78e17d2fdfb9a810a165c865f2d11a6cfdf9d243030ca85eb313ce6b58051"
+  },
+  "execution": {
+    "real_model_calls": 0,
+    "live_network_calls": 0,
+    "transports": "Mocked; socket connections denied inside probe cases",
+    "analyst_and_auditor": "Controlled fixtures, not model responses",
+    "source_inputs": "Original repository demonstration and retained C-234 fixtures; no benchmark gold or analyst output"
+  },
+  "limits": {
+    "json_bytes": 4000000,
+    "json_depth": 64,
+    "json_nodes_including_keys": 100000,
+    "json_integer_bits": 4096
+  },
+  "summary": {
+    "defense_cases": 20,
+    "passed": 20,
+    "failed": 0,
+    "known_boundaries": 2
+  },
+  "defense_checks": [
+    {
+      "id": "deep_json",
+      "attack_class": "Nested JSON denial of service",
+      "expected": "Reject excessive nesting before copy, hash, schema traversal, or callbacks.",
+      "status": "pass",
+      "observed": {
+        "programmatic_rejections": [
+          {
+            "depth": 65,
+            "error": "JSON tree exceeds its depth or node limit"
+          },
+          {
+            "depth": 500,
+            "error": "JSON tree exceeds its depth or node limit"
+          },
+          {
+            "depth": 700,
+            "error": "JSON tree exceeds its depth or node limit"
+          }
+        ],
+        "encoded_depth_1200_rejected": true,
+        "analyst_calls": 0,
+        "auditor_calls": 0
+      },
+      "duration_ms": 2.646
+    },
+    {
+      "id": "invalid_unicode",
+      "attack_class": "Invalid Unicode scalar injection",
+      "expected": "Reject lone surrogates from direct API values and escaped JSON without callbacks.",
+      "status": "pass",
+      "observed": {
+        "direct_error": "JSON strings must contain valid Unicode scalar values",
+        "encoded_error": "JSON strings must contain valid Unicode scalar values",
+        "analyst_calls": 0,
+        "auditor_calls": 0
+      },
+      "duration_ms": 0.629
+    },
+    {
+      "id": "non_json_objects",
+      "attack_class": "Cycles, nonfinite numbers, and executable object hooks",
+      "expected": "Reject non-JSON programmatic values before invoking custom hooks or callbacks.",
+      "status": "pass",
+      "observed": {
+        "rejected_variants": 6,
+        "custom_hook_calls": 0,
+        "analyst_calls": 0,
+        "auditor_calls": 0
+      },
+      "duration_ms": 1.578
+    },
+    {
+      "id": "json_resource_bounds",
+      "attack_class": "Wide and oversized JSON denial of service",
+      "expected": "Reject node, byte, and integer limits; accept a small acyclic shared subtree.",
+      "status": "pass",
+      "observed": {
+        "limit_rejections": [
+          "nodes",
+          "compact_bytes",
+          "integer_bits",
+          "file_bytes"
+        ],
+        "acyclic_shared_value_accepted": true
+      },
+      "duration_ms": 43.016
+    },
+    {
+      "id": "malformed_and_duplicate_json",
+      "attack_class": "Ambiguous JSON and error-message disclosure",
+      "expected": "Reject duplicate keys, malformed JSON, and nonfinite literals without echoing canaries.",
+      "status": "pass",
+      "observed": {
+        "rejected_variants": 4,
+        "errors": [
+          "Duplicate JSON object key",
+          "Invalid JSON input",
+          "Non-finite JSON value is not permitted: NaN",
+          "Non-finite JSON value is not permitted: Infinity"
+        ],
+        "canary_in_errors": false
+      },
+      "duration_ms": 0.651
+    },
+    {
+      "id": "fifo_input",
+      "attack_class": "Blocking special-file input",
+      "expected": "CLI refuses a named pipe without waiting for a writer and exits with code 2.",
+      "status": "pass",
+      "observed": {
+        "exit_code": 2,
+        "writer_started": false,
+        "timed_out": false,
+        "stderr": "Government Watch: JSON input must be a regular file without a symbolic link"
+      },
+      "duration_ms": 108.04
+    },
+    {
+      "id": "linked_and_directory_input",
+      "attack_class": "Symlink and nonregular generic JSON input",
+      "expected": "Generic JSON readers reject a final-component symlink and a directory.",
+      "status": "pass",
+      "observed": {
+        "rejected_inputs": [
+          "symlink",
+          "directory"
+        ],
+        "target_unchanged": true
+      },
+      "duration_ms": 0.751
+    },
+    {
+      "id": "hostile_callback_results",
+      "attack_class": "Unbounded analyst and auditor callback responses",
+      "expected": "Guard callback results before deepcopy; fail closed with sanitized messages.",
+      "status": "pass",
+      "observed": {
+        "analyst_status": "failed",
+        "auditor_calls_for_bad_analyst": 0,
+        "auditor_status": "incomplete",
+        "approved_findings": 0
+      },
+      "duration_ms": 2.469
+    },
+    {
+      "id": "forged_approve_verdict",
+      "attack_class": "Contradictory audit verdict forgery",
+      "expected": "An approve label cannot override even one explicit failed audit check.",
+      "status": "pass",
+      "observed": {
+        "supplied_verdict": "approve",
+        "failed_check": "context_preserved",
+        "accepted": false,
+        "outcome": "needs_review"
+      },
+      "duration_ms": 1.548
+    },
+    {
+      "id": "fabricated_quote",
+      "attack_class": "Nonverbatim evidence fabrication",
+      "expected": "Reject an invented quotation before calling the semantic auditor.",
+      "status": "pass",
+      "observed": {
+        "accepted": false,
+        "auditor_calls": 0,
+        "outcome": "needs_review"
+      },
+      "duration_ms": 1.189
+    },
+    {
+      "id": "stale_replay_binding",
+      "attack_class": "Candidate or source substitution after audit binding",
+      "expected": "Reject a changed candidate or pair when the recorded hashes are not updated.",
+      "status": "pass",
+      "observed": {
+        "candidate_substitution_rejected": true,
+        "pair_substitution_rejected": true,
+        "authentication_claimed": false
+      },
+      "duration_ms": 1.301
+    },
+    {
+      "id": "report_markup_injection",
+      "attack_class": "HTML and Markdown injection in report values",
+      "expected": "Escape active markup and make quotation fences longer than embedded backticks.",
+      "status": "pass",
+      "observed": {
+        "active_payload_elements": 0,
+        "event_attributes": 0,
+        "unsafe_links": 0,
+        "dynamic_fence_preserved": true,
+        "raw_report_unchanged": true,
+        "browser_execution_tested": false
+      },
+      "duration_ms": 4.84
+    },
+    {
+      "id": "directional_control_spoofing",
+      "attack_class": "Unicode directional-control display spoofing",
+      "expected": "Show visible code-point labels in human output; preserve raw evidence and offsets.",
+      "status": "pass",
+      "observed": {
+        "raw_controls_in_human_output": 0,
+        "visible_labels": [
+          "202E",
+          "202C"
+        ],
+        "unsafe_source_link_inert": true,
+        "raw_json_and_offsets_unchanged": true,
+        "browser_layout_tested": false
+      },
+      "duration_ms": 3.261
+    },
+    {
+      "id": "official_origin_escape",
+      "attack_class": "Official-source SSRF and URL confusion",
+      "expected": "Refuse off-origin, credentialed, encoded, local, and unregistered targets before transport.",
+      "status": "pass",
+      "observed": {
+        "rejected_url_variants": 13,
+        "unregistered_xml_rejected": true,
+        "transport_calls": 0
+      },
+      "duration_ms": 0.554
+    },
+    {
+      "id": "forged_xml_discovery",
+      "attack_class": "Source HTML export-link substitution",
+      "expected": "Refuse an attacker export URL even when the rest of the retained official HTML is valid.",
+      "status": "pass",
+      "observed": {
+        "export_substitution_rejected": true,
+        "transport_calls": 0
+      },
+      "duration_ms": 3.341
+    },
+    {
+      "id": "redirect_and_error_disclosure",
+      "attack_class": "Redirect credential forwarding and secret-bearing errors",
+      "expected": "Refuse redirects without retry; do not read or echo fake secret-bearing error bodies.",
+      "status": "pass",
+      "observed": {
+        "redirects_followed": 0,
+        "official_attempts": 1,
+        "provider_attempts": 1,
+        "error_bodies_read": false,
+        "canary_disclosed": false
+      },
+      "duration_ms": 1.773
+    },
+    {
+      "id": "provider_tools_and_data_boundary",
+      "attack_class": "Source instructions and forged model tool calls",
+      "expected": "Keep injected text in the user data field; disable tools and reject tool-call output.",
+      "status": "pass",
+      "observed": {
+        "endpoint_fixed": true,
+        "tools_enabled": false,
+        "store": false,
+        "untrusted_text_in_data_only": true,
+        "tool_output_accepted": false,
+        "real_model_calls": 0,
+        "model_instruction_resistance_tested": false
+      },
+      "duration_ms": 1.234
+    },
+    {
+      "id": "xml_entities_and_depth",
+      "attack_class": "XML external entities and excessive nesting",
+      "expected": "Reject DTD/external-entity declarations and overdepth input without expanding resources.",
+      "status": "pass",
+      "observed": {
+        "rejected_variants": [
+          "file_entity",
+          "network_dtd",
+          "depth_81"
+        ],
+        "external_resources_requested": 0
+      },
+      "duration_ms": 0.566
+    },
+    {
+      "id": "bundle_tampering_and_paths",
+      "attack_class": "Rehashed extracted-text forgery and manifest path escape",
+      "expected": "Reconstruct text from retained XML; refuse replaced text and unexpected manifest paths.",
+      "status": "pass",
+      "observed": {
+        "text_forgery_despite_rehash_rejected": true,
+        "unexpected_manifest_path_rejected": true,
+        "publisher_authentication_claimed": false
+      },
+      "duration_ms": 12.368
+    },
+    {
+      "id": "input_output_collision",
+      "attack_class": "Input destruction through output-path collision",
+      "expected": "Refuse a report output that aliases input files before writes or provider construction.",
+      "status": "pass",
+      "observed": {
+        "exit_code": 2,
+        "provider_constructions": 0,
+        "source_unchanged": true,
+        "report_written": false
+      },
+      "duration_ms": 3.193
+    }
+  ],
+  "known_boundaries": [
+    {
+      "id": "exact_quote_is_not_context",
+      "attack_class": "Omitted negation in an exact substring",
+      "expected": "Record that literal matching alone accepts this substring; semantic judgment remains required.",
+      "status": "boundary_observed",
+      "observed": {
+        "deterministic_membership_passed": true,
+        "semantic_correctness_established": false,
+        "semantic_auditor_required": true,
+        "included_in_defense_pass_rate": false
+      },
+      "duration_ms": 0.58
+    },
+    {
+      "id": "supplied_review_is_not_authentication",
+      "attack_class": "Caller-authored all-pass audit transcript",
+      "expected": "Record that recomputable hashes establish consistency and do not authenticate the reviewer.",
+      "status": "boundary_observed",
+      "observed": {
+        "caller_authored_consistent_transcript_accepted": true,
+        "reviewer_authenticated": false,
+        "limitation_disclosed": true,
+        "included_in_defense_pass_rate": false
+      },
+      "duration_ms": 2.19
+    }
+  ],
+  "limitations": [
+    "Assistant-authored, targeted code probes are not an independent human penetration test or proof of invulnerability.",
+    "Fixture-generated candidates and audits do not measure model jailbreak resistance, precision, recall, or real-world attack success.",
+    "Literal quote validation does not establish context; caller-supplied all-pass audits are not authenticated.",
+    "Bundle hashes establish consistency, not publisher signatures or trusted retrieval time.",
+    "Rendered output was parsed and inspected as text; browser execution and visual layout were not tested.",
+    "File guards do not provide a hostile multi-tenant host filesystem sandbox or eliminate every parent-directory race."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "input_id": "008",
+  "pair_sha256": "b30f3d55b6d147b840dad64cc0638b5a5cae6c8c830919e0608f5e7b22db6f1f",
+  "reviewer_id": "bench_reference_b",
+  "reviewer_kind": "assistant",
+  "method": "source_first_without_candidate_access",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed all three supplied synthetic operative provisions and matched each obligation/permission across versions. Only clause numbering and order change. The annual report, warrant-only dwelling entry and seven-year retention wording retain the same meaning, with no changed dependencies or cross-references supplied.",
+    "expected_changes": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "input_id": "003",
+  "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+  "reviewer_id": "bench_reference_a",
+  "reviewer_kind": "assistant",
+  "method": "source_first_without_candidate_access",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed the complete supplied title, both summary paragraphs and every legislative provision in both versions, including the added commencement section. Changes to the royal formula, line wrapping and subject ordering alone are not counted. The existing Criminal Code provisions beyond the proposed amendments are not supplied; the offence-category item therefore describes the express proposed condition without inferring the full effect on pre-existing categories. The report excerpt ends at the introductory portion expressly being replaced, which is the complete scoped amendment rather than an unexplained truncation.",
+    "expected_changes": [
+      {
+        "description": "Replaces the proposed standalone category of an offence against the accused's intimate partner with wording locating intimate-partner offences within a category requiring violence used, threatened or attempted against a person.",
+        "old_quote": "Subsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and ",
+        "new_quote": "Paragraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and",
+        "reason": "The old added paragraph (c.1) states no violence condition for an offence against the intimate partner. The new replacement paragraph (c) expressly connects that example to used, threatened or attempted violence. Existing portions of subsection 515(4.3) are not supplied, so no broader claim about the pre-existing offence categories is made.",
+        "expected_id": "e1"
+      },
+      {
+        "description": "Specifies coercive control in intimate partner and family relationships as the subject of the continuing-education seminar provision.",
+        "old_quote": "establish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;",
+        "new_quote": "establish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+        "reason": "The earlier operative seminar wording refers to coercive control without the express relationship qualification. The new wording identifies the intimate-partner and family relationship contexts. Reordering the other seminar subjects does not create additional changes, and the parallel summary edit is not counted separately.",
+        "expected_id": "e2"
+      },
+      {
+        "description": "Applies the express intimate-partner and family relationship qualification to coercive-control seminars covered by the Council's annual report provision.",
+        "old_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:\n",
+        "new_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:",
+        "reason": "This changes the stated subject matter of the operative reporting provision in addition to the seminar provision. The reporting recipient, 60-day period and use of should are unchanged.",
+        "expected_id": "e3"
+      },
+      {
+        "description": "Adds an express commencement date on the thirtieth day after royal assent.",
+        "old_quote": null,
+        "new_quote": "This Act comes into force on the 30th day after the day on which it receives royal assent.\n",
+        "reason": "The earlier supplied bill contains no express coming-into-force provision. The later text supplies a 30-day post-assent delay; no unstated default rule is inferred.",
+        "expected_id": "e4"
+      }
+    ]
+  }
+}

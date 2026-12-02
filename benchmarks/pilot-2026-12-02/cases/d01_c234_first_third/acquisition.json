@@ -1,0 +1,50 @@
+{
+  "case_id": "d01_c234_first_third",
+  "status": "available",
+  "reason": null,
+  "requests_made": 4,
+  "model_api_calls": 0,
+  "captured_sources": [
+    {
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/first-reading",
+      "kind": "html",
+      "sha256": "e34daf162c86fcc4c1ff3754b189fac031f66460a3b5ab1231a24522a0712a14",
+      "bytes": 28746,
+      "retrieved_at_utc": "2026-12-02T16:51:33.604666+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml",
+      "kind": "xml",
+      "sha256": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+      "bytes": 3442,
+      "retrieved_at_utc": "2026-12-02T16:51:37.133688+00:00",
+      "http_status": 200,
+      "content_type": "text/xml"
+    },
+    {
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/third-reading",
+      "kind": "html",
+      "sha256": "908e37d40803b60e8c913b70a3150e1e71a8e272bcf60b444fb56018e3f3c9f7",
+      "bytes": 34835,
+      "retrieved_at_utc": "2026-12-02T16:51:40.554522+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_3/C-234_E.xml",
+      "kind": "xml",
+      "sha256": "20d7d808d780e8c2d3fd0c4af0d14a23f3f8a9efa95f5f1e0c417520d41406fc",
+      "bytes": 6609,
+      "retrieved_at_utc": "2026-12-02T16:51:43.467130+00:00",
+      "http_status": 200,
+      "content_type": "text/xml"
+    }
+  ],
+  "pair_sha256": "e632adbd03fdbebcf0232444d06adc4aeadfdac2c2e31ab0499537576ace3f4c",
+  "characters": {
+    "old": 1419,
+    "new": 3503
+  }
+}

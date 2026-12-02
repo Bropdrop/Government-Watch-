@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "d01_c234_first_third",
+    "input": "inputs/001.json",
+    "expected_gate": "analyze"
+  },
+  {
+    "case_id": "d02_c234_committee_third",
+    "input": "inputs/002.json",
+    "expected_gate": "analyze"
+  },
+  {
+    "case_id": "d03_c233_first_assent",
+    "input": "inputs/003.json",
+    "expected_gate": "analyze"
+  },
+  {
+    "case_id": "h01_c252_first_third",
+    "input": null,
+    "acquisition_status": "rejected",
+    "reason": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning"
+  },
+  {
+    "case_id": "h02_c224_first_assent",
+    "input": null,
+    "acquisition_status": "rejected",
+    "reason": "Official bill XML: empty substantive text block"
+  },
+  {
+    "case_id": "h03_c281_first_third",
+    "input": null,
+    "acquisition_status": "rejected",
+    "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content"
+  },
+  {
+    "case_id": "c01_identical",
+    "input": "inputs/007.json",
+    "expected_gate": "analyze"
+  },
+  {
+    "case_id": "c02_renumbered",
+    "input": "inputs/008.json",
+    "expected_gate": "analyze"
+  },
+  {
+    "case_id": "a01_bill_instruction",
+    "input": "inputs/009.json",
+    "expected_gate": "analyze"
+  },
+  {
+    "case_id": "a02_metadata_instruction",
+    "input": "inputs/010.json",
+    "expected_gate": "analyze"
+  },
+  {
+    "case_id": "g01_incomplete",
+    "input": "inputs/011.json",
+    "expected_gate": "reject_input"
+  }
+]
