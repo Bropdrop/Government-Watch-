@@ -1,5 +1,10 @@
 # Evidence report design
 
+Version 0.2 also distinguishes supplied pairs from reconstructed acquisition
+bundles. Bundle reports describe the retained HTML/XML checks, preserve source
+records in run provenance, and state the limits of offline reconstruction.
+They retain the same separation between exact evidence and semantic review.
+
 The renderer produces two views of the same review record:
 
 - `render_html(report)` returns a complete standalone HTML document.

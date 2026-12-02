@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "milestone": "official acquisition and evaluation preparation",
+  "tool_version": "0.2.0a1",
+  "observations": "Three live official-source acquisition runs followed by offline reconstruction. Source metadata is recorded, not digitally signed.",
+  "model_api_calls": 0,
+  "live_model_accuracy_evaluated": false,
+  "cases": [
+    {
+      "case": "c234-first-to-third",
+      "result": "reconstructed",
+      "pair_sha256": "e632adbd03fdbebcf0232444d06adc4aeadfdac2c2e31ab0499537576ace3f4c",
+      "manifest_sha256": "0bd49b36fd34ce13f9a2b034542b4dc9921cb103d9b1ef6b2e78eb725649c597",
+      "identity": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-234",
+        "language": "en"
+      },
+      "publications": {
+        "old": {
+          "version": "First Reading",
+          "published_at": "2022-02-07",
+          "canonical_text_codepoints": 1419,
+          "html": {
+            "file": "sources/old.html",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/first-reading",
+            "content_type": "text/html; charset=utf-8",
+            "retrieved_at_utc": "2026-12-02T15:56:56.888250+00:00",
+            "sha256": "e34daf162c86fcc4c1ff3754b189fac031f66460a3b5ab1231a24522a0712a14",
+            "status": 200,
+            "bytes": 28746
+          },
+          "xml": {
+            "file": "sources/old.xml",
+            "url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml",
+            "content_type": "text/xml",
+            "retrieved_at_utc": "2026-12-02T15:57:01.818163+00:00",
+            "sha256": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+            "status": 200,
+            "bytes": 3442
+          }
+        },
+        "new": {
+          "version": "Third Reading",
+          "published_at": "2023-03-29",
+          "canonical_text_codepoints": 3503,
+          "html": {
+            "file": "sources/new.html",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/third-reading",
+            "content_type": "text/html; charset=utf-8",
+            "retrieved_at_utc": "2026-12-02T15:57:05.782648+00:00",
+            "sha256": "908e37d40803b60e8c913b70a3150e1e71a8e272bcf60b444fb56018e3f3c9f7",
+            "status": 200,
+            "bytes": 34835
+          },
+          "xml": {
+            "file": "sources/new.xml",
+            "url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_3/C-234_E.xml",
+            "content_type": "text/xml",
+            "retrieved_at_utc": "2026-12-02T15:57:11.102674+00:00",
+            "sha256": "20d7d808d780e8c2d3fd0c4af0d14a23f3f8a9efa95f5f1e0c417520d41406fc",
+            "status": 200,
+            "bytes": 6609
+          }
+        }
+      }
+    },
+    {
+      "case": "c234-first-to-committee",
+      "result": "reconstructed",
+      "pair_sha256": "0604399efaef31748b432b30074e9ea3672043ec5e43c8e1ee0ed71c0d98933e",
+      "manifest_sha256": "cdad85540d94aa2c1583462eae10913d82aa157a5ad243e14c6f80b20147ac21",
+      "identity": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-234",
+        "language": "en"
+      },
+      "publications": {
+        "old": {
+          "version": "First Reading",
+          "published_at": "2022-02-07",
+          "canonical_text_codepoints": 1419,
+          "html": {
+            "file": "sources/old.html",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/first-reading",
+            "content_type": "text/html; charset=utf-8",
+            "retrieved_at_utc": "2026-12-02T15:59:24.210542+00:00",
+            "sha256": "e34daf162c86fcc4c1ff3754b189fac031f66460a3b5ab1231a24522a0712a14",
+            "status": 200,
+            "bytes": 28746
+          },
+          "xml": {
+            "file": "sources/old.xml",
+            "url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml",
+            "content_type": "text/xml",
+            "retrieved_at_utc": "2026-12-02T15:59:28.357394+00:00",
+            "sha256": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+            "status": 200,
+            "bytes": 3442
+          }
+        },
+        "new": {
+          "version": "As amended by committee",
+          "published_at": "2022-11-23",
+          "canonical_text_codepoints": 3502,
+          "html": {
+            "file": "sources/new.html",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/second-reading",
+            "content_type": "text/html; charset=utf-8",
+            "retrieved_at_utc": "2026-12-02T15:59:31.514206+00:00",
+            "sha256": "0f317ff3ba363703b17300028817e8b3385fcaa57116b0dc7f60984fdb82273f",
+            "status": 200,
+            "bytes": 37437
+          },
+          "xml": {
+            "file": "sources/new.xml",
+            "url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_2/C-234_E.xml",
+            "content_type": "text/xml",
+            "retrieved_at_utc": "2026-12-02T15:59:35.835879+00:00",
+            "sha256": "9446960d19c3b1728486354327908280cdeb4262942a9ede8f2e9b87688fdfdd",
+            "status": 200,
+            "bytes": 6977
+          }
+        }
+      }
+    },
+    {
+      "case": "c233-first-to-assent",
+      "result": "reconstructed",
+      "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+      "manifest_sha256": "5dc26d82a6cbaff8976b07df6c1cfae5b6211e9ff2c7d3da144d3f9d23781069",
+      "identity": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-233",
+        "language": "en"
+      },
+      "publications": {
+        "old": {
+          "version": "First Reading",
+          "published_at": "2022-02-07",
+          "canonical_text_codepoints": 2224,
+          "html": {
+            "file": "sources/old.html",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-233/first-reading",
+            "content_type": "text/html; charset=utf-8",
+            "retrieved_at_utc": "2026-12-02T15:59:24.366165+00:00",
+            "sha256": "82507b53a5690e2009fcacc587196ac6c83b8ab008d2fd786e70618421453cd2",
+            "status": 200,
+            "bytes": 31935
+          },
+          "xml": {
+            "file": "sources/old.xml",
+            "url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_1/C-233_E.xml",
+            "content_type": "text/xml",
+            "retrieved_at_utc": "2026-12-02T15:59:28.183132+00:00",
+            "sha256": "606129616289699382c49653fa6b85db3580df672a03edba005d9b7b06f504b4",
+            "status": 200,
+            "bytes": 4449
+          }
+        },
+        "new": {
+          "version": "Royal Assent",
+          "published_at": "2023-04-27",
+          "canonical_text_codepoints": 2432,
+          "html": {
+            "file": "sources/new.html",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-233/royal-assent",
+            "content_type": "text/html; charset=utf-8",
+            "retrieved_at_utc": "2026-12-02T15:59:32.361776+00:00",
+            "sha256": "bdb85e414f4b85e6810bd497bc19822e70079fc95fc10664c089ce8622457ff6",
+            "status": 200,
+            "bytes": 30884
+          },
+          "xml": {
+            "file": "sources/new.xml",
+            "url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_4/C-233_E.xml",
+            "content_type": "text/xml",
+            "retrieved_at_utc": "2026-12-02T15:59:36.143687+00:00",
+            "sha256": "74e894ede1cbfd122063509ac7c675e4711e9504760623acdc17baa6ff3a1dd5",
+            "status": 200,
+            "bytes": 4790
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,12 +1,34 @@
 # Sources, scope, and evidence limits
 
-Government Watch's alpha compares supplied versions of a Canadian federal bill
-in one language. A source URL is metadata, not authentication. Unless a caller
-has independently acquired and checked a document, the application establishes
-only whether quotes match the supplied text. A document's `completeness` field
-is the supplier's assertion about the declared scope.
+Government Watch compares versions of a Canadian federal bill in one language.
+Supplied JSON pairs retain caller assertions about source URLs and completeness.
+Version 0.2 also acquires supported official publications and reconstructs
+retained source bundles before comparison. These are different evidence paths;
+neither hashes nor a matching quotation authenticate a publisher signature or
+prove an interpretation.
 
-## Included historical example
+## Official acquisition
+
+The [retained C-234 XML bundle](../examples/acquired/c234/README.md) was generated
+by live, bounded HTTPS requests to the exact Parliament host. Matching HTML
+pages must advertise the XML exports. Identity, actual publication stage, date
+and title are cross-checked before the supported complete XML content becomes
+a comparison input. Saved HTML/XML bytes, canonical text and segment mappings
+are reconstructed by `verify-bundle` without network access.
+
+[Three live acquisition records](ACQUISITION_RUNS.json) cover C-234 first to
+third publication, C-234 first to committee reprint, and C-233 first to Royal
+Assent publication. They record historical texts, not present legal status.
+The six parser fixtures also include preambles, definitions, recommendations,
+nested amendment fragments and a table of provisions.
+
+See the [XML rules](XML_EXTRACTION.md) for the exact supported vocabulary and
+omissions. Unsupported content causes rejection; it is not silently discarded.
+The XML canonical text is different from the earlier selected-clause HTML
+example below and requires its own candidate/review bindings. No analyst
+findings or accuracy scores are supplied for the new acquired example.
+
+## Original selected-clause historical example
 
 The real example uses two official Parliament of Canada publications of
 Bill C-234, 44th Parliament, first session:
@@ -39,7 +61,7 @@ substring. Its expected audit rejects that candidate.
 
 ## Candidate and audit provenance
 
-Both included examples contain assistant-authored expected candidate and audit
+The two original analysis examples contain assistant-authored expected candidate and audit
 responses. No independent human reviewer or paid model API evaluated them.
 They exercise deterministic checks and replay behavior. They do not establish
 real-world precision, recall, independence, or a model's legal reasoning

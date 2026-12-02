@@ -2,6 +2,12 @@
 
 Started December 2, 2026. Baseline: `25a6309810bfc7b7349767b7262e312646a02aa6`.
 
+Implementation checkpoint: `faa0d10806e046b9979a627d08455df2f072d2e5`.
+Local validation: 170 tests pass; three live official-source acquisitions
+reconstruct offline. The complete C-234 first/third bundle is retained in the
+repository. See [validation](VALIDATION.md) and [run records](ACQUISITION_RUNS.json).
+Review annotations remain unscored until completed; no model calls were made.
+
 ## Acceptance criteria
 
 1. List available publication versions for an explicitly identified Canadian
