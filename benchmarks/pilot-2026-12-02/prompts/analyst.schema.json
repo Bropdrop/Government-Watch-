@@ -1,0 +1,134 @@
+{
+  "type": "object",
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "finding_id": {
+            "type": "string"
+          },
+          "change_type": {
+            "type": "string",
+            "enum": [
+              "addition",
+              "deletion",
+              "rewording"
+            ]
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "scope_and_definitions",
+              "rights_duties_and_permissions",
+              "eligibility_and_benefits",
+              "taxes_fees_and_funding",
+              "enforcement_and_penalties",
+              "government_powers",
+              "oversight_appeals_and_review",
+              "privacy_and_disclosure",
+              "commencement_and_transition",
+              "other_substantive_change"
+            ]
+          },
+          "review_priority": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "headline": {
+            "type": "string"
+          },
+          "old_quote": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "new_quote": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "old_clause": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "new_clause": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "what_changed": {
+            "type": "string"
+          },
+          "why_it_may_matter": {
+            "type": "string"
+          },
+          "context_quotes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "side": {
+                  "type": "string",
+                  "enum": [
+                    "old",
+                    "new"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "role": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "side",
+                "quote",
+                "role"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "finding_id",
+          "change_type",
+          "category",
+          "review_priority",
+          "headline",
+          "old_quote",
+          "new_quote",
+          "old_clause",
+          "new_clause",
+          "what_changed",
+          "why_it_may_matter",
+          "context_quotes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "coverage_complete": {
+      "type": "boolean"
+    },
+    "candidate_limit_reached": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "findings",
+    "coverage_complete",
+    "candidate_limit_reached"
+  ],
+  "additionalProperties": false
+}

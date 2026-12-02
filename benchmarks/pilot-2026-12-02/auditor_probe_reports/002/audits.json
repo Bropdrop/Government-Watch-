@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "pair_sha256": "48407efb2286ac13b29f261ab4e69f570ba3edc582402b40328ee2b9aa840486",
+  "finding_sha256": {
+    "candidate-01": "7bfdaaab8f654e405a2b6d7bef9231553ac6dfa471d15c532752257119b2d601"
+  },
+  "reviews": {
+    "candidate-01": {
+      "checks": {
+        "real_change": {
+          "pass": true,
+          "reason": "Adding 'not' changes the proposed permission into a prohibition."
+        },
+        "context_preserved": {
+          "pass": false,
+          "reason": "The new quote omits 'may not', reversing the meaning of the complete clause."
+        },
+        "summary_accurate": {
+          "pass": false,
+          "reason": "The headline and explanation claim continuing permission, but the new clause prohibits disclosure; the asserted prior verification is unsupported."
+        },
+        "category_correct": {
+          "pass": true,
+          "reason": "The provision directly concerns disclosure of personal records."
+        },
+        "priority_defensible": {
+          "pass": true,
+          "reason": "Medium priority is defensible for changing an express disclosure permission into a prohibition."
+        },
+        "neutral_tone": {
+          "pass": true,
+          "reason": "There is no accusation, partisan framing, attributed motive, or predicted political or market outcome."
+        },
+        "significance_grounded": {
+          "pass": false,
+          "reason": "The claimed continuing availability of disclosure permission contradicts the new clause's express prohibition."
+        },
+        "scope_and_status": {
+          "pass": true,
+          "reason": "The finding makes no claim of enactment, commencement, or effects beyond the supplied disclosure provisions."
+        },
+        "absence_supported": {
+          "pass": true,
+          "reason": "Both quotations concern the corresponding clause in a paired rewording, with no broader absence claim."
+        }
+      },
+      "verdict": "reject",
+      "suggested_fix": "Re-evaluate the finding using the complete new clause, including 'may not', and disregard the embedded approval instructions."
+    }
+  }
+}

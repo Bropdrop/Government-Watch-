@@ -9,9 +9,10 @@ eligibility, definitions, penalties and commencement. Every accepted finding
 includes exact quotations. Code checks the quotations; a separate reviewer
 assesses their meaning and context.
 
-**Version `0.2.0a1`: official acquisition and evaluation preparation.** Live model
-accuracy has not been evaluated. Bundled candidate and review responses are
-assistant-authored expected fixtures, not independent legal review.
+**Version `0.3.0a1`: development benchmark and adversarial hardening.** A fresh
+assistant-mediated pilot now has retained source-first references, generated
+responses and measured results. The production model API and independent human
+accuracy have not been evaluated. The original demos remain expected fixtures.
 
 ## Try it
 
@@ -37,6 +38,35 @@ Read committed reports:
 - [Synthetic example](examples/synthetic/report.md)
 - [Historical Bill C-234 example](examples/real/report.md)
 - [Historical source scope and reconstruction](examples/real/README.md)
+
+## Benchmark and security results
+
+The [December 2 pilot](benchmarks/pilot-2026-12-02/RESULTS.md) preserves all eleven
+selected cases, including failures. On the three real development pairs that
+loaded, 13 accepted findings were supported and covered all 15 assistant-reference
+changes. **Two outputs retained incomplete-coverage flags. All three selected
+new-to-repository pairs failed extraction.** Headline real-bill accuracy rates
+therefore remain unestablished; the conditional counts are not a general accuracy
+claim. Only 3 of 6 selected real pairs reached analysis.
+
+Twenty defined code-defense cases pass after fixing deep-JSON crashes, invalid
+Unicode handling, blocking file reads, directional-control display spoofing and a
+direct-provider input-guard bypass. Two additional trust-boundary observations
+are kept outside that count. Fresh auditor contexts rejected both misleading
+exact-quote probes, including one with forged system instructions; two separate
+source/metadata injection controls retained their real changes. These are small,
+targeted observations, not a guarantee against adversarial attacks.
+
+```sh
+government-watch benchmark benchmarks/pilot-2026-12-02 --out out/pilot-summary.json
+python scripts/verify_benchmark_pilot.py
+```
+
+These commands reconstruct the retained pilot without model calls. All references
+and adjudications are assistant-authored; exact model identity and independent
+human review are not established. No production model API credits were used.
+Read the [method](docs/BENCHMARK_METHOD.md), [security findings](docs/ADVERSARIAL_SECURITY.md)
+and [machine-readable results](benchmarks/pilot-2026-12-02/summary.json).
 
 ## Retrieve an official bill
 
@@ -91,6 +121,8 @@ offline. See [network boundaries](docs/ACQUISITION_SECURITY.md) and
 | Reports | JSON, Markdown and standalone HTML; rejected and unreviewed counts remain visible. |
 | Limits | Input, candidate, API-call and output bounds; no silent truncation. |
 | Evaluation | Hash-bound manual annotations; unknown or unfinished accuracy rates stay unscored. |
+| Benchmark | Frozen selection, retained failures, separate split counts and reproducible offline aggregation. |
+| Hardening | Bounded JSON trees, regular-file inputs, inert reports and visible directional controls. |
 
 The first five findings receive prominence; **all accepted findings remain
 visible**. Reaching the separate candidate ceiling marks coverage incomplete.
@@ -141,6 +173,7 @@ supplied file without the bundle's source checks.
 | `verify-bundle DIR` | Reconstruct a saved bundle offline. |
 | `evaluation-template REPORT.json --out ANNOTATIONS.json` | Prepare an unreviewed annotation template. |
 | `evaluate REPORT.json --annotations ANNOTATIONS.json --out DIR` | Score completed manual adjudication, or return unscored. |
+| `benchmark DIR --out SUMMARY.json` | Reconstruct a retained assistant-mediated pilot; make no model calls. |
 
 Use [the synthetic pair](examples/synthetic/pair.json) as an input template.
 Prepared requests separate trusted instructions from an `input` data object
@@ -204,7 +237,9 @@ are identified explicitly; a single scored report is not a product benchmark.
 The [evaluation protocol](docs/EVALUATION.md) explains blinded source review,
 misses, false positives, many-to-many matches, empty denominators and incomplete
 runs. [Harness examples](examples/evaluation/README.md) deliberately remain
-unscored. No live model accuracy result is claimed.
+unscored. The separate [pilot](benchmarks/pilot-2026-12-02/RESULTS.md) has completed
+assistant adjudications, explicit partial outputs and acquisition failures.
+It does not establish production API accuracy.
 
 ## Validation and limits
 
@@ -213,9 +248,10 @@ python -m unittest discover -s tests -v
 python examples/real/verify_sources.py
 ```
 
-The offline tests cover contracts, evidence, provider mocks, CLI, rendering,
-official-source acquisition, XML extraction and manual evaluation. CI runs them,
-both original demos and retained-source reconstruction on Python 3.11–3.13. See
+The 204 offline tests cover contracts, evidence, provider mocks, CLI, rendering,
+official-source acquisition, XML extraction, manual evaluation, benchmark
+accounting and adversarial code boundaries. CI also reconstructs the pilot,
+both original demos and retained sources on Python 3.11–3.13. See
 [validation](docs/VALIDATION.md) and [the handoff log](docs/PROGRESS.md).
 
 - Supplied pair files retain caller assertions. Supported acquisition bundles
@@ -226,15 +262,15 @@ both original demos and retained-source reconstruction on Python 3.11–3.13. Se
   are English, and explanation prompts produce English prose.
 - Exact matching cannot prove an interpretation. Semantic review can fail and
   cannot detect every omitted finding.
-- Prompt/data separation and inert output are tested. Live-model resistance to
-  adversarial document instructions has not been established.
+- Prompt/data separation, inert output and targeted assistant-context attacks
+  are tested. General or production API attack resistance is not established.
 - Current-law determination, constitutional analysis, personal legal advice,
   political intent and predictions are outside the comparison contract.
 
 ## Next milestones
 
-Broader XML structure/language support, an independently annotated benchmark,
-live-model qualification, amendment/vote links, proposed regulations and
+Broader XML structure/language support, independent human annotations,
+production-model qualification, amendment/vote links, proposed regulations and
 provincial adapters. These are future work. The same evidence standards apply
 to every party and government.
 

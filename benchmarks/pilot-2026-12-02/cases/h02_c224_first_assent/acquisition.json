@@ -1,0 +1,29 @@
+{
+  "case_id": "h02_c224_first_assent",
+  "status": "rejected",
+  "reason": "Official bill XML: empty substantive text block",
+  "requests_made": 2,
+  "model_api_calls": 0,
+  "captured_sources": [
+    {
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-224/first-reading",
+      "kind": "html",
+      "sha256": "63eebaf11c54d0b04b7650904d0a797a71f5388bb896472008435e176bcb1513",
+      "bytes": 40865,
+      "retrieved_at_utc": "2026-12-02T16:51:55.194826+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "file": "attempt_sources/01.html"
+    },
+    {
+      "url": "https://www.parl.ca/Content/Bills/441/Private/C-224/C-224_1/C-224_E.xml",
+      "kind": "xml",
+      "sha256": "7524d0e42af9c3da7319e7419469b8192716dcaa6ceb3974b8f2bc1cb20dec0b",
+      "bytes": 8102,
+      "retrieved_at_utc": "2026-12-02T16:51:57.978265+00:00",
+      "http_status": 200,
+      "content_type": "text/xml",
+      "file": "attempt_sources/02.xml"
+    }
+  ]
+}

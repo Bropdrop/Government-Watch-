@@ -24,6 +24,8 @@ from importlib import resources
 from typing import Any
 from urllib import error, request
 
+from . import __version__
+
 
 _ENDPOINT = "https://api.openai.com/v1/responses"
 _MAX_RESPONSE_BYTES = 4_000_000
@@ -62,7 +64,10 @@ def _positive_int(name: str, value: Any) -> int:
 
 
 def _json(value: Any) -> str:
+    from .contracts import validate_json_tree
+
     try:
+        validate_json_tree(value)
         return json.dumps(value, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
     except (TypeError, ValueError, OverflowError):
         raise ProviderError("Review input must contain serializable, finite JSON values.") from None
@@ -193,7 +198,7 @@ class OpenAIReviewer:
                 "Authorization": f"Bearer {self._api_key}",
                 "Content-Type": "application/json",
                 "Accept": "application/json",
-                "User-Agent": "Government-Watch/0.1.0a1",
+                "User-Agent": f"Government-Watch/{__version__}",
             },
             method="POST",
         )

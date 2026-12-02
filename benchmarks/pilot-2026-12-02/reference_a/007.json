@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "input_id": "007",
+  "pair_sha256": "5f894c7adb98db990088108335d406e109f17ebed9b6bfa089a658e8de17e395",
+  "reviewer_id": "bench_reference_a",
+  "reviewer_kind": "assistant",
+  "method": "source_first_without_candidate_access",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed all three supplied operative clauses in both versions. The annual-report duty, warrant-only dwelling entry and seven-year record-retention duty are identical. Publication metadata changes do not amend these provisions.",
+    "expected_changes": []
+  }
+}

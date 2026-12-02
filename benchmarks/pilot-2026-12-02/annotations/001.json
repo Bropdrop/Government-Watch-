@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "report_sha256": "53933df2273ad57b5901792f08606bb57a017f91a9300229f80c253f4c34e6eb",
+  "pair_sha256": "e632adbd03fdbebcf0232444d06adc4aeadfdac2c2e31ab0499537576ace3f4c",
+  "scope": {
+    "kind": "full_bill",
+    "description": "Supported official XML publication: title, substantive introduction and complete legislative body; duplicate table of provisions and publication metadata are documented separately in the extraction record."
+  },
+  "review_provenance": {
+    "reviewer_id": "pilot_adjudicate_development",
+    "reviewer_kind": "assistant",
+    "independence_declared": true,
+    "independence_basis": "Fresh mapper context separate from the candidate-generation and audit contexts; this reviewer did not produce those candidates or audits. The task identifies the assistant-authored references as prepared in two separate source-first contexts and a consensus context, then sealed before candidate generation. Mapping was performed retrospectively after the recorded results against those supplied references and the complete embedded sources. Independence is declared context separation only: same-model-family correlation remains, the provenance and independence are not independently authenticated, and this is not human or legal validation.",
+    "reviewed_at": "2026-12-02T17:18:12Z",
+    "method": "retrospective"
+  },
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed the complete supplied title, summary and legislative body of both versions. The inventory separates four added later definition amendments from their shared commencement rule, the postponement powers and the express parliamentary procedures. It does not count repeated descriptions, conjunction edits, the royal-formula pronoun or spacing as additional substantive changes. The underlying Act's complete definition is not supplied, so the role of paragraph (f) and whether a grain dryer fits the remaining general machinery words are not inferred. These limits do not prevent a complete inventory of changes in the supplied proposed wording. This is an assistant-authored source inventory, not human or legal validation.",
+    "expected_changes": [
+      {
+        "expected_id": "e1",
+        "description": "Limits the initially added heating-or-cooling machinery category to buildings or similar structures used for raising or housing livestock or for growing crops.",
+        "old_quote": "property used for the purpose of providing heating or cooling to a building or similar structure, including those used for raising or housing livestock;",
+        "new_quote": "property used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;",
+        "reason": "The earlier wording describes buildings or similar structures generally and gives livestock premises as an example. The new wording makes livestock or crop use a condition of the category. Expressly naming crops is part of that single revised scope rule."
+      },
+      {
+        "expected_id": "e2",
+        "description": "Adds a later repeal of paragraph (b.1) of the eligible farming machinery definition.",
+        "old_quote": null,
+        "new_quote": "Paragraph (b.1) of the definition eligible farming machinery in section 3 of the Act is repealed.",
+        "reason": "The old proposal adds paragraph (b.1) without a subsequent repeal. The new version retains the initial addition and separately adds its later repeal in subsection 1(1.1), subject to the section 2 commencement rule."
+      },
+      {
+        "expected_id": "e3",
+        "description": "Adds a later replacement of paragraph (c) that omits the express grain-dryer reference.",
+        "old_quote": null,
+        "new_quote": "(2.1)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine; or",
+        "reason": "Both versions retain the initial paragraph (c) with the grain-dryer example. New subsection 1(2.1) adds a later replacement without that example, subject to section 2. Removing the express reference does not establish that every grain dryer falls outside the remaining general words."
+      },
+      {
+        "expected_id": "e4",
+        "description": "Adds a later amendment inserting paragraph (f), describing property used to heat or cool a building or similar structure, after the retained initial repeal of paragraph (f).",
+        "old_quote": null,
+        "new_quote": "(3.1)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by striking out “or” at the end of paragraph (e) and by adding the following after that paragraph:\n\n(f)\n\nproperty that is used for the purpose of providing heating or cooling to a building or similar structure; or",
+        "reason": "Both versions initially repeal paragraph (f); the new subsection 1(3.1) additionally inserts the quoted paragraph later under section 2. The conjunction adjustment belongs to that insertion. The supplied text does not include the complete definition chapeau, so the paragraph's inclusion-or-exclusion role is not independently asserted."
+      },
+      {
+        "expected_id": "e5",
+        "description": "Adds a later qualifying-farming-fuel definition that omits marketable natural gas and propane from the express fuel list.",
+        "old_quote": null,
+        "new_quote": "(5)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel means a type of fuel that is gasoline, light fuel oil or a prescribed type of fuel. (combustible agricole admissible)",
+        "reason": "Both versions initially list marketable natural gas and propane. New subsection 1(5) adds a later replacement listing gasoline, light fuel oil and prescribed fuel types, subject to section 2. The two omitted fuel categories are elements of one revised definition."
+      },
+      {
+        "expected_id": "e6",
+        "description": "Sets the default commencement of subsections 1(1.1), (2.1), (3.1) and (5) at the eighth anniversary of the Act coming into force.",
+        "old_quote": null,
+        "new_quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+        "reason": "The earlier bill has no corresponding delayed commencement rule. This default timing applies to the four added later definition amendments, not to the entire Act. The separate power to postpone that default is inventoried once in e7."
+      },
+      {
+        "expected_id": "e7",
+        "description": "Permits postponement of those four amendments through a specified resolution passed by both Houses before the applicable commencement date.",
+        "old_quote": null,
+        "new_quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+        "reason": "This adds an authority and bicameral precondition for altering the default commencement date. The requirement to pass the specified resolution before that date is part of this postponement mechanism. It is distinct from the default timing rule, despite appearing in the same sentence."
+      },
+      {
+        "expected_id": "e8",
+        "description": "Authorizes the Governor in Council, by order, to establish the postponement resolution's text and specify its period.",
+        "old_quote": null,
+        "new_quote": "The Governor in Council may, by order, establish the text of a resolution providing for the postponement and specifying the period of the postponement.",
+        "reason": "This adds an express power over the resolution's wording and duration. These are the content of one order-making authority. The order does not itself replace the separate both-Houses condition for postponement."
+      },
+      {
+        "expected_id": "e9",
+        "description": "Expressly permits debate in both Houses on a motion to adopt the postponement resolution.",
+        "old_quote": null,
+        "new_quote": "A motion for the adoption of the resolution may be debated in both Houses of Parliament.",
+        "reason": "This adds an express procedural permission governing consideration of the motion. It is distinct from the separately stated Speaker's duty at the conclusion of debate. No unsupplied parliamentary default is inferred."
+      },
+      {
+        "expected_id": "e10",
+        "description": "Requires the relevant Speaker, immediately at the conclusion of debate, to put every question needed to decide whether the postponement motion is concurred in to a vote.",
+        "old_quote": null,
+        "new_quote": "At the conclusion of the debate, the Speaker of the House of Parliament must immediately put to a vote every question that is necessary to determine whether or not the motion is concurred in.",
+        "reason": "This adds a mandatory procedural duty for the Speaker, including an immediate-vote requirement. That obligation is distinct from permission to debate the motion. The timing and all-necessary-questions requirement are features of the single voting duty."
+      },
+      {
+        "expected_id": "e11",
+        "description": "Allows further postponement extensions through the same procedure, using the most recent postponement expiry in place of the original eighth-anniversary reference.",
+        "old_quote": null,
+        "new_quote": "The postponement may be further extended in accordance with the procedure set out in this section, but the reference to “the day that is the 8th anniversary of the day on which this Act comes into force” in subsection (1) is to be read as “the day on which the most recent postponement under this section expires”.",
+        "reason": "This adds repeat-extension authority and the rolling date needed to apply the existing postponement procedure to each extension. The date substitution implements the same repeat-extension rule and is not counted again."
+      }
+    ]
+  },
+  "adjudication_complete": true,
+  "judgments": [
+    {
+      "finding_id": "f1",
+      "finding_sha256": "d08e719333c5cc73996f63743929bae5f37d52177f3635fc7777f0fbdfb5de10",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e1"
+      ],
+      "reason": "The old paragraph describes buildings or similar structures generally and gives livestock premises as an example; the new paragraph makes livestock or crop use part of the description. The finding expressly communicates this narrower proposed category and does not claim an independently established effect of the unsupplied complete definition."
+    },
+    {
+      "finding_id": "f2",
+      "finding_sha256": "84e723416163d7a74abc544c64969b18a2ea186c2413f3a9407977d8ba7ad1de",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e6",
+        "e7"
+      ],
+      "reason": "The finding expressly identifies both distinct propositions: the eighth-anniversary commencement for all four named later amendments, and postponement through the specified resolution passed by both Houses before that date. Both are stated in its explanation, so this mapping is not based merely on the long quotation. The context quotations of the four amendments do not by themselves earn mappings to their separate substantive changes."
+    },
+    {
+      "finding_id": "f3",
+      "finding_sha256": "04c87798dd7854d1570f4eb67fb9c19192f86b524843cabbebbefe4f23d2a209",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e5"
+      ],
+      "reason": "New subsection 1(5) adds the later fuel definition without the express marketable-natural-gas and propane entries, while retaining gasoline, light fuel oil and prescribed fuel types. The finding accurately describes this textual omission and the delayed, postponable operation. Its claim is about express inclusion, not an unsupported conclusion that those fuels could never qualify under the remaining words. The timing explanation concerns this amendment and is not mapped as a separate account of the complete four-amendment commencement rule."
+    },
+    {
+      "finding_id": "f4",
+      "finding_sha256": "8c0220e91b3b528cb5dc2bdb8b56784237fbef7081e40c85e1c74beb396181e8",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e2"
+      ],
+      "reason": "The finding expressly identifies the newly added later repeal of paragraph (b.1), while recognizing that the new version initially adds that paragraph and schedules its repeal subject to postponement. This communicates e2. Its supporting quotation of the shared commencement mechanism does not independently communicate all of e6 or e7."
+    },
+    {
+      "finding_id": "f5",
+      "finding_sha256": "15d40fe9ce5c3182226ef6c02fa4ab93507b29a3f45eb4be976f2f92a567bdde",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e3"
+      ],
+      "reason": "The new version retains the initial paragraph naming a grain dryer and adds a later paragraph (c) without that express example. The finding states this distinction and limits its significance to ceasing to name grain dryers expressly; it does not infer that the remaining general machinery words necessarily exclude them. The ancillary timing qualification is not a separate description of the full shared commencement or postponement mechanism."
+    },
+    {
+      "finding_id": "f6",
+      "finding_sha256": "c42f17e9e8b044e2d3590f3e33fa6c80fc413b39cbf95b2faa4db5680c37b4ad",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e4"
+      ],
+      "reason": "The finding identifies the added later insertion of paragraph (f) after the retained initial repeal and accurately describes the heating-or-cooling wording. It expressly leaves the effect on eligibility unresolved because the complete underlying definition is absent. This supports the wording-only e4 without assigning an unsupported inclusion or exclusion role to the paragraph. The commencement quotation is context, not an additional mapped proposition."
+    },
+    {
+      "finding_id": "f7",
+      "finding_sha256": "43b362c68b0c954c2b6ef1b437cc5853421f01db5873b4af34a8b8f5ef1f907c",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e8"
+      ],
+      "reason": "The new subsection 2(2) authorizes the Governor in Council, by order, to establish the resolution text and its postponement period. The finding expressly communicates both features of that authority and distinguishes the separate requirement for approval by both Houses. Its brief contextual reference to approval does not describe the full pre-deadline postponement mechanism of e7."
+    },
+    {
+      "finding_id": "f8",
+      "finding_sha256": "aa57a2483b2cf2ed922c3c8121016577506d00130f59d8c3de2b8be25d93bf5b",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e11"
+      ],
+      "reason": "The finding expressly describes repeated extensions through the same procedure and replacement of the original anniversary deadline by the most recent postponement expiry. Those are the linked elements of e11. The quoted original commencement rule and order-making authority supply context and are not independently mapped as additional changes."
+    },
+    {
+      "finding_id": "f9",
+      "finding_sha256": "0a29d9ad80111b13eaf1a83c435afa3d9ad2c378e090e03530d8b63611b8f521",
+      "disposition": "supported_change",
+      "expected_change_ids": [
+        "e9",
+        "e10"
+      ],
+      "reason": "The finding explicitly describes permission to debate the postponement motion in both Houses and the separate duty of the relevant Speaker to put every necessary question to an immediate vote when debate ends. Its explanatory wording covers both distinct procedural propositions, so both expected IDs are supported independently of merely quoting the whole subsection."
+    }
+  ]
+}

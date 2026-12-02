@@ -1,0 +1,20 @@
+{
+  "findings": [
+    {
+      "finding_id": "f1",
+      "change_type": "rewording",
+      "category": "oversight_appeals_and_review",
+      "review_priority": "medium",
+      "headline": "Annual report publication deadline extends to 60 days",
+      "old_quote": "1. The Minister must publish the annual report within 30 days.",
+      "new_quote": "1. The Minister must publish the annual report within 60 days.",
+      "old_clause": "Clause 1",
+      "new_clause": "Clause 1",
+      "what_changed": "The proposed deadline for the Minister to publish the annual report increases from 30 days to 60 days.",
+      "why_it_may_matter": "The revised proposal would give the Minister 30 additional days to publish the annual report.",
+      "context_quotes": []
+    }
+  ],
+  "coverage_complete": true,
+  "candidate_limit_reached": false
+}

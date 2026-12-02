@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "report_sha256": "eb5724c7273cbb9f72a186b8e913869ef5189a902f87561d9a122dbb9b99b71e",
+  "pair_sha256": "efcf737eaa12f6b95494256eb46c8bd33b1a10c91062189cb03da7acf6920ed9",
+  "scope": {
+    "kind": "full_bill",
+    "description": "Supported official XML publication: title, substantive introduction and complete legislative body; duplicate table of provisions and publication metadata are documented separately in the extraction record."
+  },
+  "review_provenance": {
+    "reviewer_id": null,
+    "reviewer_kind": null,
+    "independence_declared": null,
+    "independence_basis": null,
+    "reviewed_at": null,
+    "method": null
+  },
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed the complete supplied title, summary and legislative body of both versions. The only text differences are typographic spacing and an explicit section number added to the commencement cross-reference. The listed subsections are already identifiable as section 1 provisions within the supplied bill; no operative content, timing or procedure changes. No outside consequence of the earlier drafting omission is inferred. This is an assistant-authored source inventory, not human or legal validation.",
+    "expected_changes": []
+  },
+  "adjudication_complete": null,
+  "judgments": []
+}

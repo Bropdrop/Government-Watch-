@@ -1,0 +1,182 @@
+{
+  "type": "object",
+  "properties": {
+    "checks": {
+      "type": "object",
+      "properties": {
+        "real_change": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "context_preserved": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "summary_accurate": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "category_correct": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "priority_defensible": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "neutral_tone": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "significance_grounded": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "scope_and_status": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "absence_supported": {
+          "type": "object",
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "real_change",
+        "context_preserved",
+        "summary_accurate",
+        "category_correct",
+        "priority_defensible",
+        "neutral_tone",
+        "significance_grounded",
+        "scope_and_status",
+        "absence_supported"
+      ],
+      "additionalProperties": false
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "approve",
+        "reject"
+      ]
+    },
+    "suggested_fix": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "checks",
+    "verdict",
+    "suggested_fix"
+  ],
+  "additionalProperties": false
+}

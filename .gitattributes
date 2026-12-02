@@ -3,3 +3,5 @@
 examples/real/sources/*.html -text
 tests/fixtures/** -text
 examples/acquired/**/sources/* -text
+benchmarks/**/sources/* -text
+benchmarks/**/attempt_sources/* -text

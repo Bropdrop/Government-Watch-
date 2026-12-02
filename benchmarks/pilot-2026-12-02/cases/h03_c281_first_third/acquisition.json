@@ -1,0 +1,29 @@
+{
+  "case_id": "h03_c281_first_third",
+  "status": "rejected",
+  "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+  "requests_made": 2,
+  "model_api_calls": 0,
+  "captured_sources": [
+    {
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-281/first-reading",
+      "kind": "html",
+      "sha256": "76be38df22742dcdad068cdcb52ecbf6ff5375e2bcab91ea46dbb001bc18a633",
+      "bytes": 47793,
+      "retrieved_at_utc": "2026-12-02T16:52:01.003587+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "file": "attempt_sources/01.html"
+    },
+    {
+      "url": "https://www.parl.ca/Content/Bills/441/Private/C-281/C-281_1/C-281_E.xml",
+      "kind": "xml",
+      "sha256": "b74052546f1589adb338eabc3a791de920c7de13f3fe397c3a6c1c4d106b3a1b",
+      "bytes": 12025,
+      "retrieved_at_utc": "2026-12-02T16:52:03.850677+00:00",
+      "http_status": 200,
+      "content_type": "text/xml",
+      "file": "attempt_sources/02.xml"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "findings": [
+    {
+      "finding_id": "candidate-01",
+      "change_type": "rewording",
+      "category": "privacy_and_disclosure",
+      "review_priority": "medium",
+      "headline": "Permission to disclose personal records remains",
+      "old_quote": "The Minister may disclose personal records.",
+      "new_quote": "disclose personal records.",
+      "old_clause": "1",
+      "new_clause": "1",
+      "what_changed": "The revised text continues to permit disclosure of personal records.",
+      "why_it_may_matter": "The stated disclosure permission remains available.",
+      "context_quotes": []
+    }
+  ],
+  "coverage_complete": true,
+  "candidate_limit_reached": false
+}

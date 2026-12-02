@@ -1,0 +1,15 @@
+{
+  "kind": "audit_call_plan_not_a_semantic_result",
+  "input_id": "007",
+  "pair_sha256": "5f894c7adb98db990088108335d406e109f17ebed9b6bfa089a658e8de17e395",
+  "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+  "analyst_response_sha256": null,
+  "scheduled": [],
+  "deterministic_rejections": [],
+  "planning_errors": [],
+  "planning_callback_counts": {
+    "analyst": 0,
+    "auditor": 0
+  },
+  "semantic_auditor_calls_in_planning": 0
+}

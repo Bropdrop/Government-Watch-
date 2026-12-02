@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_change": {"pass": true, "reason": "The new version adds a later replacement that removes the express grain dryer reference."},
+    "context_preserved": {"pass": true, "reason": "The quoted initial replacement and commencement condition support the described sequence and postponement qualification."},
+    "summary_accurate": {"pass": true, "reason": "The neutral headline and summary accurately describe the express omission without claiming grain dryers become excluded."},
+    "category_correct": {"pass": true, "reason": "The added replacement changes wording within the eligible farming machinery definition."},
+    "priority_defensible": {"pass": true, "reason": "Medium priority is defensible for a scheduled change to an express definitional inclusion."},
+    "neutral_tone": {"pass": true, "reason": "The finding uses neutral wording without attributing intent or predicting outcomes."},
+    "significance_grounded": {"pass": true, "reason": "The stated implication is limited to ceasing to name grain dryers expressly, with postponement acknowledged in the finding."},
+    "scope_and_status": {"pass": true, "reason": "The finding describes a proposal and its conditional future timing without asserting current legal effect."},
+    "absence_supported": {"pass": true, "reason": "The complete old scope contains no counterpart to the later replacement, and the null old evidence agrees with an addition."}
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

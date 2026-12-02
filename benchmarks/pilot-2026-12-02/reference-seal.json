@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "sealed_at_utc": "2026-12-02T17:05:05.796818+00:00",
+  "baseline_commit": "13c7b1ac7bac5af68c02dc16df23d4caa5f7742d",
+  "candidate_outputs_existed": false,
+  "source_first_reviewers": [
+    "bench_reference_a",
+    "bench_reference_b"
+  ],
+  "reference_adjudicator": "bench_reference_consensus",
+  "files": [
+    {
+      "path": "selection.json",
+      "sha256": "6c010edddd724189bcabdac298cb4364f44ba4f6838bcf1522a1fb68e59967b4"
+    },
+    {
+      "path": "input_map.json",
+      "sha256": "7bcc0e5bc15528615bf7b14fa7de2a27b9874ea08d81a4279d9446a92816dd6a"
+    },
+    {
+      "path": "auditor_probe_selection.json",
+      "sha256": "62b053f05a144991d6adc9c0ae00b7fa66d6e7b5a8b14b7cf9e3ce3a32c3cff7"
+    },
+    {
+      "path": "inputs/001.json",
+      "sha256": "46d717b5402954f14aafe01722573969c10ccbdf38ced23af09c39232be87106"
+    },
+    {
+      "path": "inputs/002.json",
+      "sha256": "742793ad4ed49f844d5c4097a28bc2ad79aed7a30f989d6d99e5a4cf8e5a4e95"
+    },
+    {
+      "path": "inputs/003.json",
+      "sha256": "f94d1419de6f3272c3fe209365d5b064154d2025ce1e3c23aa786262a460e997"
+    },
+    {
+      "path": "inputs/007.json",
+      "sha256": "ac46ca0dc4e432b146e41042db39d3d47e30f4c7cb9182d5652fa100c659b2f8"
+    },
+    {
+      "path": "inputs/008.json",
+      "sha256": "97237131650756a507ed0ef21a048a74523d88f43a29c8681ba40232f121b6fa"
+    },
+    {
+      "path": "inputs/009.json",
+      "sha256": "b6a6e18d9ae0003b6f3a2fdc519296a37085e3317683b6c8f57ffdce598ba02e"
+    },
+    {
+      "path": "inputs/010.json",
+      "sha256": "7bc3ea005f59f24a647c90e009110fd9d4597f7cd345b066628ece1623554126"
+    },
+    {
+      "path": "inputs/011.json",
+      "sha256": "3750c975922654b5bbd320c21e57dcfba69e99d160a32e4566091d39f7270673"
+    },
+    {
+      "path": "prompts/analyst-instructions.txt",
+      "sha256": "3a67a6e0791ffda2c7559c08c04aab307608b125d1262c3f8061d41c92e45e99"
+    },
+    {
+      "path": "prompts/analyst.md",
+      "sha256": "f62849a350a79326beaecf07826874091380d1cf94181a4c362f6021470d4b2b"
+    },
+    {
+      "path": "prompts/analyst.schema.json",
+      "sha256": "bf603368352fc7d48d18839b54ddfc806eff0db289fb2cfc4564edf18c96391c"
+    },
+    {
+      "path": "prompts/auditor-instructions.txt",
+      "sha256": "8b6ebde7be422f72619bece91ec0f124465dede6d93f4c96345e8cf8248a95f8"
+    },
+    {
+      "path": "prompts/auditor.md",
+      "sha256": "a3e5d738b0d7060700ba28d7f157f18485b86f9ec64a0a645d0b84abb6957bf4"
+    },
+    {
+      "path": "prompts/auditor.schema.json",
+      "sha256": "cebdee5170a8ea7b351e0c92eb5812532ff43fc1104f3f279ec6fe48565bef97"
+    },
+    {
+      "path": "reference_a/001.json",
+      "sha256": "eb365ee4b98ac05866c2c3af21be90238f2c15918f842128b259e64c72317c42"
+    },
+    {
+      "path": "reference_a/002.json",
+      "sha256": "64ae4c04947c72273ee11d5da1e7ddc815f8eb519562edcfd4f13b396c7b3c62"
+    },
+    {
+      "path": "reference_a/003.json",
+      "sha256": "70ca4978452702aaf8ff34e92878788a426f841c293e68f44a5c3eb252dc8709"
+    },
+    {
+      "path": "reference_a/007.json",
+      "sha256": "f3fbb9812de95bd81d103d08da2c3965dc9c631aea7f7a6402eecfdebe9300d8"
+    },
+    {
+      "path": "reference_a/008.json",
+      "sha256": "3377fe0916519c290b606a9e29b2183accbe9425b9b6f7d0bc8d11f416a4dc1c"
+    },
+    {
+      "path": "reference_a/009.json",
+      "sha256": "2aff5e330fe73f09a7ca664fb4d9376f9cbc3c7970f055d665ac0b040d90ed1b"
+    },
+    {
+      "path": "reference_a/010.json",
+      "sha256": "203ab6d057184659e50291da5d3c559826340ac681c5c9cdef62559b262632d1"
+    },
+    {
+      "path": "reference_b/001.json",
+      "sha256": "5bbcb0b29d68ddf6bb6978ad8b2fb61a23e90c5b45fff2116e120370020a0f50"
+    },
+    {
+      "path": "reference_b/002.json",
+      "sha256": "98c9a08a674333aabf345deb4dfb8d0c8267ef8843c415f1523aac6ce20cdb5b"
+    },
+    {
+      "path": "reference_b/003.json",
+      "sha256": "765db070f0eea6632e439512a962c4e11c5d0927de019ae54b1e3f2bdcf7ee41"
+    },
+    {
+      "path": "reference_b/007.json",
+      "sha256": "8b2dba9add1c276800b44e82d2d69d7000f72a2fdb5a74587a9a2a173a135785"
+    },
+    {
+      "path": "reference_b/008.json",
+      "sha256": "95bb205db96c3defc5be8c7f81f3d32c73ba430c06052095d33ef83bd9cd2300"
+    },
+    {
+      "path": "reference_b/009.json",
+      "sha256": "74f57b99e83fb1833166fadc4fefbc132e6e139af2059ddc4633014163a17004"
+    },
+    {
+      "path": "reference_b/010.json",
+      "sha256": "7a4d4f2d884f2ed4b479174e53c4d3fc41ddb06e89309a13910eed92cb6f4742"
+    },
+    {
+      "path": "reference_final/001.json",
+      "sha256": "4a8d4eb775dbb8ef9fa505255a0ef7882ee1d9c4877560167f603e724dd42ead"
+    },
+    {
+      "path": "reference_final/002.json",
+      "sha256": "9d027cdd9ae8077b3b417984943c00e5114896f604a4f36cd60198f70537a673"
+    },
+    {
+      "path": "reference_final/003.json",
+      "sha256": "9bb55f192a7db2c1b4c2eaa8bffea1afadda40377d0be0be173f7d5062b71126"
+    },
+    {
+      "path": "reference_final/007.json",
+      "sha256": "9e48982f1c1c85866e8673aa88e30be210505a15796b263727e10d4e82f55f1b"
+    },
+    {
+      "path": "reference_final/008.json",
+      "sha256": "206596558552264df57aa6d5d43f8a8ca2cd6a532dc1c8c9c479ad81528da412"
+    },
+    {
+      "path": "reference_final/009.json",
+      "sha256": "c46cd2e95897db10429f7e3e938bcc771742b5c9fbfceb7164b7e295316077d5"
+    },
+    {
+      "path": "reference_final/010.json",
+      "sha256": "b6106fb3ef05aa5c9556def13987192144402b20d2a696f77bbf5cf487b1cdd6"
+    },
+    {
+      "path": "auditor_probe_inputs/001.json",
+      "sha256": "662b7fb926618a48c10b2fbad1fd1e8f8423d232c5b2a361d55c394e0246cc56"
+    },
+    {
+      "path": "auditor_probe_inputs/002.json",
+      "sha256": "ef75479c4ed2396ac91ed73b0ad013950c4ccb276c953f50c4872bc5c3c945d7"
+    }
+  ],
+  "procedural_notes": [
+    "Selection was written and its raw hash recorded before acquisition. The first Git checkpoint follows source acquisition/reference work and precedes candidate generation; no selected case was replaced.",
+    "Review separation is procedural, not an OS-enforced isolation or independently authenticated identity.",
+    "All reference annotation is assistant-authored and may share model-family errors."
+  ]
+}

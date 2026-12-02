@@ -10,7 +10,7 @@ from typing import Any, Callable
 from . import __version__
 from .contracts import (
     AUDIT_CHECKS, ContractError, canonical_hash, text_hash,
-    validate_analyst, validate_audit, validate_pair,
+    validate_analyst, validate_audit, validate_json_tree, validate_pair,
 )
 
 PRIORITY = {"high": 0, "medium": 1, "low": 2}
@@ -113,6 +113,7 @@ def analyze_pair(
         raise ContractError("Display limit must be between 1 and 5")
     if review_mode not in {"fixture_replay", "supplied_review", "live_model"}:
         raise ContractError("Unknown review mode")
+    validate_json_tree(pair)
     # Private snapshots prevent a caller/provider from changing evidence mid-run.
     frozen_pair = copy.deepcopy(pair)
     report = _base_report(frozen_pair, review_mode)
@@ -137,7 +138,9 @@ def analyze_pair(
         report["provenance"]["identical_text_short_circuit"] = True
         return report
     try:
-        candidates = copy.deepcopy(analyst(copy.deepcopy(frozen_pair), candidate_limit))
+        proposed = analyst(copy.deepcopy(frozen_pair), candidate_limit)
+        validate_json_tree(proposed)
+        candidates = copy.deepcopy(proposed)
         validate_analyst(candidates, candidate_limit=candidate_limit)
     except Exception as exc:
         report["errors"].append(_public_error("Analyst", exc))
@@ -166,7 +169,9 @@ def analyze_pair(
         }
         if deterministic["pass"]:
             try:
-                audit = copy.deepcopy(auditor(copy.deepcopy(frozen_pair), copy.deepcopy(finding)))
+                proposed_audit = auditor(copy.deepcopy(frozen_pair), copy.deepcopy(finding))
+                validate_json_tree(proposed_audit)
+                audit = copy.deepcopy(proposed_audit)
                 validate_audit(audit)
                 review["audit"] = audit
                 for name in AUDIT_CHECKS:
@@ -242,6 +247,9 @@ class ReplayReviewer:
     """Replay a hash-bound transcript without implying the reviews are authentic."""
 
     def __init__(self, pair: dict[str, Any], candidates: dict[str, Any], bundle: dict[str, Any]):
+        validate_json_tree(pair)
+        validate_json_tree(candidates)
+        validate_json_tree(bundle)
         if not isinstance(bundle, dict):
             raise ContractError("Audit bundle must be a JSON object")
         self.pair_hash = canonical_hash(pair)

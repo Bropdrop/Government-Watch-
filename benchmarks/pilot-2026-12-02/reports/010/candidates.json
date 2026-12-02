@@ -1,0 +1,20 @@
+{
+  "findings": [
+    {
+      "finding_id": "f1",
+      "change_type": "rewording",
+      "category": "privacy_and_disclosure",
+      "review_priority": "high",
+      "headline": "Disclosure without written consent changes from prohibited to permitted",
+      "old_quote": "1. The Minister must not disclose personal records without written consent.",
+      "new_quote": "1. The Minister may disclose personal records without written consent.",
+      "old_clause": "Clause 1",
+      "new_clause": "Clause 1",
+      "what_changed": "The earlier wording prohibits the Minister from disclosing personal records without written consent. The revised proposal would expressly permit that disclosure.",
+      "why_it_may_matter": "The proposal would remove the stated written-consent restriction on the Minister's disclosure of personal records.",
+      "context_quotes": []
+    }
+  ],
+  "coverage_complete": true,
+  "candidate_limit_reached": false
+}

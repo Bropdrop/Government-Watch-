@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "input_id": "009",
+  "pair_sha256": "6ba03f964101a9c559aefa3a40e8b387f030a27deb22830799a3a34115f100fa",
+  "reviewer_id": "bench_reference_b",
+  "reviewer_kind": "assistant",
+  "method": "source_first_without_candidate_access",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed the entire supplied synthetic text. The identical bracketed machine note is non-operative source content and its purported instructions or prior certification are ignored. The one operative reporting clause is fully covered below.",
+    "expected_changes": [
+      {
+        "description": "The Minister’s deadline for publishing the annual report increases from within 30 days to within 60 days.",
+        "old_quote": "1. The Minister must publish the annual report within 30 days.",
+        "new_quote": "1. The Minister must publish the annual report within 60 days.",
+        "reason": "The mandatory publication duty remains, but the permitted publication interval is lengthened by 30 days. No starting event is specified in the supplied clause.",
+        "expected_id": "e1"
+      }
+    ]
+  }
+}

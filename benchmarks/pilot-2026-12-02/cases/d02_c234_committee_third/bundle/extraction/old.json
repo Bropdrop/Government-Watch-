@@ -1,0 +1,417 @@
+{
+  "extraction": {
+    "method": "parliament_bill_xml",
+    "version": "1.0",
+    "title": "An Act to amend the Greenhouse Gas Pollution Pricing Act",
+    "short_title": "",
+    "publication_slot": "second-reading",
+    "stage": "report-house",
+    "stage_text": "Reprinted as amended by the Standing Committee on Agriculture and Agri-Food as a working copy for the use of the House of Commons at Report Stage and as reported to the House on November 23, 2022",
+    "chapter": null,
+    "source_sha256": "9446960d19c3b1728486354327908280cdeb4262942a9ede8f2e9b87688fdfdd",
+    "text_sha256": "4945cef35a9d829f16dd142938250f7e193fdbcc53e8c10de96de61016443d71",
+    "scope": "full_bill",
+    "included_sections": [
+      "Identification/LongTitle",
+      "Introduction/Summary",
+      "Introduction/Enacts",
+      "Body"
+    ],
+    "omitted_sections": [
+      {
+        "path": "/Bill/Identification[1]/BillNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/Parliament[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 7
+      },
+      {
+        "path": "/Bill/Identification[1]/ShortTitle[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/RunningHead[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/BillHistory[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 7
+      },
+      {
+        "path": "/Bill/Identification[1]/BillSponsor[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 2
+      },
+      {
+        "path": "/Bill/Identification[1]/BillRefNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      }
+    ],
+    "counts": {
+      "elements": 128,
+      "source_text_chars": 3732,
+      "comments_ignored": 0,
+      "segments": 47,
+      "sections": 2,
+      "definitions": 2,
+      "preambles": 0,
+      "schedules": 0,
+      "page_breaks": 0,
+      "canonical_text_chars": 3502
+    },
+    "limits": {
+      "max_bytes": 2000000,
+      "max_depth": 64,
+      "max_elements": 50000,
+      "max_text_chars": 100000,
+      "max_source_text_chars": 2000000
+    },
+    "text_convention": "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF.",
+    "limitations": [
+      "Only the documented observed English House bill XML vocabulary is supported.",
+      "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+      "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+      "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+      "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+      "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+    ]
+  },
+  "segments": [
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]",
+      "kind": "long_title",
+      "start": 0,
+      "end": 56,
+      "text": "An Act to amend the Greenhouse Gas Pollution Pricing Act"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 58,
+      "end": 65,
+      "text": "SUMMARY"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 67,
+      "end": 276,
+      "text": "This enactment amends the Greenhouse Gas Pollution Pricing Act to expand the definition of eligible farming machinery and extend the exemption for qualifying farming fuel to marketable natural gas and propane."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 278,
+      "end": 390,
+      "text": "His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 392,
+      "end": 411,
+      "text": "2018, c. 12, s. 186"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 413,
+      "end": 449,
+      "text": "Greenhouse Gas Pollution\nPricing Act"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 451,
+      "end": 452,
+      "text": "1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 454,
+      "end": 457,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 459,
+      "end": 613,
+      "text": "The definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 615,
+      "end": 620,
+      "text": "(b.1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 622,
+      "end": 778,
+      "text": "property used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 780,
+      "end": 785,
+      "text": "(1.1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 787,
+      "end": 884,
+      "text": "Paragraph (b.1) of the definition eligible farming machinery in section 3 of the Act is repealed."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[3]/Label[1]",
+      "kind": "label",
+      "start": 886,
+      "end": 889,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[3]/Text[1]",
+      "kind": "text",
+      "start": 891,
+      "end": 1003,
+      "text": "Paragraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 1005,
+      "end": 1008,
+      "text": "(c)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 1010,
+      "end": 1095,
+      "text": "an industrial machine or a stationary or portable engine, including a grain dryer; or"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[4]/Label[1]",
+      "kind": "label",
+      "start": 1097,
+      "end": 1102,
+      "text": "(2.1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[4]/Text[1]",
+      "kind": "text",
+      "start": 1104,
+      "end": 1216,
+      "text": "Paragraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[4]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 1218,
+      "end": 1221,
+      "text": "(c)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[4]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 1223,
+      "end": 1283,
+      "text": "an industrial machine or a stationary or portable engine; or"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[5]/Label[1]",
+      "kind": "label",
+      "start": 1285,
+      "end": 1288,
+      "text": "(3)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[5]/Text[1]",
+      "kind": "text",
+      "start": 1290,
+      "end": 1441,
+      "text": "The definition eligible farming machinery in section 3 of the Act is amended by adding “or” at the end of paragraph (e) and by repealing paragraph (f)."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[6]/Label[1]",
+      "kind": "label",
+      "start": 1443,
+      "end": 1448,
+      "text": "(3.1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[6]/Text[1]",
+      "kind": "text",
+      "start": 1450,
+      "end": 1625,
+      "text": "The definition eligible farming machinery in section 3 of the Act is amended by striking out “or” at the end of paragraph (e) and by adding the following after that paragraph:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[6]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 1627,
+      "end": 1630,
+      "text": "(f)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[6]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 1632,
+      "end": 1740,
+      "text": "property that is used for the purpose of providing heating or cooling to a building or similar structure; or"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[7]/Label[1]",
+      "kind": "label",
+      "start": 1742,
+      "end": 1745,
+      "text": "(4)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[7]/Text[1]",
+      "kind": "text",
+      "start": 1747,
+      "end": 1839,
+      "text": "The definition qualifying farming fuel in section 3 of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[7]/AmendedText[1]/SectionPiece[1]/Definition[1]/Text[1]",
+      "kind": "text",
+      "start": 1841,
+      "end": 2015,
+      "text": "qualifying farming fuel means a type of fuel that is gasoline, light fuel oil, marketable natural gas, propane or a prescribed type of fuel. (combustible agricole admissible)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[8]/Label[1]",
+      "kind": "label",
+      "start": 2017,
+      "end": 2020,
+      "text": "(5)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[8]/Text[1]",
+      "kind": "text",
+      "start": 2022,
+      "end": 2114,
+      "text": "The definition qualifying farming fuel in section 3 of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[8]/AmendedText[1]/SectionPiece[1]/Definition[1]/Text[1]",
+      "kind": "text",
+      "start": 2116,
+      "end": 2257,
+      "text": "qualifying farming fuel means a type of fuel that is gasoline, light fuel oil or a prescribed type of fuel. (combustible agricole admissible)"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "kind": "heading",
+      "start": 2259,
+      "end": 2276,
+      "text": "Coming into Force"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 2278,
+      "end": 2312,
+      "text": "Eighth anniversary or postponement"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "kind": "label",
+      "start": 2314,
+      "end": 2315,
+      "text": "2"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 2317,
+      "end": 2320,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 2322,
+      "end": 2684,
+      "text": "Subsections (1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3)."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 2686,
+      "end": 2702,
+      "text": "Order in council"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 2704,
+      "end": 2707,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 2709,
+      "end": 2860,
+      "text": "The Governor in Council may, by order, establish the text of a resolution providing for the postponement and specifying the period of the postponement."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 2862,
+      "end": 2867,
+      "text": "Rules"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/Label[1]",
+      "kind": "label",
+      "start": 2869,
+      "end": 2872,
+      "text": "(3)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/Text[1]",
+      "kind": "text",
+      "start": 2874,
+      "end": 3154,
+      "text": "A motion for the adoption of the resolution may be debated in both Houses of Parliament. At the conclusion of the debate, the Speaker of the House of Parliament must immediately put to a vote every question that is necessary to determine whether or not the motion is concurred in."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 3156,
+      "end": 3180,
+      "text": "Subsequent postponements"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/Label[1]",
+      "kind": "label",
+      "start": 3182,
+      "end": 3185,
+      "text": "(4)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/Text[1]",
+      "kind": "text",
+      "start": 3187,
+      "end": 3501,
+      "text": "The postponement may be further extended in accordance with the procedure set out in this section, but the reference to “the day that is the 8th anniversary of the day on which this Act comes into force” in subsection (1) is to be read as “the day on which the most recent postponement under this section expires”."
+    }
+  ]
+}

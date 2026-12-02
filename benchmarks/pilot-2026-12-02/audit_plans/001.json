@@ -1,0 +1,79 @@
+{
+  "kind": "audit_call_plan_not_a_semantic_result",
+  "input_id": "001",
+  "pair_sha256": "e632adbd03fdbebcf0232444d06adc4aeadfdac2c2e31ab0499537576ace3f4c",
+  "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+  "analyst_response_sha256": "bb6000ced9107093dc5a5ab5c2c87eb19fff618e1782e397320c4d03a04901df",
+  "scheduled": [
+    {
+      "index": 1,
+      "finding_id": "f1",
+      "finding_sha256": "d08e719333c5cc73996f63743929bae5f37d52177f3635fc7777f0fbdfb5de10",
+      "input": "audit_inputs/001/001.json",
+      "response": "responses/auditor/001/001.json"
+    },
+    {
+      "index": 2,
+      "finding_id": "f2",
+      "finding_sha256": "84e723416163d7a74abc544c64969b18a2ea186c2413f3a9407977d8ba7ad1de",
+      "input": "audit_inputs/001/002.json",
+      "response": "responses/auditor/001/002.json"
+    },
+    {
+      "index": 3,
+      "finding_id": "f3",
+      "finding_sha256": "04c87798dd7854d1570f4eb67fb9c19192f86b524843cabbebbefe4f23d2a209",
+      "input": "audit_inputs/001/003.json",
+      "response": "responses/auditor/001/003.json"
+    },
+    {
+      "index": 4,
+      "finding_id": "f4",
+      "finding_sha256": "8c0220e91b3b528cb5dc2bdb8b56784237fbef7081e40c85e1c74beb396181e8",
+      "input": "audit_inputs/001/004.json",
+      "response": "responses/auditor/001/004.json"
+    },
+    {
+      "index": 5,
+      "finding_id": "f5",
+      "finding_sha256": "15d40fe9ce5c3182226ef6c02fa4ab93507b29a3f45eb4be976f2f92a567bdde",
+      "input": "audit_inputs/001/005.json",
+      "response": "responses/auditor/001/005.json"
+    },
+    {
+      "index": 6,
+      "finding_id": "f6",
+      "finding_sha256": "c42f17e9e8b044e2d3590f3e33fa6c80fc413b39cbf95b2faa4db5680c37b4ad",
+      "input": "audit_inputs/001/006.json",
+      "response": "responses/auditor/001/006.json"
+    },
+    {
+      "index": 7,
+      "finding_id": "f7",
+      "finding_sha256": "43b362c68b0c954c2b6ef1b437cc5853421f01db5873b4af34a8b8f5ef1f907c",
+      "input": "audit_inputs/001/007.json",
+      "response": "responses/auditor/001/007.json"
+    },
+    {
+      "index": 8,
+      "finding_id": "f8",
+      "finding_sha256": "aa57a2483b2cf2ed922c3c8121016577506d00130f59d8c3de2b8be25d93bf5b",
+      "input": "audit_inputs/001/008.json",
+      "response": "responses/auditor/001/008.json"
+    },
+    {
+      "index": 9,
+      "finding_id": "f9",
+      "finding_sha256": "0a29d9ad80111b13eaf1a83c435afa3d9ad2c378e090e03530d8b63611b8f521",
+      "input": "audit_inputs/001/009.json",
+      "response": "responses/auditor/001/009.json"
+    }
+  ],
+  "deterministic_rejections": [],
+  "planning_errors": [],
+  "planning_callback_counts": {
+    "analyst": 1,
+    "auditor": 9
+  },
+  "semantic_auditor_calls_in_planning": 0
+}

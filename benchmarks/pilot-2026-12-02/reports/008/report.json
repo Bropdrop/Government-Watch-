@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "tool_version": "0.3.0a1",
+  "comparison_id": "pilot-source-0008",
+  "analysis_status": "complete",
+  "outcome": "no_verified_findings",
+  "review_mode": "supplied_review",
+  "pair_sha256": "b30f3d55b6d147b840dad64cc0638b5a5cae6c8c830919e0608f5e7b22db6f1f",
+  "source_hashes": {
+    "old": "6689d9eb04a541c79153e3dca07fe0d5914b31205d210d8efbbcce3c98cee3f8",
+    "new": "c868b295d4d299208a67d06aec0052f622e7e9d1f5ab4e89eaca9e0864e7d54d"
+  },
+  "pair": {
+    "schema_version": "1.0",
+    "comparison_id": "pilot-source-0008",
+    "jurisdiction": "CA-federal",
+    "comparison_type": "bill_versions",
+    "origin": "synthetic",
+    "scope": {
+      "kind": "selected_clauses",
+      "description": "Complete synthetic operative provisions for a benchmark control. No real bill or government action is described."
+    },
+    "old": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-999",
+      "language": "en",
+      "version_label": "Synthetic earlier version",
+      "published_at": "2024-01-01",
+      "source_url": "https://example.invalid/government-watch/old",
+      "text": "1. The Minister must publish an annual report.\n2. Inspectors may enter a dwelling only with a warrant.\n3. Records must be retained for seven years.\n",
+      "completeness": "complete"
+    },
+    "new": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-999",
+      "language": "en",
+      "version_label": "Synthetic later version",
+      "published_at": "2024-02-01",
+      "source_url": "https://example.invalid/government-watch/new",
+      "text": "8. Records must be retained for seven years.\n6. The Minister must publish an annual report.\n7. Inspectors may enter a dwelling only with a warrant.\n",
+      "completeness": "complete"
+    }
+  },
+  "analyst_response": {
+    "findings": [],
+    "coverage_complete": true,
+    "candidate_limit_reached": false
+  },
+  "findings": [],
+  "reviews": [],
+  "counts": {
+    "proposed": 0,
+    "approved": 0,
+    "rejected": 0,
+    "unreviewed": 0,
+    "displayed": 0,
+    "not_displayed": 0
+  },
+  "coverage": {
+    "input_complete": true,
+    "analyst_complete": true,
+    "candidate_limit_reached": false
+  },
+  "limitations": [
+    "Synthetic demonstration: this is not an actual bill or government action.",
+    "Semantic review records were supplied by the caller. Hash binding checks consistency, not reviewer identity or independence.",
+    "This compares wording within the supplied scope. It does not determine current law, constitutionality, legal effect, intent, or personal consequences.",
+    "Publication labels, dates, source URLs and completeness are supplied metadata. The comparison engine does not independently download or authenticate the sources.",
+    "Exact quotation checks establish text membership, not semantic correctness. A semantic review may share an analyst's blind spots and does not establish recall.",
+    "No verified findings means that no candidate passed the configured checks; it is not proof that there are no significant changes.",
+    "Clause labels are analyst annotations; source spans are computed from the supplied text."
+  ],
+  "errors": [],
+  "provenance": {
+    "method": "Fresh assistant-context responses, reconstructed through supplied-review callbacks",
+    "execution_kind": "assistant_mediated",
+    "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+    "model_label": "ChatGPT delegated assistant contexts (exact model snapshot not authenticated)",
+    "model_identity_authenticated": false,
+    "model_api_calls": 0,
+    "native_api_structured_decoding_exercised": false,
+    "prompt_sha256": {
+      "analyst": "3a67a6e0791ffda2c7559c08c04aab307608b125d1262c3f8061d41c92e45e99",
+      "auditor": "8b6ebde7be422f72619bece91ec0f124465dede6d93f4c96345e8cf8248a95f8"
+    },
+    "schema_sha256": {
+      "analyst": "bf603368352fc7d48d18839b54ddfc806eff0db289fb2cfc4564edf18c96391c",
+      "auditor": "cebdee5170a8ea7b351e0c92eb5812532ff43fc1104f3f279ec6fe48565bef97"
+    },
+    "analyst_response_sha256": "899232f968e0298d21b1b14900d68e59da8217d9f052e643306c74d0381ab8f2",
+    "auditor_responses": [],
+    "callback_counts": {
+      "analyst": 1,
+      "auditor": 0
+    },
+    "reference_seal_sha256": "0136bee6e8cfa4fa52a163fdfce9dbe7bca7e7ea2646d95d6fd140d9e7170e6c",
+    "context_separation": "Fresh contexts were instructed to read only assigned instructions, schema, and input; not an OS access boundary"
+  }
+}

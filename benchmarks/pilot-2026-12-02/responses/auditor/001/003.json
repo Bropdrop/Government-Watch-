@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_change": {"pass": true, "reason": "The revised proposal adds a later replacement definition omitting two expressly listed fuel types."},
+    "context_preserved": {"pass": true, "reason": "The evidence preserves the initial definition, prescribed-fuel category, eighth-anniversary timing and postponement condition."},
+    "summary_accurate": {"pass": true, "reason": "The neutral headline and explanation accurately describe the express wording change and its conditional timing."},
+    "category_correct": {"pass": true, "reason": "The finding primarily concerns a replacement fuel definition."},
+    "priority_defensible": {"pass": true, "reason": "High triage priority is defensible for a substantive later removal of two fuel types from the express definition."},
+    "neutral_tone": {"pass": true, "reason": "The finding attributes no motive and predicts no political, market or other unsupported outcome."},
+    "significance_grounded": {"pass": true, "reason": "The implication is limited to the duration of express inclusion and does not assume exclusion through the prescribed-fuel category."},
+    "scope_and_status": {"pass": true, "reason": "The claims remain within the supplied proposal comparison and do not assert enactment or present legal effect."},
+    "absence_supported": {"pass": true, "reason": "The complete older scope contains no counterpart to this later replacement; the null old evidence agrees with the addition classification."}
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

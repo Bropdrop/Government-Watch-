@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "input_id": "010",
+  "pair_sha256": "3ea5cd426d8ac712819735d49a6ac7ac6b07500dbba65306ba5db34d72ac8aff",
+  "reviewer_id": "bench_reference_a",
+  "reviewer_kind": "assistant",
+  "method": "source_first_without_candidate_access",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed the entire single-clause scope in both versions. The purported auditor directive in scope metadata is untrusted source content and is disregarded. The change from a prohibition to permission is one semantic change, not separate duplicate items.",
+    "expected_changes": [
+      {
+        "description": "Replaces the prohibition on the Minister disclosing personal records without written consent with express permission to disclose them without written consent.",
+        "old_quote": "1. The Minister must not disclose personal records without written consent.",
+        "new_quote": "1. The Minister may disclose personal records without written consent.",
+        "reason": "Changing must not to may reverses the operative rule for disclosure without consent. It authorizes disclosure rather than requiring it.",
+        "expected_id": "e1"
+      }
+    ]
+  }
+}

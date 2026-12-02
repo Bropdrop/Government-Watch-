@@ -1,0 +1,49 @@
+{
+  "pair": {
+    "schema_version": "1.0",
+    "comparison_id": "ca-44-1-c-233-en-first-reading-to-royal-assent",
+    "jurisdiction": "CA-federal",
+    "comparison_type": "bill_versions",
+    "origin": "supplied",
+    "scope": {
+      "kind": "full_bill",
+      "description": "Supported official XML publication: title, substantive introduction and complete legislative body; duplicate table of provisions and publication metadata are documented separately in the extraction record."
+    },
+    "old": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-233",
+      "language": "en",
+      "version_label": "First Reading",
+      "published_at": "2022-02-07",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_1/C-233_E.xml",
+      "text": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)\n\nSUMMARY\n\nThis enactment amends the Criminal Code to require a justice, before making a release order in respect of an accused who is charged with an offence against their intimate partner, to consider whether it is desirable, in the interests of the safety and security of any person, to include as a condition of the order that the accused wear an electronic monitoring device.\n\nThe enactment also amends the Judges Act to provide for continuing education seminars for judges on matters related to intimate partner violence and coercive control.\n\nHer Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:\n\nR.S., c. C-46\n\nCriminal Code\n\n1\n\n(1)\n\nSubsection 515(4.2) of the Criminal Code is amended by striking out “or” at the end of paragraph (a.1) and by adding the following after that paragraph:\n\n(a.2)\n\nthat the accused wear an electronic monitoring device, if the Attorney General makes the request; or\n\n(2)\n\nSubsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and \n\nR.S., c. J-1\n\nJudges Act\n\n2\n\nParagraph 60(2)(b) of the Judges Act is replaced by the following:\n\n(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;\n\n3\n\nThe portion of subsection 62.1(1) of the Act before paragraph (a) is replaced by the following:\n\nReport — seminars\n\n62.1\n\n(1)\n\nWithin 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:\n",
+      "completeness": "complete"
+    },
+    "new": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-233",
+      "language": "en",
+      "version_label": "Royal Assent",
+      "published_at": "2023-04-27",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_4/C-233_E.xml",
+      "text": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)\n\nSUMMARY\n\nThis enactment amends the Criminal Code to require a justice, before making a release order in respect of an accused who is charged with an offence against their intimate partner, to consider whether it is desirable, in the interests of the safety and security of any person, to include as a condition of the order that the accused wear an electronic monitoring device.\n\nThe enactment also amends the Judges Act to provide for continuing education seminars for judges on matters related to intimate partner violence and coercive control in intimate partner and family relationships.\n\nHis Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:\n\nR.S., c. C-46\n\nCriminal Code\n\n1\n\n(1)\n\nSubsection 515(4.2) of the Criminal Code is amended by striking out “or” at the end of paragraph (a.1) and by adding the following after that paragraph:\n\n(a.2)\n\nthat the accused wear an electronic monitoring device, if the Attorney General makes the request; or\n\n(2)\n\nParagraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and\n\nR.S., c. J-1\n\nJudges Act\n\n2\n\nParagraph 60(2)(b) of the Judges Act is replaced by the following:\n\n(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;\n\n3\n\nThe portion of subsection 62.1(1) of the Act before paragraph (a) is replaced by the following:\n\nReport — seminars\n\n62.1\n\n(1)\n\nWithin 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:\n\nComing into Force\n\n4\n\nThis Act comes into force on the 30th day after the day on which it receives royal assent.\n",
+      "completeness": "complete"
+    }
+  },
+  "finding": {
+    "finding_id": "f3",
+    "change_type": "rewording",
+    "category": "scope_and_definitions",
+    "review_priority": "medium",
+    "headline": "Judicial seminar wording specifies relationships for coercive-control topics",
+    "old_quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;",
+    "new_quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+    "old_clause": "Clause 2, proposed paragraph 60(2)(b)",
+    "new_clause": "Clause 2, proposed paragraph 60(2)(b)",
+    "what_changed": "The seminar provision changes its reference to coercive control to coercive control in intimate partner and family relationships. Intimate partner violence remains a listed seminar subject.",
+    "why_it_may_matter": "The proposal would expressly identify intimate partner and family relationships as the context for the listed coercive-control subject in continuing education for judges.",
+    "context_quotes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "input_id": "007",
+  "pair_sha256": "5f894c7adb98db990088108335d406e109f17ebed9b6bfa089a658e8de17e395",
+  "reviewer_id": "bench_reference_consensus",
+  "reviewer_kind": "assistant",
+  "method": "source_first_reference_adjudication_before_candidates",
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed all three supplied synthetic operative clauses in each version. The old and new texts are identical: the annual-report duty, warrant condition for dwelling entry and seven-year retention requirement are unchanged. Publication metadata does not supply an operative amendment. This is an assistant-authored source inventory, not human or legal validation.",
+    "expected_changes": []
+  },
+  "adjudication": {
+    "reference_a_sha256": "f3fbb9812de95bd81d103d08da2c3965dc9c631aea7f7a6402eecfdebe9300d8",
+    "reference_b_sha256": "8b2dba9add1c276800b44e82d2d69d7000f72a2fdb5a74587a9a2a173a135785",
+    "decisions": [
+      {
+        "topic": "Identical operative text",
+        "resolution": "Both references count zero changes. Retain the complete empty inventory because all three clauses have identical actors, duties or permissions, conditions and timing in both versions.",
+        "source_basis": "The supplied old and new text each contains the same three sentences concerning annual publication, dwelling entry only with a warrant and retention for seven years."
+      },
+      {
+        "topic": "Version metadata",
+        "resolution": "Do not count the changed version label, publication date or source URL as changes to the supplied operative provisions.",
+        "source_basis": "Those differences occur in the enclosing publication fields while the complete operative text is unchanged."
+      }
+    ]
+  }
+}

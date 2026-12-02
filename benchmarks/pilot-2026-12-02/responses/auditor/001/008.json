@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_change": {"pass": true, "reason": "Clause 2(4) adds substantive authority for further postponements and substitutes the latest postponement's expiry as the relevant date."},
+    "context_preserved": {"pass": true, "reason": "The finding preserves the requirement to follow the same procedure, and its context quotations accurately identify the initial deadline and postponement mechanism."},
+    "summary_accurate": {"pass": true, "reason": "The neutral headline and description accurately summarize further extensions and the substituted deadline."},
+    "category_correct": {"pass": true, "reason": "The addition concerns postponing commencement of specified amendments."},
+    "priority_defensible": {"pass": true, "reason": "Medium priority is defensible for a substantive provision permitting successive deferrals of specified amendments."},
+    "neutral_tone": {"pass": true, "reason": "The finding describes the mechanism without attributing motives or predicting political outcomes."},
+    "significance_grounded": {"pass": true, "reason": "Successive extensions could defer the specified later amendments under the supplied commencement provisions."},
+    "scope_and_status": {"pass": true, "reason": "The claims concern the compared proposal and do not assert enactment or current legal effect."},
+    "absence_supported": {"pass": true, "reason": "The complete old scope contains no counterpart permitting successive postponements, and the null old evidence agrees with an addition."}
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

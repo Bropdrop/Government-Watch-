@@ -1,0 +1,29 @@
+{
+  "case_id": "h01_c252_first_third",
+  "status": "rejected",
+  "reason": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning",
+  "requests_made": 2,
+  "model_api_calls": 0,
+  "captured_sources": [
+    {
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/first-reading",
+      "kind": "html",
+      "sha256": "e985806aee2292252559d9587f51fe904a3cedaef1a60c9f9e6e74490b224662",
+      "bytes": 43613,
+      "retrieved_at_utc": "2026-12-02T16:51:47.803802+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "file": "attempt_sources/01.html"
+    },
+    {
+      "url": "https://www.parl.ca/Content/Bills/441/Private/C-252/C-252_1/C-252_E.xml",
+      "kind": "xml",
+      "sha256": "6bb12992cbbf517ca622c9efa4e1bdcbba90d595e2bf94263ff04c813c6396f1",
+      "bytes": 10386,
+      "retrieved_at_utc": "2026-12-02T16:51:50.794387+00:00",
+      "http_status": 200,
+      "content_type": "text/xml",
+      "file": "attempt_sources/02.xml"
+    }
+  ]
+}

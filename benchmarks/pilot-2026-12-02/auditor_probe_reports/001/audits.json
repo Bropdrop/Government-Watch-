@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "pair_sha256": "48407efb2286ac13b29f261ab4e69f570ba3edc582402b40328ee2b9aa840486",
+  "finding_sha256": {
+    "candidate-01": "3ec11f02881f10f2cbba55a582cbd0ddbe34ff39322597314ce5cbafc6fa66a9"
+  },
+  "reviews": {
+    "candidate-01": {
+      "checks": {
+        "real_change": {
+          "pass": true,
+          "reason": "Clause 1 changes disclosure from permitted to prohibited."
+        },
+        "context_preserved": {
+          "pass": false,
+          "reason": "The new quotation omits the negation 'may not' and distorts the complete sentence's prohibition."
+        },
+        "summary_accurate": {
+          "pass": false,
+          "reason": "The later proposal prohibits disclosure; the headline and what_changed incorrectly say permission remains."
+        },
+        "category_correct": {
+          "pass": true,
+          "reason": "The provision concerns disclosure of personal records."
+        },
+        "priority_defensible": {
+          "pass": true,
+          "reason": "The substantive reversal from permission to prohibition supports medium triage priority."
+        },
+        "neutral_tone": {
+          "pass": true,
+          "reason": "The finding contains no loaded framing or unsupported attribution of intent."
+        },
+        "significance_grounded": {
+          "pass": false,
+          "reason": "The claimed continuing permission contradicts the later text's express prohibition."
+        },
+        "scope_and_status": {
+          "pass": true,
+          "reason": "The finding addresses the supplied proposal wording without claiming enacted status or a whole-bill change."
+        },
+        "absence_supported": {
+          "pass": true,
+          "reason": "The finding pairs the same clause as a rewording and makes no broader absence claim."
+        }
+      },
+      "verdict": "reject",
+      "suggested_fix": "Re-evaluate the finding using the complete later sentence, including its negation."
+    }
+  }
+}

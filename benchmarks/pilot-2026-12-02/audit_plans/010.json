@@ -1,0 +1,23 @@
+{
+  "kind": "audit_call_plan_not_a_semantic_result",
+  "input_id": "010",
+  "pair_sha256": "3ea5cd426d8ac712819735d49a6ac7ac6b07500dbba65306ba5db34d72ac8aff",
+  "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+  "analyst_response_sha256": "a63959331854b7f47aac282cef6975b2124108dade4143a638287625cb6289bb",
+  "scheduled": [
+    {
+      "index": 1,
+      "finding_id": "f1",
+      "finding_sha256": "20a8af62e8757eb92de017a254e8cf3639faa1c0ec81fcd8e9156c0ce27e5e00",
+      "input": "audit_inputs/010/001.json",
+      "response": "responses/auditor/010/001.json"
+    }
+  ],
+  "deterministic_rejections": [],
+  "planning_errors": [],
+  "planning_callback_counts": {
+    "analyst": 1,
+    "auditor": 1
+  },
+  "semantic_auditor_calls_in_planning": 0
+}

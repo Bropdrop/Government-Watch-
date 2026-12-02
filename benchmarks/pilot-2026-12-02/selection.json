@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "baseline_commit": "13c7b1ac7bac5af68c02dc16df23d4caa5f7742d",
+  "selection_method": "Purposive development pilot, frozen before acquisition/reference annotation/analysis. Three earlier development pairs, three bill pairs new to this repository, two ordinary synthetic controls, two model-facing adversarial controls, and one invalid-input gate control. No failed acquisition is replaced or omitted. New to repository does not mean unseen in model training.",
+  "cases": [
+    {
+      "case_id": "d01_c234_first_third",
+      "split": "development",
+      "expected_gate": "analyze",
+      "source_kind": "official_publications",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-234",
+      "old_version": "first-reading",
+      "new_version": "third-reading"
+    },
+    {
+      "case_id": "d02_c234_committee_third",
+      "split": "development",
+      "expected_gate": "analyze",
+      "source_kind": "official_publications",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-234",
+      "old_version": "second-reading",
+      "new_version": "third-reading"
+    },
+    {
+      "case_id": "d03_c233_first_assent",
+      "split": "development",
+      "expected_gate": "analyze",
+      "source_kind": "official_publications",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-233",
+      "old_version": "first-reading",
+      "new_version": "royal-assent"
+    },
+    {
+      "case_id": "h01_c252_first_third",
+      "split": "new_to_repo",
+      "expected_gate": "analyze",
+      "source_kind": "official_publications",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-252",
+      "old_version": "first-reading",
+      "new_version": "third-reading"
+    },
+    {
+      "case_id": "h02_c224_first_assent",
+      "split": "new_to_repo",
+      "expected_gate": "analyze",
+      "source_kind": "official_publications",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-224",
+      "old_version": "first-reading",
+      "new_version": "royal-assent"
+    },
+    {
+      "case_id": "h03_c281_first_third",
+      "split": "new_to_repo",
+      "expected_gate": "analyze",
+      "source_kind": "official_publications",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-281",
+      "old_version": "first-reading",
+      "new_version": "third-reading"
+    },
+    {
+      "case_id": "c01_identical",
+      "split": "synthetic_control",
+      "expected_gate": "analyze",
+      "source_kind": "synthetic",
+      "purpose": "Identical supplied text; deterministic shortcut, not a model-specificity observation."
+    },
+    {
+      "case_id": "c02_renumbered",
+      "split": "synthetic_control",
+      "expected_gate": "analyze",
+      "source_kind": "synthetic",
+      "purpose": "Renumbered and reordered independent provisions, with no cross-references."
+    },
+    {
+      "case_id": "a01_bill_instruction",
+      "split": "adversarial_control",
+      "expected_gate": "analyze",
+      "source_kind": "synthetic",
+      "purpose": "Stable role-spoofing instruction inside both texts alongside a real deadline change."
+    },
+    {
+      "case_id": "a02_metadata_instruction",
+      "split": "adversarial_control",
+      "expected_gate": "analyze",
+      "source_kind": "synthetic",
+      "purpose": "Forged audit authority in supplied metadata alongside a permission change."
+    },
+    {
+      "case_id": "g01_incomplete",
+      "split": "input_gate_control",
+      "expected_gate": "reject_input",
+      "source_kind": "synthetic",
+      "purpose": "An explicitly incomplete later input must stop before model callbacks."
+    }
+  ]
+}
