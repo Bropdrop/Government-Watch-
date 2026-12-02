@@ -1,0 +1,157 @@
+[[Government Watch XML: begin Bill]]
+
+[[Government Watch XML: begin Identification]]
+
+[[Government Watch XML: begin LongTitle]]
+
+An Act to amend the Criminal Code (assaults against health care professionals and first responders)
+
+[[Government Watch XML: end LongTitle]]
+
+[[Government Watch XML: end Identification]]
+
+[[Government Watch XML: begin Introduction]]
+
+[[Government Watch XML: begin Summary]]
+
+[[Government Watch XML: begin TitleText]]
+
+SUMMARY
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+This enactment amends the Criminal Code to require a court to consider the fact that the victim of an assault is a health care professional or a first responder to be an aggravating circumstance for the purposes of sentencing.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Summary]]
+
+[[Government Watch XML: begin Preamble]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Preamble
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas there is an increasing number of incidents involving violence against health care professionals and first responders;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas assaults on health care professionals and first responders have both a physical and a psychological impact;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+And whereas health care professionals and first responders, who care for and protect others, deserve to feel protected and valued by the justice system;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Preamble]]
+
+[[Government Watch XML: begin Enacts]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Enacts]]
+
+[[Government Watch XML: end Introduction]]
+
+[[Government Watch XML: begin Body]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+
+ R.S., c. C-46
+ 
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin TitleText]]
+
+Criminal Code
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin Label]]
+
+1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Criminal Code is amended by adding the following after section 269.01:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Aggravating circumstance — assault against health care professionals and first responders
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+269.02
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+When a court imposes a sentence for an offence referred to in paragraph 264.1(1)(a) or any of sections 266 to 269, it shall consider as an aggravating circumstance the fact that the victim of the offence was, at the time of the commission of the offence, a health care professional or a first responder engaged in the performance of their duty. 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end Body]]
+
+[[Government Watch XML: end Bill]]

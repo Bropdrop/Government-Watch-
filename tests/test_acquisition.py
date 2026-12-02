@@ -87,7 +87,7 @@ class AcquisitionTests(unittest.TestCase):
             modern = create_bundle(Path(temp) / "modern")
             legacy = create_bundle(Path(temp) / "legacy", extraction_version="1.0")
             for side in ("old", "new"):
-                self.assertEqual(modern["manifest"]["sources"][side]["extraction_metadata"]["version"], "1.1")
+                self.assertEqual(modern["manifest"]["sources"][side]["extraction_metadata"]["version"], "1.2")
                 self.assertEqual(legacy["manifest"]["sources"][side]["extraction_metadata"]["version"], "1.0")
                 self.assertNotEqual(modern["pair"][side]["text"], legacy["pair"][side]["text"])
                 self.assertIn("[[Government Watch XML:", modern["pair"][side]["text"])
@@ -205,6 +205,10 @@ class AcquisitionTests(unittest.TestCase):
             path.write_bytes(changed)
             manifest = read_json(output / "manifest.json")
             manifest["sources"]["old"]["html"].update(bytes=len(changed), sha256=hashlib.sha256(changed).hexdigest())
+            # Rebind the new discovery record as well: even an internally
+            # rehashed source must not bypass the independent pair/tab gate.
+            manifest["sources"]["old"]["discovery"] = discover_document(
+                changed, manifest["sources"]["old"]["html"]["url"], discovery_profile="1.2")
             write_json(output / "manifest.json", manifest)
             with self.assertRaisesRegex(ContractError, "advertise"):
                 verify_bundle(output)

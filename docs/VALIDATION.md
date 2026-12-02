@@ -1,5 +1,139 @@
 # Alpha validation record
 
+## Milestone 5: version 0.5.0a1
+
+December 2, 2026. **268 offline tests pass locally.** Extraction profile 1.2
+recovers all four previously rejected development pairs, preserves narrowly
+supported continued-definition and amendment-fragment context, and checks
+publication-specific HTML title evidence against XML. Historical profiles 1.0
+and 1.1 retain their recorded reconstruction behavior.
+
+The [new extraction report](../benchmarks/extraction-1.2-2026-12-02/RESULTS.md)
+keeps development recovery separate from the new evaluation:
+
+| Split | Complete source pairs | Profile 1.1 reconstructed | Profile 1.2 reconstructed |
+| --- | ---: | ---: | ---: |
+| Four earlier failures used for development | 4/4 | 0/4 | 4/4 |
+| Six new pairs retrieved after freeze | 5/6 | 2/6 | 2/6 |
+
+**There is no demonstrated coverage increase on the new six-pair sample.**
+C-275 and C-280 reconstruct under both profiles. C-241, C-291 and C-320 reject
+unsupported XML. C-318 remains unavailable under both profiles because the
+later-publication request returned HTTP 302 and redirects were disabled. This
+does not establish publication absence. All ten selections and twenty profile
+outcomes remain in the [machine-readable results](../benchmarks/extraction-1.2-2026-12-02/summary.json).
+The six new cases required 23 fresh requests and retained 22 source files; the
+four development pairs reuse 16 original HTML/XML files without new requests.
+The separate [post-evaluation diagnosis](../benchmarks/extraction-1.2-2026-12-02/FAILURE_DIAGNOSIS.md)
+locates the actual profile 1.2 blockers: a paragraph marginal note in C-241,
+a defined term in a marginal note in C-291, and `reference-type="standard"` in
+C-320. The last is an attribute-value failure, not a detected stage mismatch.
+Later unsupported forms are recorded separately; no outcome or code changed.
+
+Selection was committed at `b4dd86f5690af830bca051240f45cec3f5cda6a6` before
+new-source retrieval or inspection. The final execution revision is
+`27dde1823af4dbe19b1db9d71167f09e444674ca`; its 22 protected runtime, packaged
+resource and runner files are bound in the [freeze record](../benchmarks/extraction-1.2-2026-12-02/execution.json),
+committed at `9afcb41f8cf1789aa986c55b88052c159f239845` before retrieval.
+The freeze records `2026-12-02T19:18:34.835475+00:00`. No protected code was
+changed after the new evaluation. Recorded Git bindings and UTC ordering prove
+record consistency within the checked environment, not authenticated clocks or
+external retrieval events. Profile 1.1 runs here as the retained convention in
+the frozen new code; it is not a fresh execution of the old release.
+
+### Source retention and publication metadata
+
+The separate source-first development review sealed its inventory before
+reading outputs. Across eight XMLs it checked **453 source-wording segments**,
+**38,428 source characters**, **1,608 generated segments**, **23 heading levels**,
+**16 Clause blocks** and **one continued-definition relation**. Eight cover/body
+publication-title pairs, including two legacy layouts, match the retained HTML
+and XML evidence. No concrete retention gap was detected within that scope.
+See the [source inventory and review](../benchmarks/extraction-1.2-2026-12-02/retention_review/development-review.md).
+
+Canonical wording and generated context remain separately typed. Continued
+definitions retain exact limiting language and a checked relation to the
+preceding definition. General page display titles remain separate from the
+selected publication's cover/body titles. Only whitespace collapse and the
+U+2019-to-ASCII-apostrophe rule apply to the metadata comparison; source strings
+are unchanged. The title review checks lexical HTML context and source binding,
+not browser-rendered visibility. Procedurally separate assistant review does
+not establish independent human or legal qualification.
+
+A fresh assistant source inventory covered all eleven retained evaluation XMLs
+and eleven HTML files before output access, and was committed at
+`7f8bd36733f6fd5c57cb6591b5f2c871d1905c79`. Its subsequent
+[evaluation review](../benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation-review.md)
+passes the four successful profile 1.2 publications: **463 XML elements**,
+**206 exact source segments**, **18,451 source characters**, **336 rendered
+blocks**, **680 generated segments** and **8 heading levels**. The read-only
+checker reproduces the review without importing production code or making
+network/model calls. The three rejected pairs and one unavailable pair remain
+null/unscored for retention. Profile 1.1 outcomes are bound for consistency,
+but their source retention is not separately scored in this review.
+
+None of the eleven fresh XMLs contains Clause or ContinuedDefinition nodes,
+and all four successful publications use named title selectors. These fresh
+passes cannot qualify the continued-definition/Clause forms or legacy title
+tables; those remain supported by development sources and targeted controls.
+
+### Security observations
+
+An intermediate implementation rescanned sibling definitions for every
+continuation. The repair indexes terms once per SectionPiece. The retained
+[before/after observation](../benchmarks/extraction-1.2-2026-12-02/security_review/results.json)
+reduces deterministic visits for 100, 200 and 400 definition pairs from
+10,200/40,400/160,800 to 300/600/1,200. The accepted 100-pair case retains identical
+canonical and source-sequence hashes; larger cases still hit the canonical text
+limit. All **14 XML controls**, **22 title controls** and **three scaling inputs**
+pass the offline reproducer. Positive controls are included; these counts are
+not an attack-resistance percentage.
+
+The benchmark now verifies committed code, selection and freeze bindings and
+recorded chronological consistency. Git readers disable replacement views,
+remove inherited Git routing/configuration, pin the work tree and disable lazy
+fetches and global/system configuration. **Ten real-Git/unit regressions** pass.
+The [final harness review](../benchmarks/extraction-1.2-2026-12-02/security_review/harness_review_final.json)
+distinguishes these tests from the secondary reviewer's reported intermediate
+Git-reference bypass. That reviewer's turn was interrupted by an automated
+content check before final sign-off. The primary worker completed the fixes and
+executed the retained checks. No final independent Git-replacement before/after
+replay or independent security sign-off is claimed.
+
+### Offline verification and preservation
+
+The new verifier passes all **10 selected pairs**, **20 profile outcomes**,
+**38 retained source files** and **8 successful bundle reconstructions**, with
+zero network or model calls. The historical wrapper checks **129 immutable
+files**, exports the old frozen revision
+`5032e903fd66d58a5a7a16f9adbd60eb4097488f` for its original verifier and separately
+reconstructs all five saved profile 1.1 bundles with current code. The original
+analysis pilot, prior extraction corpus and three old extraction runners remain
+unchanged. In particular, the prior new-source result remains **2/6**.
+The preserved-revision replay passes all 18 earlier profile outcomes, 36 source
+files and five historical bundle reconstructions; the separate current-code
+check also passes those five legacy bundles.
+
+```sh
+python -m unittest discover -s tests -v
+python scripts/verify_extraction_v12.py
+python scripts/verify_historical_extraction.py
+python benchmarks/extraction-1.2-2026-12-02/retention_review/development_verify_retention.py
+python -B benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation_verify_retention.py
+python benchmarks/extraction-1.2-2026-12-02/security_review/reproduce_v12_security.py
+```
+
+These revision checks require complete local Git history. The workflow now adds
+four gates on Python 3.11–3.13: new extraction replay, development retention,
+evaluation retention and the XML/title security reproducer. It uses the
+pinned-history wrapper for the previous extraction benchmark. Remote CI results
+must be checked at the actual commit; local tests and workflow configuration do
+not establish a passing remote run. **No model API calls or new legislative
+findings were generated.** This milestone measures bounded extraction coverage
+and source consistency, not precision, recall, current law, legal effect,
+publisher authentication or general adversarial safety. The new canonical
+representation still needs interpretation-layer qualification.
+
 ## Milestone 4: version 0.4.0a1
 
 December 2, 2026. **231 offline tests pass locally.** Profile 1.1 extends the

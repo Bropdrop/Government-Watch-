@@ -334,6 +334,9 @@ class XmlCoverageProfileTests(unittest.TestCase):
 
     def parse(self, case="r01_c252", side="old", *, raw=None, **options):
         original, request = self.source(case, side)
+        # This class preserves the profile 1.1 development regressions even
+        # after the application default advances to a newer profile.
+        options.setdefault("extraction_version", "1.1")
         return parse_bill_xml(original if raw is None else raw, **request, **options)
 
     @staticmethod

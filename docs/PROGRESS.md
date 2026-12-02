@@ -56,8 +56,73 @@ pairs. The splits remain separate in the [extraction results](../benchmarks/extr
 The additional source-first review inventoried all twelve XML snapshots before
 reading outputs and found no retention gap in the four successful outputs;
 the four rejected pairs remain unscored for retention.
-There are now **231 local tests**. This remains a developer alpha with limited
+That milestone passed **231 local tests**. It remained a developer alpha with limited
 source coverage, without production model API or independent human qualification.
+
+Milestone 5, version **0.5.0a1**, recovers those four rejected development pairs
+with profile 1.2. Narrowly supported amendment fragments, inline forms,
+continued-definition associations and publication-title contexts retain exact
+logical source wording and separately identified generated context. Profiles
+1.0 and 1.1 preserve their historical reconstruction behavior. The source-first
+development review checked eight XMLs, 453 source segments, 38,428 source
+characters, 1,608 generated segments, 23 heading levels, 16 Clause blocks, one
+continuation relation and eight publication-title pairs. No concrete retention
+gap was detected within that scope.
+
+The next six pairs were fixed before retrieval and fetched after the execution
+freeze. **Both profiles 1.1 and 1.2 reconstruct 2/6: C-275 and C-280.** C-241,
+C-291 and C-320 reject unsupported XML. C-318 is unavailable after the selected
+later-publication request returned HTTP 302; the client did not follow it, and
+publication absence is not established. The 23 fresh requests retained 22
+source files. Every selection remains counted. **The development recovery does
+not demonstrate increased coverage on the new sample.** See the
+[profile 1.2 results](../benchmarks/extraction-1.2-2026-12-02/RESULTS.md).
+
+The fresh source inventory was sealed before output review. The four successful
+profile 1.2 publications pass source retention: 206 exact source segments,
+18,451 source characters, 336 rendered blocks, 680 generated segments and eight
+heading levels. The other four pairs remain unscored. No fresh XML contains
+Clause or ContinuedDefinition, and all successful titles use named selectors;
+these passes do not qualify those XML forms or legacy title tables.
+
+Security review reproduced quadratic work in continuation checks, repaired
+with a per-section term index. Fourteen XML controls, twenty-two title controls
+and three scaling inputs pass; ten Git/record-binding regressions also pass.
+The separate reviewer was interrupted by an automated content check before
+final Git sign-off; the primary worker completed the defensive changes and
+checks. No final independent security sign-off is claimed. Local validation is
+**268 tests**, and the new offline verifier replays ten pairs, twenty profile
+outcomes, 38 retained source files and eight successful bundles. It uses zero
+network or model calls. The old corpora and three old extraction runners stay
+byte-identical, with the earlier 2/6 result unchanged; a pinned-history wrapper
+verifies them and current code reconstructs all five prior 1.1 bundles.
+
+## Current checkpoint
+
+Working branch: `feat/xml-coverage-profile-1-2`. The protected runtime is frozen
+at `27dde1823af4dbe19b1db9d71167f09e444674ca`; freeze commit
+`9afcb41f8cf1789aa986c55b88052c159f239845` precedes retrieval. All development and
+new evaluation sources/outcomes are committed at
+`2549f27d1b45cddbc50eee0378772300b9696b8a`. Resume from the
+[execution record](../benchmarks/extraction-1.2-2026-12-02/execution.json),
+[run bindings](../benchmarks/extraction-1.2-2026-12-02/run.json) and
+[summary](../benchmarks/extraction-1.2-2026-12-02/summary.json), keeping the two
+splits and all failures intact. Do not alter frozen runtime or old benchmark
+records to change this result. The [final evaluation-retention review](../benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation-review.md)
+and its read-only checker are complete and pass locally. The workflow adds four
+new gates for extraction replay, both retention checks and the XML/title
+reproducer. This documentation checkpoint records completed local validation;
+commit-specific remote integration and merge status remain in the
+[Actions history](https://github.com/Bropdrop/Government-Watch-/actions) and
+[pull-request history](https://github.com/Bropdrop/Government-Watch-/pulls?q=is%3Apr).
+
+The fresh evaluation source inventory is sealed at
+`7f8bd36733f6fd5c57cb6591b5f2c871d1905c79` before output review. It includes all
+eleven retained XMLs and eleven HTML files, including rejected cases and C-318's
+earlier publication. None of these XMLs has Clause or ContinuedDefinition
+nodes, so this new sample cannot independently qualify those added forms.
+Replay the review without writes using
+`python -B benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation_verify_retention.py`.
 
 ## Preservation
 
@@ -75,17 +140,24 @@ source coverage, without production model API or independent human qualification
 | `5b4c024ecf45f5ac0da122a6c4e16cf1dd18c6a7` | Fixed three development and six additional extraction selections. |
 | `076350824f9cc6f58cb03e4a677126856793330d` | Profile 1.1 production code and extraction scripts frozen before additional source retrieval. |
 | `870113c09e89240febd0aa34973f126e6f399f07` | Execution freeze and development source-retention review recorded before evaluation. |
+| `9f05c570c2bba4ab50260c643ad5cb3c754dfc48` | Merged profile 1.1 milestone; profile 1.2 baseline. |
+| `b4dd86f5690af830bca051240f45cec3f5cda6a6` | Fixed four development and six new profile 1.2 evaluation pairs. |
+| `e7c76fe1df16b6fa858e7be8a1be580d24b1f689` | Development source inventory sealed before extraction-output review. |
+| `27dde1823af4dbe19b1db9d71167f09e444674ca` | Final profile 1.2 runtime and runners, including packaged-resource bindings. |
+| `9afcb41f8cf1789aa986c55b88052c159f239845` | Profile 1.2 execution freeze committed before six new-source retrieval attempts. |
+| `2549f27d1b45cddbc50eee0378772300b9696b8a` | All ten profile 1.2 comparison outcomes and 38 retained source files. |
+| `7f8bd36733f6fd5c57cb6591b5f2c871d1905c79` | Fresh evaluation source inventory sealed before output review. |
 
 Later documentation/report checkpoints are recorded in Git history.
 
 ## Next
 
-1. Use the four retained additional-pair failures as the next development inputs.
-   The [read-only diagnosis](../benchmarks/extraction-2026-12-02/failure_diagnosis.md)
-   identifies bounded presentation/inline forms, nested amendment clauses,
-   continued definitions and publication-specific title matching. Add explicit
-   retention, ancestry and ambiguity fixtures; freeze a new execution before
-   retrieving a new evaluation list. Preserve this milestone's 2/6 result unchanged.
+1. Use the [read-only failure diagnosis](../benchmarks/extraction-1.2-2026-12-02/FAILURE_DIAGNOSIS.md)
+   to scope marginal-note/defined-term nesting, external-reference values and
+   paragraph amendment support. Investigate C-318 availability separately.
+   Follow development with another fixed list and committed execution before
+   new source retrieval. Preserve both six-pair 2/6 results unchanged; recovery
+   of known failures stays separate from any claim about new sources.
 2. Independent human reference annotations and a production-model run with an
    explicit model and bounded budget. No model API requests or credits were used
    during this build; assistant-mediated results are labeled separately.

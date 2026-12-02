@@ -13,7 +13,7 @@ import http.client
 import math
 import re
 import threading
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, datetime, timezone
 from email.message import Message
 from html.parser import HTMLParser
@@ -250,6 +250,319 @@ class _DiscoveryParser(HTMLParser):
         raise ParliamentHTTPError("Unsupported declaration in the HTML source.")
 
 
+@dataclass(eq=False)
+class _TitleNode:
+    tag: str
+    attrs: dict[str, str]
+    parent: Any
+    path: str
+    order: int
+    content: list[Any] = field(default_factory=list)
+    child_counts: dict[str, int] = field(default_factory=dict)
+
+    @property
+    def children(self):
+        return [item for item in self.content if isinstance(item, _TitleNode)]
+
+
+class _PublicationTitleParser(HTMLParser):
+    """Bounded lexical HTML tree for the two observed publication title layouts.
+
+    This is deliberately stricter than browser error recovery. It neither runs
+    page scripts nor interprets CSS. Selected title paths must use the bounded
+    static markup below; malformed nesting cannot manufacture a title scope.
+    """
+
+    VOID = frozenset({"area", "base", "br", "col", "embed", "hr", "img", "input",
+                      "link", "meta", "param", "source", "track", "wbr"})
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.root = _TitleNode("document", {}, None, "", -1)
+        self.stack = [self.root]
+        self.nodes: list[_TitleNode] = []
+
+    def handle_starttag(self, tag, attrs):
+        if len(self.nodes) >= 200_000 or len(self.stack) > 64 or len(attrs) > 64:
+            raise ParliamentHTTPError("HTML publication title resource limit exceeded.")
+        values = {}
+        for key, value in attrs:
+            if key in values:
+                raise ParliamentHTTPError("Duplicate attributes make publication title context ambiguous.")
+            values[key] = value or ""
+        parent = self.stack[-1]
+        parent.child_counts[tag] = parent.child_counts.get(tag, 0) + 1
+        node = _TitleNode(tag, values, parent,
+                          f"{parent.path}/{tag}[{parent.child_counts[tag]}]", len(self.nodes))
+        parent.content.append(node)
+        self.nodes.append(node)
+        if tag not in self.VOID:
+            self.stack.append(node)
+
+    def handle_endtag(self, tag):
+        if tag in self.VOID or len(self.stack) == 1 or self.stack[-1].tag != tag:
+            raise ParliamentHTTPError("Unbalanced HTML publication markup is unsupported.")
+        self.stack.pop()
+
+    def handle_startendtag(self, tag, attrs):
+        if tag not in self.VOID:
+            raise ParliamentHTTPError("Self-closing non-void HTML elements are unsupported.")
+        self.handle_starttag(tag, attrs)
+
+    def handle_data(self, data):
+        self.stack[-1].content.append(data)
+
+    def close(self):
+        super().close()
+        if len(self.stack) != 1:
+            raise ParliamentHTTPError("Unclosed HTML publication markup is unsupported.")
+
+
+def _title_require(condition: bool, message: str) -> None:
+    if not condition:
+        raise ParliamentHTTPError(message)
+
+
+def _publication_title_key(value: str) -> str:
+    """Only observed metadata typography: whitespace and right apostrophe.
+
+    Original HTML/XML title strings remain unchanged in the evidence. Do not
+    apply Unicode compatibility, case, other punctuation or fuzzy matching.
+    """
+    return _space(value).replace("\u2019", "'")
+
+
+def _style_properties(value: str) -> dict[str, str]:
+    _title_require(len(value) <= 2000 and not re.search(r"[\\{}@]|/\*|\*/", value),
+                   "Unsupported CSS in publication title context.")
+    output = {}
+    for part in value.split(";"):
+        if not part.strip():
+            continue
+        match = re.fullmatch(r"\s*([A-Za-z-]+)\s*:\s*(.*?)\s*", part)
+        _title_require(match is not None and bool(match[2]), "Malformed title-context style.")
+        key, item = match[1].lower(), _space(match[2]).lower()
+        _title_require(key not in output or output[key] == item,
+                       "Conflicting title-context style declarations.")
+        output[key] = item
+    return output
+
+
+def _safe_title_node(node: _TitleNode) -> None:
+    attrs = node.attrs
+    allowed_attributes = {"id", "class", "lang", "xml:lang", "style", "ext:n", "ext:source",
+                          "xmlns:ext", "xmlns:mathml", "width", "valign", "tabindex",
+                          "heading-merge-host", "heading-merge-target"}
+    _title_require(set(attrs) <= allowed_attributes,
+                   "Unsupported attributes in publication title context.")
+    namespaces = {"xmlns:ext": "urn:com:bfc:xslfo:extension",
+                  "xmlns:mathml": "http://www.w3.org/1998/Math/MathML"}
+    _title_require(all(key not in attrs or attrs[key] == value for key, value in namespaces.items()),
+                   "Unsupported namespace in publication title context.")
+    _title_require("id" not in attrs or attrs["id"] in
+                   {"publicationContent", "flow-content", "bill-content-target"},
+                   "Unsupported identifier in publication title context.")
+    _title_require(not any(key.startswith("on") for key in attrs)
+                   and not {"hidden", "inert", "aria-hidden", "contenteditable", "dir"}.intersection(attrs),
+                   "Hidden or active publication title context is unsupported.")
+    for key in ("lang", "xml:lang"):
+        _title_require(key not in attrs or attrs[key].lower() in {"en", "en-ca"},
+                       "Publication title context is not unambiguously English.")
+    if "ext:n" in attrs and attrs["ext:n"]:
+        _title_require(attrs["ext:n"].startswith("en-"),
+                       "Publication title source markers use an unsupported language.")
+    allowed_classes = {
+        "body-wrapper", "site-code-parl", "publication", "container", "row", "col-md-12",
+        "page-content", "publication-outline", "col-xs-12", "publication-container-box",
+        "publication-container", "single-page", "col-md-7", "col-lg-8", "table-cell",
+        "publication-container-content", "LongTitleMainHeading", "justified-para",
+    }
+    _title_require(set(attrs.get("class", "").split()) <= allowed_classes,
+                   "Unsupported classes in publication title context.")
+    styles = _style_properties(attrs.get("style", ""))
+    fixed = {
+        "position": {"relative"}, "text-align": {"center", "justify"},
+        "font-family": {"verdana, helvetica, sans-serif"},
+        "font-weight": {"normal", "bold"}, "text-transform": {"none"},
+        "font-style": {"normal", "italic"}, "color": {"#333"}, "width": {"100%"},
+        "font-size": {"0.75rem", "0.80rem", "0.95rem", "0.96rem", "1.16rem", "1.66rem", "1.7rem"},
+        "line-height": {"1.42857143"},
+    }
+    spacing = {"margin", "margin-top", "margin-bottom", "margin-left", "margin-right",
+               "padding-top", "padding-bottom", "letter-spacing", "border-spacing"}
+    for key, value in styles.items():
+        if key in fixed:
+            _title_require(value in fixed[key], "Unsupported publication title style value.")
+        else:
+            match = re.fullmatch(r"([0-9]+(?:\.[0-9]+)?)(?:pt|pc|mm)", value)
+            _title_require(key in spacing and match is not None and float(match[1]) <= 100,
+                           "Unsupported or concealing publication title style.")
+
+
+def _title_ancestry(node: _TitleNode) -> list[_TitleNode]:
+    path = []
+    while node.parent is not None:
+        path.append(node)
+        node = node.parent
+    return list(reversed(path))
+
+
+def _title_inline_text(node: _TitleNode, *, exclude: _TitleNode | None = None) -> str:
+    _safe_title_node(node)
+    parts = []
+    for item in node.content:
+        if isinstance(item, str):
+            parts.append(item)
+        elif item is not exclude:
+            _title_require(item.tag == "span", "Unsupported inline publication title markup.")
+            parts.append(_title_inline_text(item))
+    text = "".join(parts)
+    _title_require(len(text) <= 4000, "Publication title exceeds its text limit.")
+    return text
+
+
+def _single_title_cell(row: _TitleNode) -> _TitleNode:
+    _title_require(row.tag == "tr" and len(row.children) == 1 and row.children[0].tag == "td"
+                   and all(not item.strip() for item in row.content if isinstance(item, str)),
+                   "Unsupported publication title table row.")
+    cell = row.children[0]
+    _title_require(cell.attrs.get("lang", "").lower() in {"en", "en-ca"},
+                   "Publication title cell lacks explicit English context.")
+    _title_require(all(not item.strip() for item in cell.content if isinstance(item, str)),
+                   "Unattributed text in publication title cell.")
+    return cell
+
+
+def _title_table(cell: _TitleNode, expected_row: int) -> tuple[_TitleNode, list[_TitleNode]]:
+    row, tbody = cell.parent, cell.parent.parent
+    _title_require(row is not None and tbody is not None and tbody.tag == "tbody"
+                   and tbody.parent is not None and tbody.parent.tag == "table",
+                   "Publication title is outside the supported table structure.")
+    table = tbody.parent
+    rows = tbody.children
+    _title_require(all(item.tag == "tr" for item in rows) and len(rows) > expected_row
+                   and rows[expected_row] is row and _single_title_cell(row) is cell,
+                   "Publication title occurs in an unsupported table position.")
+    _title_require([item.tag for item in table.children] == ["colgroup", "tbody"],
+                   "Publication title table structure is ambiguous.")
+    return table, rows
+
+
+def _publication_titles(html: str, info: dict[str, Any], header: dict[str, str]) -> dict[str, Any]:
+    _title_require(info["language"] == "en", "Publication title profile 1.2 supports English only.")
+    parser = _PublicationTitleParser()
+    parser.feed(html)
+    parser.close()
+    nodes = parser.nodes
+
+    def one(predicate, message):
+        matches = [node for node in nodes if predicate(node)]
+        _title_require(len(matches) == 1, message)
+        return matches[0]
+
+    flow = one(lambda node: node.attrs.get("id") == "flow-content",
+               "Exactly one publication content region is required.")
+    content = one(lambda node: node.attrs.get("id") == "publicationContent",
+                  "Exactly one publication container is required.")
+    main = one(lambda node: node.tag == "main" and "publication" in node.attrs.get("class", "").split(),
+               "Exactly one publication main region is required.")
+    wrapper = one(lambda node: "xmlns:ext" in node.attrs,
+                  "Exactly one publication extension namespace wrapper is required.")
+    heading = one(lambda node: node.attrs.get("id", "").lower() == "tableofcontent",
+                  "Exactly one publication header is required.")
+    _title_require(flow.tag == content.tag == wrapper.tag == heading.tag == "div"
+                   and "publication-container-content" in flow.attrs.get("class", "").split()
+                   and wrapper.parent is flow and heading.parent is wrapper and heading.attrs == header
+                   and wrapper.attrs["xmlns:ext"] == "urn:com:bfc:xslfo:extension"
+                   and content in _title_ancestry(flow) and main in _title_ancestry(content),
+                   "Publication titles lack the checked document context.")
+    modern = [node for node in nodes if "longtitle" in node.attrs.get("ext:n", "").lower()]
+    legacy: dict[str, list[_TitleNode]] = {"cover": [], "body": []}
+    for node in nodes:
+        if node.tag != "div" or node.attrs.get("ext:n") != "" or node.attrs.get("lang", "").lower() != "en-ca":
+            continue
+        try:
+            style = _style_properties(node.attrs.get("style", ""))
+        except ParliamentHTTPError:
+            continue
+        if all(style.get(key) == value for key, value in
+               {"text-align": "center", "font-size": "0.95rem", "margin-top": "2pc"}.items()):
+            legacy["cover"].append(node)
+        if all(style.get(key) == value for key, value in
+               {"text-align": "justify", "font-size": "0.80rem", "margin-top": "1pc"}.items()):
+            legacy["body"].append(node)
+    if modern:
+        _title_require(not any(legacy.values()) and len(modern) == 2,
+                       "Mixed or incomplete publication title layouts are ambiguous.")
+        by_marker = {node.attrs["ext:n"]: node for node in modern}
+        _title_require(set(by_marker) == {"en-LongTitle-cover-mem", "en-LongTitle-body"},
+                       "Publication title markers are missing, duplicated or unsupported.")
+        cover, body = by_marker["en-LongTitle-cover-mem"], by_marker["en-LongTitle-body"]
+        _title_require(cover.tag == "div" and body.tag == "p"
+                       and "LongTitleMainHeading" in cover.attrs.get("class", "").split(),
+                       "Unsupported publication title elements.")
+        label_node = cover.parent
+        _title_require(label_node.tag == "div" and label_node.attrs.get("id") == "bill-content-target"
+                       and label_node.attrs.get("ext:source") == "BillNumber"
+                       and label_node.parent.tag == "h1" and label_node.parent.children == [label_node],
+                       "Cover title is outside its publication label.")
+        cell = label_node.parent.parent
+        _title_require(cell.tag == "td" and cell.children == [label_node.parent],
+                       "Cover title cell is ambiguous.")
+        cover_table, _ = _title_table(cell, 2)
+        cover_label = _space(_title_inline_text(label_node, exclude=cover))
+        layout = "named_long_titles"
+    else:
+        _title_require(all(len(items) == 1 for items in legacy.values()),
+                       "Complete unambiguous publication cover and body titles are required.")
+        cover, body = legacy["cover"][0], legacy["body"][0]
+        _title_require(cover.parent.tag == "td" and cover.parent.children == [cover],
+                       "Legacy cover title cell is ambiguous.")
+        cover_table, rows = _title_table(cover.parent, 3)
+        cell = _single_title_cell(rows[2])
+        _title_require(len(cell.children) == 1 and cell.children[0].tag == "div",
+                       "Legacy cover publication label is missing.")
+        label_node = cell.children[0]
+        cover_label = _space(_title_inline_text(label_node))
+        layout = "legacy_title_tables"
+    _title_require(body.parent.tag == "td" and body.parent.children == [body],
+                   "Publication body title cell is ambiguous.")
+    body_table, rows = _title_table(body.parent, 3)
+    label_cell = _single_title_cell(rows[2])
+    _title_require(len(label_cell.children) == 1 and label_cell.children[0].tag in {"div", "p"},
+                   "Publication body label is missing or ambiguous.")
+    body_label_node = label_cell.children[0]
+    body_label = _space(_title_inline_text(body_label_node))
+    _title_require(cover_table is not body_table and cover.order < body.order and cover_label == body_label,
+                   "Publication cover and body labels disagree or are reordered.")
+    if info["version"] == "royal-assent":
+        _title_require(re.fullmatch(r"CHAPTER [1-9][0-9]{0,4}", cover_label) is not None,
+                       "Assent publication chapter label is unsupported.")
+    else:
+        _title_require(cover_label == f"BILL {info['bill_number']}",
+                       "Publication title labels identify a different bill.")
+    allowed_tags = {"html", "body", "main", "div", "section", "table", "tbody", "tr", "td", "h1", "p", "span"}
+    for node in (cover, body, label_node, body_label_node):
+        ancestors = _title_ancestry(node)
+        _title_require(wrapper in ancestors and [ancestor.tag for ancestor in ancestors[:2]] == ["html", "body"],
+                       "Publication title lies outside the checked English document.")
+        for ancestor in ancestors:
+            _title_require(ancestor.tag in allowed_tags, "Unsupported ancestor of a publication title.")
+            _safe_title_node(ancestor)
+    cover_text, body_text = _title_inline_text(cover), _title_inline_text(body)
+    title = _space(cover_text)
+    _title_require(bool(title) and _publication_title_key(title) == _publication_title_key(body_text),
+                   "Publication cover and body titles disagree.")
+    return {
+        "layout": layout, "title": title, "publication_label": cover_label,
+        "comparison_convention": "Whitespace collapse and U+2019 to ASCII apostrophe only; source strings retained.",
+        "cover": {"path": cover.path, "selector": cover.attrs.get("ext:n") or "legacy-cover-title",
+                  "text": cover_text, "label_path": label_node.path},
+        "body": {"path": body.path, "selector": body.attrs.get("ext:n") or "legacy-body-title",
+                 "text": body_text, "label_path": body_label_node.path},
+    }
+
+
 def _publication_date(value: str | None) -> str | None:
     if not value:
         return None
@@ -262,13 +575,16 @@ def _publication_date(value: str | None) -> str | None:
         raise ParliamentHTTPError("The document header date is invalid.") from None
 
 
-def discover_document(html_bytes: bytes, requested_url: str) -> dict[str, Any]:
+def discover_document(html_bytes: bytes, requested_url: str, *, discovery_profile: str = "1.0") -> dict[str, Any]:
     """Discover explicitly labelled exports and versions; do not guess URLs."""
+    if not isinstance(discovery_profile, str) or discovery_profile not in {"1.0", "1.2"}:
+        raise ParliamentHTTPError("Unsupported HTML discovery profile.")
     info = _document_info(requested_url)
     identity = _identity(info)
     parser = _DiscoveryParser()
     try:
-        parser.feed(_source_text(html_bytes, "html"))
+        html = _source_text(html_bytes, "html")
+        parser.feed(html)
         parser.close()
     except ParliamentHTTPError:
         raise
@@ -345,7 +661,7 @@ def discover_document(html_bytes: bytes, requested_url: str) -> dict[str, Any]:
     document_id = metadata.get("documentid")
     if document_id is not None and not re.fullmatch(r"[1-9][0-9]{0,19}", document_id):
         raise ParliamentHTTPError("Document identifier is malformed.")
-    return {
+    output = {
         **info, "xml_url": exports[0], "versions": versions,
         "version_label": stage, "version_tab_label": tab_label,
         "stage_label_en": stage_en, "stage_label_fr": header.get("ext:stage-fr"),
@@ -353,6 +669,16 @@ def discover_document(html_bytes: bytes, requested_url: str) -> dict[str, Any]:
         "title": title, "page_title": page_title, "document_id": document_id,
         "institution": metadata.get("institution"),
     }
+    if discovery_profile == "1.2":
+        try:
+            titles = _publication_titles(html, info, header)
+        except ParliamentHTTPError:
+            raise
+        except (ValueError, AssertionError, RecursionError, AttributeError, IndexError):
+            raise ParliamentHTTPError("The publication title structure could not be safely read.") from None
+        output.update(discovery_profile="1.2", display_title=title,
+                      publication_title=titles["title"], publication_title_evidence=titles)
+    return output
 
 
 class _NoRedirect(request.HTTPRedirectHandler):

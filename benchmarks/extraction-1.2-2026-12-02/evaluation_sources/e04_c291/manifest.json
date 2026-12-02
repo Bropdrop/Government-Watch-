@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e04_c291",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "57ecebaa4d7e290b7b001733ab125f67978935648de95d01ba6dd693b08d0d97",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-291",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-291/C-291_1/C-291_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/royal-assent"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-06-17",
+        "title": "An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material)",
+        "page_title": "Private Member's Bill C-291 (44-1) - First Reading - An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material) - Parliament of Canada",
+        "document_id": "11890415",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:21:05.266429+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "9eae84a0f47c06901c2f2bb7dc16963164a44fc2c8eed4212c6b4e16872d2c0a",
+          "bytes": 62326
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-291/C-291_1/C-291_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:08.423074+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "512412c72e6f408d7c7bec596a849b27a204299c5547e7e8f473065bf9def63e",
+          "bytes": 18176
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-291",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-291/C-291_3/C-291_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/royal-assent"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2023-02-01",
+        "title": "An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material)",
+        "page_title": "Private Member's Bill C-291 (44-1) - Third Reading - An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material) - Parliament of Canada",
+        "document_id": "12193844",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:21:11.020707+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "883e2a1fbea2e1802d322abf057ed37df7ec6afe2db2d3221022ba2cb18e911a",
+          "bytes": 62308
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-291/C-291_3/C-291_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:13.499071+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "a5e7a0cad35c1ac5e55385c85a727c6322d430adbb1097cef9b0e32ba72b1ec0",
+          "bytes": 19482
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded",
+  "freeze_record": {
+    "commit": "9afcb41f8cf1789aa986c55b88052c159f239845",
+    "record_sha256": "a091ae4582dd18aa0ec4324d61fd212e6be8f0f8d5b1b17767b5203d3bd9fc85",
+    "committed_at_utc": "2026-12-02T19:20:17+00:00"
+  }
+}

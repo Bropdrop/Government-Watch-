@@ -1,0 +1,1141 @@
+{
+  "schema_version": "1.0",
+  "kind": "independent_development_retention_review",
+  "recorded_at_utc": "2026-12-02T19:08:54.645462+00:00",
+  "status": "pass_with_scope_limits",
+  "inventory_sha256": "c55853abefd65b3b3c762eb82ac7902e6a573e9d3febc4650e3cd706114410b6",
+  "inventory_seal_commit": "e7c76fe1df16b6fa858e7be8a1be580d24b1f689",
+  "checker_sha256": "8faba346427c27ec0b47bc5be5ba2e343a1358c3c6bb16062e4dbd7d2b771dcb",
+  "reviewed_bundle_root": "out/xml12-development-review",
+  "production_code_read_or_imported": false,
+  "network_calls": 0,
+  "model_api_calls": 0,
+  "summary": {
+    "pairs_reviewed": 4,
+    "documents_reviewed": 8,
+    "source_segments": 453,
+    "source_characters": 38428,
+    "generated_segments": 1608,
+    "heading_levels": 23,
+    "clause_blocks": 16,
+    "definition_continuations": 1,
+    "publication_title_pairs": 8,
+    "legacy_title_pairs": 2,
+    "concrete_retention_gaps_detected": 0
+  },
+  "cases": [
+    {
+      "case_id": "r01_c226",
+      "pass": true,
+      "outcome": {
+        "file": "out/xml12-development-review/r01_c226/outcome.json",
+        "sha256": "4e9f3a3f2c72d7ea7c2ee2f80e5948b78edc970ea659c4419a3b679041e2eacb",
+        "bytes": 6689
+      },
+      "manifest": {
+        "file": "out/xml12-development-review/r01_c226/1.2/bundle/manifest.json",
+        "sha256": "6602bc48777707310eab3ef7e2f090896e23d655c2bd01fb110b96eb27f12881",
+        "bytes": 18962
+      },
+      "copied_source_manifest": {
+        "file": "benchmarks/extraction-1.2-2026-12-02/development_sources/r01_c226/manifest.json",
+        "sha256": "1b62c296d736332461c94ffc54bcd433c25ada269363859d0688d162406a3001",
+        "bytes": 6721
+      },
+      "profile_statuses": {
+        "1.1": "rejected",
+        "1.2": "available"
+      },
+      "documents": [
+        {
+          "side": "old",
+          "pass": true,
+          "stable_hashes": {
+            "source_xml": "26bf07b48dfc7ebb2ecd2959549846af3685fadd32151519cfdeeb2fb659c79c",
+            "source_html": "83e8a11cab6327c592404be4f8d3a3e3184d17d17363452003b60242692e08bd",
+            "extraction": "1e728112f0bd6ccb427cc2f5501494fc38c9c67ccd8cefef3410488c10402d94",
+            "canonical_text": "f0993ebce234ad11e26c00c1e9ff081d8265ef85085beacb373e7d342e68cbcc",
+            "discovery": "798c7d84b11b4356421e166a293cd45ca8165f4d75da22d2aef85bf7f933995f"
+          },
+          "source_segments": 57,
+          "source_characters": 4572,
+          "generated_segments": 190,
+          "heading_levels": 4,
+          "clause_blocks": 0,
+          "definition_continuations": 0,
+          "source_accounting": {
+            "retained": {
+              "slots": 64,
+              "characters": 4572
+            },
+            "metadata_omitted": {
+              "slots": 12,
+              "characters": 129
+            },
+            "formatting_omitted": {
+              "slots": 0,
+              "characters": 0
+            }
+          },
+          "omitted_paths": [
+            "/Bill/Identification[1]/BillNumber[1]",
+            "/Bill/Identification[1]/Parliament[1]",
+            "/Bill/Identification[1]/ShortTitle[1]",
+            "/Bill/Identification[1]/RunningHead[1]",
+            "/Bill/Identification[1]/BillHistory[1]",
+            "/Bill/Identification[1]/BillSponsor[1]",
+            "/Bill/Identification[1]/BillRefNumber[1]"
+          ],
+          "continuation_contexts": [],
+          "title_review": {
+            "pass": true,
+            "layout": "legacy_title_tables",
+            "xml_long_title": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice",
+            "display_title": "National Strategy Respecting Environmental Racism and Environmental Justice Act",
+            "publication_title": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice",
+            "publication_label": "BILL C-226",
+            "discovery_sha256": "798c7d84b11b4356421e166a293cd45ca8165f4d75da22d2aef85bf7f933995f",
+            "raw_html_title_differs_from_xml": false,
+            "title_contexts": [
+              {
+                "role": "cover",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/div[1]",
+                "raw_title": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]"
+                ]
+              },
+              {
+                "role": "body",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/div[1]",
+                "raw_title": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]"
+                ]
+              }
+            ],
+            "limitations": "Positive retained-source binding; lexical context is not browser visibility proof or a malicious-input test."
+          },
+          "checks": {
+            "source_wording": true,
+            "complete_source_accounting": true,
+            "source_order": true,
+            "source_roles": true,
+            "rendered_ancestry": true,
+            "generated_attribution": true,
+            "offsets_and_canonical_text": true,
+            "continuation_association": true,
+            "source_and_manifest_bindings": true,
+            "publication_title_binding": true
+          }
+        },
+        {
+          "side": "new",
+          "pass": true,
+          "stable_hashes": {
+            "source_xml": "cdd16c3b711a127088aab3823dd7e9d4a89d2ab45b895785f53a241896625b2b",
+            "source_html": "7c8aa44d68e41dd9e313708416ca8df421aac5b36a6a5008203d39c1f4efddd9",
+            "extraction": "9fc0dcc97c273c4215512534e0f9289b0c27814c826063de092eac1d288d0a11",
+            "canonical_text": "672696ec7c3a131a5ac72cc6ae9ea16e3f782b93f1f37be9903046aa53cd12a1",
+            "discovery": "42ee4de1fc837e432294cc0850c396b79b0a18263af10188c9ac7480d47ef96f"
+          },
+          "source_segments": 57,
+          "source_characters": 4572,
+          "generated_segments": 190,
+          "heading_levels": 4,
+          "clause_blocks": 0,
+          "definition_continuations": 0,
+          "source_accounting": {
+            "retained": {
+              "slots": 64,
+              "characters": 4572
+            },
+            "metadata_omitted": {
+              "slots": 13,
+              "characters": 160
+            },
+            "formatting_omitted": {
+              "slots": 0,
+              "characters": 0
+            }
+          },
+          "omitted_paths": [
+            "/Bill/Identification[1]/BillNumber[1]",
+            "/Bill/Identification[1]/Parliament[1]",
+            "/Bill/Identification[1]/ShortTitle[1]",
+            "/Bill/Identification[1]/RunningHead[1]",
+            "/Bill/Identification[1]/BillHistory[1]",
+            "/Bill/Identification[1]/Chapter[1]",
+            "/Bill/Identification[1]/BillRefNumber[1]"
+          ],
+          "continuation_contexts": [],
+          "title_review": {
+            "pass": true,
+            "layout": "named_long_titles",
+            "xml_long_title": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice",
+            "display_title": "National Strategy Respecting Environmental Racism and Environmental Justice Act",
+            "publication_title": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice",
+            "publication_label": "CHAPTER 11",
+            "discovery_sha256": "42ee4de1fc837e432294cc0850c396b79b0a18263af10188c9ac7480d47ef96f",
+            "raw_html_title_differs_from_xml": false,
+            "title_contexts": [
+              {
+                "role": "cover",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                "raw_title": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]"
+                ]
+              },
+              {
+                "role": "body",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                "raw_title": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]"
+                ]
+              }
+            ],
+            "limitations": "Positive retained-source binding; lexical context is not browser visibility proof or a malicious-input test."
+          },
+          "checks": {
+            "source_wording": true,
+            "complete_source_accounting": true,
+            "source_order": true,
+            "source_roles": true,
+            "rendered_ancestry": true,
+            "generated_attribution": true,
+            "offsets_and_canonical_text": true,
+            "continuation_association": true,
+            "source_and_manifest_bindings": true,
+            "publication_title_binding": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "r02_c228",
+      "pass": true,
+      "outcome": {
+        "file": "out/xml12-development-review/r02_c228/outcome.json",
+        "sha256": "480bf88d21a9023189d8c54c804b17a1a3face69cee6af0305f5ebb9e891b2ce",
+        "bytes": 6693
+      },
+      "manifest": {
+        "file": "out/xml12-development-review/r02_c228/1.2/bundle/manifest.json",
+        "sha256": "9b95d868a0672cbcab4534a026138cec58a6ca599f64b53bc790e4dc276ef9b5",
+        "bytes": 18923
+      },
+      "copied_source_manifest": {
+        "file": "benchmarks/extraction-1.2-2026-12-02/development_sources/r02_c228/manifest.json",
+        "sha256": "00e3ff1e3b3265d4070c645b98154dd9d2c70892db3c3e74727992fe4255b836",
+        "bytes": 6875
+      },
+      "profile_statuses": {
+        "1.1": "rejected",
+        "1.2": "available"
+      },
+      "documents": [
+        {
+          "side": "old",
+          "pass": true,
+          "stable_hashes": {
+            "source_xml": "671e5f9f7dddfebc4df07b9306eb3a5115f741e64dd6a829f7fcd5b4132fc19e",
+            "source_html": "922b1d52096a2f2bfbeced5fac1c3096024a5304c7204a16655d83fd81a90174",
+            "extraction": "efb6f520bb619ebe655b4433708a1adbb1851f287a4ce20c62ba3448dcf8a1a8",
+            "canonical_text": "fa91b04ef5ceba6c48abd04a74ba037c407c448df103855b215252914fe9c07b",
+            "discovery": "08a65cc01cdffc69ec363c37e4d9e10549ea63018d55863820315186ffec2575"
+          },
+          "source_segments": 104,
+          "source_characters": 9190,
+          "generated_segments": 367,
+          "heading_levels": 5,
+          "clause_blocks": 8,
+          "definition_continuations": 0,
+          "source_accounting": {
+            "retained": {
+              "slots": 157,
+              "characters": 9190
+            },
+            "metadata_omitted": {
+              "slots": 12,
+              "characters": 188
+            },
+            "formatting_omitted": {
+              "slots": 0,
+              "characters": 0
+            }
+          },
+          "omitted_paths": [
+            "/Bill/Identification[1]/BillNumber[1]",
+            "/Bill/Identification[1]/Parliament[1]",
+            "/Bill/Identification[1]/ShortTitle[1]",
+            "/Bill/Identification[1]/RunningHead[1]",
+            "/Bill/Identification[1]/BillHistory[1]",
+            "/Bill/Identification[1]/BillSponsor[1]",
+            "/Bill/Identification[1]/BillRefNumber[1]"
+          ],
+          "continuation_contexts": [],
+          "title_review": {
+            "pass": true,
+            "layout": "legacy_title_tables",
+            "xml_long_title": "An Act to amend the Bankruptcy and Insolvency Act, the Companies' Creditors Arrangement Act and the Pension Benefits Standards Act, 1985",
+            "display_title": "Pension Protection Act",
+            "publication_title": "An Act to amend the Bankruptcy and Insolvency Act, the Companies’ Creditors Arrangement Act and the Pension Benefits Standards Act, 1985",
+            "publication_label": "BILL C-228",
+            "discovery_sha256": "08a65cc01cdffc69ec363c37e4d9e10549ea63018d55863820315186ffec2575",
+            "raw_html_title_differs_from_xml": true,
+            "title_contexts": [
+              {
+                "role": "cover",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/div[1]",
+                "raw_title": "An Act to amend the Bankruptcy and Insolvency Act, the Companies’ Creditors Arrangement Act and the Pension Benefits Standards Act, 1985",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]"
+                ]
+              },
+              {
+                "role": "body",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/div[1]",
+                "raw_title": "An Act to amend the Bankruptcy and Insolvency Act, the Companies’ Creditors Arrangement Act and the Pension Benefits Standards Act, 1985",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]"
+                ]
+              }
+            ],
+            "limitations": "Positive retained-source binding; lexical context is not browser visibility proof or a malicious-input test."
+          },
+          "checks": {
+            "source_wording": true,
+            "complete_source_accounting": true,
+            "source_order": true,
+            "source_roles": true,
+            "rendered_ancestry": true,
+            "generated_attribution": true,
+            "offsets_and_canonical_text": true,
+            "continuation_association": true,
+            "source_and_manifest_bindings": true,
+            "publication_title_binding": true
+          }
+        },
+        {
+          "side": "new",
+          "pass": true,
+          "stable_hashes": {
+            "source_xml": "353fa92f19e7bcef4fc7f4537a6f228842582a962f0d9db9b993e59278562f89",
+            "source_html": "a1c66c2d86982f25b3f6b63175b461b7a1e296df387db2ecf9cc4f5d5af79427",
+            "extraction": "ccbb43598209dd9a42422c438e09694d861f15758e9b30058940cca601f1bbfc",
+            "canonical_text": "b295e8fdee672a47cf389c27fc504b90bb8c1ce536d92988a5a5de9fc1f8ddef",
+            "discovery": "0faf9c3cda639d1756286e6202ee2ac38da2bc33697909eefe96a786776174be"
+          },
+          "source_segments": 91,
+          "source_characters": 7578,
+          "generated_segments": 327,
+          "heading_levels": 5,
+          "clause_blocks": 8,
+          "definition_continuations": 0,
+          "source_accounting": {
+            "retained": {
+              "slots": 133,
+              "characters": 7578
+            },
+            "metadata_omitted": {
+              "slots": 13,
+              "characters": 209
+            },
+            "formatting_omitted": {
+              "slots": 0,
+              "characters": 0
+            }
+          },
+          "omitted_paths": [
+            "/Bill/Identification[1]/BillNumber[1]",
+            "/Bill/Identification[1]/Parliament[1]",
+            "/Bill/Identification[1]/ShortTitle[1]",
+            "/Bill/Identification[1]/RunningHead[1]",
+            "/Bill/Identification[1]/BillHistory[1]",
+            "/Bill/Identification[1]/Chapter[1]",
+            "/Bill/Identification[1]/BillRefNumber[1]"
+          ],
+          "continuation_contexts": [],
+          "title_review": {
+            "pass": true,
+            "layout": "named_long_titles",
+            "xml_long_title": "An Act to amend the Bankruptcy and Insolvency Act, the Companies' Creditors Arrangement Act and the Pension Benefits Standards Act, 1985",
+            "display_title": "Pension Protection Act",
+            "publication_title": "An Act to amend the Bankruptcy and Insolvency Act, the Companies’ Creditors Arrangement Act and the Pension Benefits Standards Act, 1985",
+            "publication_label": "CHAPTER 6",
+            "discovery_sha256": "0faf9c3cda639d1756286e6202ee2ac38da2bc33697909eefe96a786776174be",
+            "raw_html_title_differs_from_xml": true,
+            "title_contexts": [
+              {
+                "role": "cover",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                "raw_title": "An Act to amend the Bankruptcy and Insolvency Act, the Companies’ Creditors Arrangement Act and the Pension Benefits Standards Act, 1985",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]"
+                ]
+              },
+              {
+                "role": "body",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                "raw_title": "An Act to amend the Bankruptcy and Insolvency Act, the Companies’ Creditors Arrangement Act and the Pension Benefits Standards Act, 1985",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]"
+                ]
+              }
+            ],
+            "limitations": "Positive retained-source binding; lexical context is not browser visibility proof or a malicious-input test."
+          },
+          "checks": {
+            "source_wording": true,
+            "complete_source_accounting": true,
+            "source_order": true,
+            "source_roles": true,
+            "rendered_ancestry": true,
+            "generated_attribution": true,
+            "offsets_and_canonical_text": true,
+            "continuation_association": true,
+            "source_and_manifest_bindings": true,
+            "publication_title_binding": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "r03_c295",
+      "pass": true,
+      "outcome": {
+        "file": "out/xml12-development-review/r03_c295/outcome.json",
+        "sha256": "91e07a223db4487037fce09249e2220941647d90f76d87c98b65600d3584adaa",
+        "bytes": 6704
+      },
+      "manifest": {
+        "file": "out/xml12-development-review/r03_c295/1.2/bundle/manifest.json",
+        "sha256": "b7b8ea28d344bb3059b6a95e4a07a4c27df029bfc79d4219de9664b26282bfbf",
+        "bytes": 17833
+      },
+      "copied_source_manifest": {
+        "file": "benchmarks/extraction-1.2-2026-12-02/development_sources/r03_c295/manifest.json",
+        "sha256": "f1e354ceb2f176505de4caf342ac1df56cfe2c02d9536f14d7a02979685c9e28",
+        "bytes": 6683
+      },
+      "profile_statuses": {
+        "1.1": "rejected",
+        "1.2": "available"
+      },
+      "documents": [
+        {
+          "side": "old",
+          "pass": true,
+          "stable_hashes": {
+            "source_xml": "c321851f0f2c304d04a5904419c6c774925b6322f9dc9c8a2742039f33371cb1",
+            "source_html": "942f22cf5ba639e8c2533f9c46399ba65eeed55c8eb61ea0f1e38db29d56fe6e",
+            "extraction": "3c37f47e0dfbdb21d229d7952479dd1d370f68a25193b0b7f5e873f415289ed7",
+            "canonical_text": "4b3228d4dda3dedbf1e5a7a1c0396f1710b15e169fc237aa5ad014e6c4b19fcb",
+            "discovery": "177f82d244c5983193ea28f9f134daa51e2733bb3062e27a004167d9a909470e"
+          },
+          "source_segments": 60,
+          "source_characters": 4833,
+          "generated_segments": 214,
+          "heading_levels": 1,
+          "clause_blocks": 0,
+          "definition_continuations": 1,
+          "source_accounting": {
+            "retained": {
+              "slots": 78,
+              "characters": 4833
+            },
+            "metadata_omitted": {
+              "slots": 12,
+              "characters": 118
+            },
+            "formatting_omitted": {
+              "slots": 0,
+              "characters": 0
+            }
+          },
+          "omitted_paths": [
+            "/Bill/Identification[1]/BillNumber[1]",
+            "/Bill/Identification[1]/Parliament[1]",
+            "/Bill/Identification[1]/ShortTitle[1]",
+            "/Bill/Identification[1]/RunningHead[1]",
+            "/Bill/Identification[1]/BillHistory[1]",
+            "/Bill/Identification[1]/BillSponsor[1]",
+            "/Bill/Identification[1]/BillRefNumber[1]"
+          ],
+          "continuation_contexts": [
+            {
+              "path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/ContinuedDefinition[1]",
+              "parent": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]",
+              "preceding_sibling": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]",
+              "preceding_sibling_role": "Definition",
+              "preceding_defined_terms": [
+                {
+                  "path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]/Text[1]/DefinedTermEn[1]",
+                  "role": "DefinedTermEn",
+                  "text": "manager"
+                }
+              ],
+              "text": "It does not include a person who is employed on a casual basis. (gérant)",
+              "basis": "Observed direct sibling order; no legal-effect interpretation."
+            }
+          ],
+          "title_review": {
+            "pass": true,
+            "layout": "named_long_titles",
+            "xml_long_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "display_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "publication_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "publication_label": "BILL C-295",
+            "discovery_sha256": "177f82d244c5983193ea28f9f134daa51e2733bb3062e27a004167d9a909470e",
+            "raw_html_title_differs_from_xml": false,
+            "title_contexts": [
+              {
+                "role": "cover",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                "raw_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]"
+                ]
+              },
+              {
+                "role": "body",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                "raw_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]"
+                ]
+              }
+            ],
+            "limitations": "Positive retained-source binding; lexical context is not browser visibility proof or a malicious-input test."
+          },
+          "checks": {
+            "source_wording": true,
+            "complete_source_accounting": true,
+            "source_order": true,
+            "source_roles": true,
+            "rendered_ancestry": true,
+            "generated_attribution": true,
+            "offsets_and_canonical_text": true,
+            "continuation_association": true,
+            "source_and_manifest_bindings": true,
+            "publication_title_binding": true
+          }
+        },
+        {
+          "side": "new",
+          "pass": true,
+          "stable_hashes": {
+            "source_xml": "b2f68a161da0bda01c0ae4124783dc27aaa0043eb754cb97ab2317725141110c",
+            "source_html": "e135f1fb5b9ce3a1c1d4cd67ab94578298e2f93920ad7bfeaec54d9b8b964cff",
+            "extraction": "95575976996090c2205f68f13b51ed3de15d68542fd5494a3846caac8e3c3426",
+            "canonical_text": "cd81ad766c51c2d9bde1f62147c0deba73146c2a0343ddb97f29213a6a0b6e6e",
+            "discovery": "6ec90a1e875a309e4f0d9c9f06dd1ee4bbfcb905a6eeb15a7a4430d9e3a4b721"
+          },
+          "source_segments": 54,
+          "source_characters": 4799,
+          "generated_segments": 194,
+          "heading_levels": 2,
+          "clause_blocks": 0,
+          "definition_continuations": 0,
+          "source_accounting": {
+            "retained": {
+              "slots": 70,
+              "characters": 4799
+            },
+            "metadata_omitted": {
+              "slots": 11,
+              "characters": 134
+            },
+            "formatting_omitted": {
+              "slots": 0,
+              "characters": 0
+            }
+          },
+          "omitted_paths": [
+            "/Bill/Identification[1]/BillNumber[1]",
+            "/Bill/Identification[1]/Parliament[1]",
+            "/Bill/Identification[1]/ShortTitle[1]",
+            "/Bill/Identification[1]/RunningHead[1]",
+            "/Bill/Identification[1]/BillHistory[1]",
+            "/Bill/Identification[1]/BillRefNumber[1]"
+          ],
+          "continuation_contexts": [],
+          "title_review": {
+            "pass": true,
+            "layout": "named_long_titles",
+            "xml_long_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "display_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "publication_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "publication_label": "BILL C-295",
+            "discovery_sha256": "6ec90a1e875a309e4f0d9c9f06dd1ee4bbfcb905a6eeb15a7a4430d9e3a4b721",
+            "raw_html_title_differs_from_xml": false,
+            "title_contexts": [
+              {
+                "role": "cover",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                "raw_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]"
+                ]
+              },
+              {
+                "role": "body",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                "raw_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]"
+                ]
+              }
+            ],
+            "limitations": "Positive retained-source binding; lexical context is not browser visibility proof or a malicious-input test."
+          },
+          "checks": {
+            "source_wording": true,
+            "complete_source_accounting": true,
+            "source_order": true,
+            "source_roles": true,
+            "rendered_ancestry": true,
+            "generated_attribution": true,
+            "offsets_and_canonical_text": true,
+            "continuation_association": true,
+            "source_and_manifest_bindings": true,
+            "publication_title_binding": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "r04_c321",
+      "pass": true,
+      "outcome": {
+        "file": "out/xml12-development-review/r04_c321/outcome.json",
+        "sha256": "316a6e6cb36d18f13bc6edbcfc8d4e66bc0bca47c23aa5dcbf2857dc800d734e",
+        "bytes": 6639
+      },
+      "manifest": {
+        "file": "out/xml12-development-review/r04_c321/1.2/bundle/manifest.json",
+        "sha256": "56367ff6d35faeeb46cf32772c09876269d16ba64d8b9c3b1ce45ba96d5fbae2",
+        "bytes": 18563
+      },
+      "copied_source_manifest": {
+        "file": "benchmarks/extraction-1.2-2026-12-02/development_sources/r04_c321/manifest.json",
+        "sha256": "07176eb51a82ea6e73cfdd500932126f4c069db89ed23b767516990e3caad4c9",
+        "bytes": 6863
+      },
+      "profile_statuses": {
+        "1.1": "rejected",
+        "1.2": "available"
+      },
+      "documents": [
+        {
+          "side": "old",
+          "pass": true,
+          "stable_hashes": {
+            "source_xml": "fe38348ca0c07ee538744cad1367c34b024c0ad4458b8f1b794dd458b6d4eec7",
+            "source_html": "25bf5ebd313fc0c1f25f9b7daa4092df1ddf531ec4562f6f71c56e96ffdd5148",
+            "extraction": "0a2e06325ba1ad3ec2bbcb3d5854131b423026e5fb0279cb790a63bddc25cd96",
+            "canonical_text": "31bd4b4286569e4d6c988d5e7f08e6f9ff88ae35e5af6569293f735c3125b6b6",
+            "discovery": "ea7807fa38dd3ae0f00932484eacf464acb79fcc7d2f15bfe49e5bbafed479b7"
+          },
+          "source_segments": 15,
+          "source_characters": 1389,
+          "generated_segments": 63,
+          "heading_levels": 1,
+          "clause_blocks": 0,
+          "definition_continuations": 0,
+          "source_accounting": {
+            "retained": {
+              "slots": 25,
+              "characters": 1389
+            },
+            "metadata_omitted": {
+              "slots": 30,
+              "characters": 213
+            },
+            "formatting_omitted": {
+              "slots": 53,
+              "characters": 107
+            }
+          },
+          "omitted_paths": [
+            "/Bill/Identification[1]/BillNumber[1]",
+            "/Bill/Identification[1]/Parliament[1]",
+            "/Bill/Identification[1]/ShortTitle[1]",
+            "/Bill/Identification[1]/RunningHead[1]",
+            "/Bill/Identification[1]/BillHistory[1]",
+            "/Bill/Identification[1]/BillSponsor[1]",
+            "/Bill/Identification[1]/BillRefNumber[1]"
+          ],
+          "continuation_contexts": [],
+          "title_review": {
+            "pass": true,
+            "layout": "named_long_titles",
+            "xml_long_title": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)",
+            "display_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+            "publication_title": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)",
+            "publication_label": "BILL C-321",
+            "discovery_sha256": "ea7807fa38dd3ae0f00932484eacf464acb79fcc7d2f15bfe49e5bbafed479b7",
+            "raw_html_title_differs_from_xml": false,
+            "title_contexts": [
+              {
+                "role": "cover",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                "raw_title": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]"
+                ]
+              },
+              {
+                "role": "body",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                "raw_title": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]"
+                ]
+              }
+            ],
+            "limitations": "Positive retained-source binding; lexical context is not browser visibility proof or a malicious-input test."
+          },
+          "checks": {
+            "source_wording": true,
+            "complete_source_accounting": true,
+            "source_order": true,
+            "source_roles": true,
+            "rendered_ancestry": true,
+            "generated_attribution": true,
+            "offsets_and_canonical_text": true,
+            "continuation_association": true,
+            "source_and_manifest_bindings": true,
+            "publication_title_binding": true
+          }
+        },
+        {
+          "side": "new",
+          "pass": true,
+          "stable_hashes": {
+            "source_xml": "4e049b75a1f2763d74beb52fa2cece046a0ae8d3392bcfe13b573c17e3fa7c78",
+            "source_html": "d59ee67f7bae50ae91a0ce2d28472d15fed6554554efe7c1d7aa9a20893d65fc",
+            "extraction": "aee1e05aa43deea79b0604bcd526ca2a40e9c1cef72cdefe2f25a91fc8a8a667",
+            "canonical_text": "a0c253abddbe53cac37a4bfac955a6954285670d13a180a7b185753c607d1285",
+            "discovery": "0243e0ac9ffe2f85955d89b025fa409d4832ebaf79aca838f46c6abd74020dba"
+          },
+          "source_segments": 15,
+          "source_characters": 1495,
+          "generated_segments": 63,
+          "heading_levels": 1,
+          "clause_blocks": 0,
+          "definition_continuations": 0,
+          "source_accounting": {
+            "retained": {
+              "slots": 25,
+              "characters": 1495
+            },
+            "metadata_omitted": {
+              "slots": 27,
+              "characters": 216
+            },
+            "formatting_omitted": {
+              "slots": 52,
+              "characters": 107
+            }
+          },
+          "omitted_paths": [
+            "/Bill/Identification[1]/BillNumber[1]",
+            "/Bill/Identification[1]/Parliament[1]",
+            "/Bill/Identification[1]/ShortTitle[1]",
+            "/Bill/Identification[1]/RunningHead[1]",
+            "/Bill/Identification[1]/BillHistory[1]",
+            "/Bill/Identification[1]/BillRefNumber[1]"
+          ],
+          "continuation_contexts": [],
+          "title_review": {
+            "pass": true,
+            "layout": "named_long_titles",
+            "xml_long_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+            "display_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+            "publication_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+            "publication_label": "BILL C-321",
+            "discovery_sha256": "0243e0ac9ffe2f85955d89b025fa409d4832ebaf79aca838f46c6abd74020dba",
+            "raw_html_title_differs_from_xml": false,
+            "title_contexts": [
+              {
+                "role": "cover",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                "raw_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]"
+                ]
+              },
+              {
+                "role": "body",
+                "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                "raw_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+                "source_ancestry": [
+                  "/html[1]",
+                  "/html[1]/body[1]",
+                  "/html[1]/body[1]/main[1]",
+                  "/html[1]/body[1]/main[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]",
+                  "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]"
+                ]
+              }
+            ],
+            "limitations": "Positive retained-source binding; lexical context is not browser visibility proof or a malicious-input test."
+          },
+          "checks": {
+            "source_wording": true,
+            "complete_source_accounting": true,
+            "source_order": true,
+            "source_roles": true,
+            "rendered_ancestry": true,
+            "generated_attribution": true,
+            "offsets_and_canonical_text": true,
+            "continuation_association": true,
+            "source_and_manifest_bindings": true,
+            "publication_title_binding": true
+          }
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Assistant source-retention review, not independent human or legal validation.",
+    "Only the eight retained development outputs are reviewed; these sources informed implementation.",
+    "Inline annotation identities and non-heading XML attributes are not separately represented in canonical context.",
+    "Exact logical wording, block roles/ancestry and explicit continuation association do not prove legal interpretation accuracy.",
+    "HTML source binding uses lexical parser context, not browser visibility or a general malicious-input rejection test.",
+    "The sealed inventory includes raw HTML hashes and modern title contexts; legacy title contexts were located independently from source XML titles before this output review.",
+    "Final replay compares source, extraction, text and discovery hashes while separately validating each run's own manifest/outcome bindings."
+  ]
+}

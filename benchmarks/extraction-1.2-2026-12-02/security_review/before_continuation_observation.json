@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-12-02T18:59:38.359275+00:00",
+  "kind": "pre_fix_continuation_complexity_observation",
+  "parser_sha256": "80b356764bbe0399c77ccbb9cb81639f168aa17978916c104f21236053db4c89",
+  "recipe": "C-295 first-publication XML; replace its first SectionPiece with N unique structured English definitions followed by their French continued definitions, as implemented in continuation_fragment().",
+  "measurements": [
+    {
+      "pairs": 100,
+      "input_bytes": 34467,
+      "input_sha256": "5af3f149e5b904a445cc8c97b18bac0d6fe68c8bbd9b946d81031dad8432a00b",
+      "seconds": 0.018748545000562444,
+      "outcome": "available"
+    },
+    {
+      "pairs": 400,
+      "input_bytes": 120567,
+      "input_sha256": "1e738aa360e625d2f859b1c25b7c682de8a02f4a8c4bb3b4ea2daec8f2a2ad31",
+      "seconds": 0.10163576800187002,
+      "outcome": "rejected_canonical_size"
+    },
+    {
+      "pairs": 1000,
+      "input_bytes": 292767,
+      "input_sha256": "d6252dd622675f8491ec8df5bf76831e20c39d3fc34afcf34381683677aa4522",
+      "seconds": 0.5446724249995896,
+      "outcome": "rejected_canonical_size"
+    },
+    {
+      "pairs": 2000,
+      "input_bytes": 581767,
+      "input_sha256": "2021e6b5cd92cb72430c3576563c699d5a30a5bdf04ae02d06a87b983ca0d7b4",
+      "seconds": 2.0102313200004573,
+      "outcome": "rejected_canonical_size"
+    }
+  ],
+  "inference": "The repeated per-continuation sibling scan is quadratic. These timings are local descriptive observations, not a stable performance threshold.",
+  "network_calls": 0,
+  "model_api_calls": 0
+}

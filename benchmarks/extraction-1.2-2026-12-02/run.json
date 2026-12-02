@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "kind": "retained_source_extraction_run",
+  "baseline_commit": "9f05c570c2bba4ab50260c643ad5cb3c754dfc48",
+  "execution_commit": "27dde1823af4dbe19b1db9d71167f09e444674ca",
+  "selection": {
+    "path": "selection.json",
+    "sha256": "57ecebaa4d7e290b7b001733ab125f67978935648de95d01ba6dd693b08d0d97"
+  },
+  "execution": {
+    "path": "execution.json",
+    "sha256": "a091ae4582dd18aa0ec4324d61fd212e6be8f0f8d5b1b17767b5203d3bd9fc85"
+  },
+  "profiles": [
+    "1.1",
+    "1.2"
+  ],
+  "outcomes": {
+    "r01_c226": {
+      "path": "results/r01_c226/outcome.json",
+      "sha256": "813bde874e2c55bd03c2ebcd46cbf4e467cb580842d7cbc6795c549816b456eb"
+    },
+    "r02_c228": {
+      "path": "results/r02_c228/outcome.json",
+      "sha256": "6e48b957edf5cceb3abca6c8f923731109cfd7d5f6a1e981669bd52b35360d78"
+    },
+    "r03_c295": {
+      "path": "results/r03_c295/outcome.json",
+      "sha256": "e3c0bf255e946a780517c837902e2e13dcab832cbb49cafb3df1a2bffe9b154f"
+    },
+    "r04_c321": {
+      "path": "results/r04_c321/outcome.json",
+      "sha256": "515e9e02fe454568094a9e20a39944c8b6c8191b79de59a2cf16a8901010f191"
+    },
+    "e01_c241": {
+      "path": "results/e01_c241/outcome.json",
+      "sha256": "ac29af62bf1c2c1b8e03a48f197587da4bb7445bce6762cdd51d303029578b96"
+    },
+    "e02_c275": {
+      "path": "results/e02_c275/outcome.json",
+      "sha256": "081a8d5c4fab992197a913c0e716584a27a385e9d05e6a41f38f563f2f8f822c"
+    },
+    "e03_c280": {
+      "path": "results/e03_c280/outcome.json",
+      "sha256": "6f27381a9a133080364c8b26e327f68b56378f1b0b13f1103cfa4ccc0c3a158e"
+    },
+    "e04_c291": {
+      "path": "results/e04_c291/outcome.json",
+      "sha256": "3f9669c839d92caa1a128d6d893996f25c3185cb72fe115d187c1e7d5a203941"
+    },
+    "e05_c318": {
+      "path": "results/e05_c318/outcome.json",
+      "sha256": "45396817418c8c83ba341e74d284da5b5a085732c2ec4064cdc49d95e57673f2"
+    },
+    "e06_c320": {
+      "path": "results/e06_c320/outcome.json",
+      "sha256": "1eeadd41e2b92a942d3e36749e90c8ae9d5fd8161ee8c30cdeae10e0a091fc75"
+    }
+  }
+}

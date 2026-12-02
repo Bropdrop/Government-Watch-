@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.0",
+  "bundle_type": "parliament_bill_versions",
+  "tool_version": "0.5.0a1",
+  "created_at_utc": "2026-12-02T19:20:48.945199+00:00",
+  "identity": {
+    "parliament": 44,
+    "session": 1,
+    "bill_number": "C-295",
+    "language": "en"
+  },
+  "pair_sha256": "ec8b66dfe7b2b949519ba7e3144bf9f2fe46350810092337124f16c160aa6596",
+  "sources": {
+    "old": {
+      "requested_version": "first-reading",
+      "html": {
+        "file": "sources/old.html",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-12-02T18:17:44.974588+00:00",
+        "sha256": "942f22cf5ba639e8c2533f9c46399ba65eeed55c8eb61ea0f1e38db29d56fe6e",
+        "status": 200,
+        "bytes": 39777
+      },
+      "xml": {
+        "file": "sources/old.xml",
+        "url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_1/C-295_E.xml",
+        "content_type": "text/xml",
+        "retrieved_at_utc": "2026-12-02T18:17:47.882592+00:00",
+        "sha256": "c321851f0f2c304d04a5904419c6c774925b6322f9dc9c8a2742039f33371cb1",
+        "status": 200,
+        "bytes": 8088
+      },
+      "text": {
+        "file": "text/old.txt",
+        "sha256": "4b3228d4dda3dedbf1e5a7a1c0396f1710b15e169fc237aa5ad014e6c4b19fcb",
+        "unicode_codepoints": 13557
+      },
+      "extraction": {
+        "file": "extraction/old.json",
+        "sha256": "3c37f47e0dfbdb21d229d7952479dd1d370f68a25193b0b7f5e873f415289ed7"
+      },
+      "extraction_metadata": {
+        "method": "parliament_bill_xml",
+        "version": "1.2",
+        "title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "short_title": "",
+        "publication_slot": "first-reading",
+        "stage": "first-reading-house",
+        "stage_text": null,
+        "chapter": null,
+        "source_sha256": "c321851f0f2c304d04a5904419c6c774925b6322f9dc9c8a2742039f33371cb1",
+        "text_sha256": "4b3228d4dda3dedbf1e5a7a1c0396f1710b15e169fc237aa5ad014e6c4b19fcb",
+        "scope": "full_bill",
+        "included_sections": [
+          "Identification/LongTitle",
+          "Introduction/Summary",
+          "Introduction/Enacts",
+          "Body"
+        ],
+        "omitted_sections": [
+          {
+            "path": "/Bill/Identification[1]/BillNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/Parliament[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 7
+          },
+          {
+            "path": "/Bill/Identification[1]/ShortTitle[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/RunningHead[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/BillHistory[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 6
+          },
+          {
+            "path": "/Bill/Identification[1]/BillSponsor[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 2
+          },
+          {
+            "path": "/Bill/Identification[1]/BillRefNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          }
+        ],
+        "counts": {
+          "elements": 136,
+          "source_text_chars": 4951,
+          "comments_ignored": 0,
+          "segments": 274,
+          "sections": 5,
+          "definitions": 2,
+          "preambles": 0,
+          "schedules": 0,
+          "page_breaks": 0,
+          "canonical_text_chars": 13557,
+          "empty_preamble_markers": 0,
+          "generated_structure_segments": 214,
+          "clauses": 0,
+          "continued_definitions": 1
+        },
+        "limits": {
+          "max_bytes": 2000000,
+          "max_depth": 64,
+          "max_elements": 50000,
+          "max_text_chars": 100000,
+          "max_source_text_chars": 2000000
+        },
+        "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF. ContinuedDefinition relation markers bind the observed continuation to its immediately preceding Definition; target XML paths are recorded separately from visible wording.",
+        "limitations": [
+          "Only the documented observed English House bill XML vocabulary is supported.",
+          "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+          "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+          "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+          "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+          "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+        ]
+      },
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-295",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_1/C-295_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-06-20",
+        "title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "page_title": "Private Member's Bill C-295 (44-1) - First Reading - An Act to amend the Criminal Code (neglect of vulnerable adults) - Parliament of Canada",
+        "document_id": "11896426",
+        "institution": "House of Commons",
+        "discovery_profile": "1.2",
+        "display_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "publication_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "publication_title_evidence": {
+          "layout": "named_long_titles",
+          "title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+          "publication_label": "BILL C-295",
+          "comparison_convention": "Whitespace collapse and U+2019 to ASCII apostrophe only; source strings retained.",
+          "cover": {
+            "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+            "selector": "en-LongTitle-cover-mem",
+            "text": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]"
+          },
+          "body": {
+            "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+            "selector": "en-LongTitle-body",
+            "text": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]"
+          }
+        }
+      }
+    },
+    "new": {
+      "requested_version": "third-reading",
+      "html": {
+        "file": "sources/new.html",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-12-02T18:17:50.913646+00:00",
+        "sha256": "e135f1fb5b9ce3a1c1d4cd67ab94578298e2f93920ad7bfeaec54d9b8b964cff",
+        "status": 200,
+        "bytes": 36765
+      },
+      "xml": {
+        "file": "sources/new.xml",
+        "url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_3/C-295_E.xml",
+        "content_type": "text/xml",
+        "retrieved_at_utc": "2026-12-02T18:17:53.647871+00:00",
+        "sha256": "b2f68a161da0bda01c0ae4124783dc27aaa0043eb754cb97ab2317725141110c",
+        "status": 200,
+        "bytes": 7786
+      },
+      "text": {
+        "file": "text/new.txt",
+        "sha256": "cd81ad766c51c2d9bde1f62147c0deba73146c2a0343ddb97f29213a6a0b6e6e",
+        "unicode_codepoints": 12724
+      },
+      "extraction": {
+        "file": "extraction/new.json",
+        "sha256": "95575976996090c2205f68f13b51ed3de15d68542fd5494a3846caac8e3c3426"
+      },
+      "extraction_metadata": {
+        "method": "parliament_bill_xml",
+        "version": "1.2",
+        "title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "short_title": "",
+        "publication_slot": "third-reading",
+        "stage": "third-reading-house",
+        "stage_text": null,
+        "chapter": null,
+        "source_sha256": "b2f68a161da0bda01c0ae4124783dc27aaa0043eb754cb97ab2317725141110c",
+        "text_sha256": "cd81ad766c51c2d9bde1f62147c0deba73146c2a0343ddb97f29213a6a0b6e6e",
+        "scope": "full_bill",
+        "included_sections": [
+          "Identification/LongTitle",
+          "Introduction/Summary",
+          "Introduction/Enacts",
+          "Body"
+        ],
+        "omitted_sections": [
+          {
+            "path": "/Bill/Identification[1]/BillNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/Parliament[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 7
+          },
+          {
+            "path": "/Bill/Identification[1]/ShortTitle[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/RunningHead[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/BillHistory[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 6
+          },
+          {
+            "path": "/Bill/Identification[1]/BillRefNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          }
+        ],
+        "counts": {
+          "elements": 123,
+          "source_text_chars": 4933,
+          "comments_ignored": 0,
+          "segments": 248,
+          "sections": 6,
+          "definitions": 2,
+          "preambles": 0,
+          "schedules": 0,
+          "page_breaks": 0,
+          "canonical_text_chars": 12724,
+          "empty_preamble_markers": 0,
+          "generated_structure_segments": 194,
+          "clauses": 0,
+          "continued_definitions": 0
+        },
+        "limits": {
+          "max_bytes": 2000000,
+          "max_depth": 64,
+          "max_elements": 50000,
+          "max_text_chars": 100000,
+          "max_source_text_chars": 2000000
+        },
+        "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF. ContinuedDefinition relation markers bind the observed continuation to its immediately preceding Definition; target XML paths are recorded separately from visible wording.",
+        "limitations": [
+          "Only the documented observed English House bill XML vocabulary is supported.",
+          "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+          "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+          "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+          "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+          "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+        ]
+      },
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-295",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_3/C-295_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2023-12-06",
+        "title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "page_title": "Private Member's Bill C-295 (44-1) - Third Reading - An Act to amend the Criminal Code (neglect of vulnerable adults) - Parliament of Canada",
+        "document_id": "12775869",
+        "institution": "House of Commons",
+        "discovery_profile": "1.2",
+        "display_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "publication_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "publication_title_evidence": {
+          "layout": "named_long_titles",
+          "title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+          "publication_label": "BILL C-295",
+          "comparison_convention": "Whitespace collapse and U+2019 to ASCII apostrophe only; source strings retained.",
+          "cover": {
+            "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+            "selector": "en-LongTitle-cover-mem",
+            "text": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]"
+          },
+          "body": {
+            "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+            "selector": "en-LongTitle-body",
+            "text": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+            "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]"
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Offline reconstruction checks saved bytes, metadata and extraction consistency; it does not authenticate a publisher signature or the recorded retrieval time.",
+    "Publication stages describe these documents, not current law or commencement.",
+    "The extractor supports a bounded, documented XML vocabulary and rejects unsupported structures.",
+    "No semantic analysis, independent review or model accuracy measurement occurs during acquisition."
+  ]
+}

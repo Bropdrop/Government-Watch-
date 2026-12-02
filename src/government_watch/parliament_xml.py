@@ -20,8 +20,8 @@ from .contracts import ContractError
 
 
 METHOD = "parliament_bill_xml"
-EXTRACTION_VERSION = "1.1"
-SUPPORTED_EXTRACTION_VERSIONS = frozenset({"1.0", "1.1"})
+EXTRACTION_VERSION = "1.2"
+SUPPORTED_EXTRACTION_VERSIONS = frozenset({"1.0", "1.1", "1.2"})
 MAX_BYTES = 2_000_000
 MAX_DEPTH = 64
 MAX_ELEMENTS = 50_000
@@ -150,6 +150,27 @@ ATTRIBUTES_1_1["Keep"] = {"svc": {"1"}}
 ATTRIBUTES_1_1["Definition"] = {"change": {"ins"}}
 ATTRIBUTES_1_1["Heading"]["level"].add("3")
 ATTRIBUTES_1_1["Section"]["type"].add("transitional")
+
+# Preserve the historical dictionaries. These additions are backed by the
+# retained C-226/C-228/C-295 development sources; new block forms also require
+# the ordering and continuation-association checks below.
+CHILDREN_1_2 = {name: set(children) for name, children in CHILDREN_1_1.items()}
+CHILDREN_1_2["MarginalNote"].add("Emphasis")
+CHILDREN_1_2["SectionPiece"].update({"Clause", "Subparagraph", "ContinuedDefinition"})
+CHILDREN_1_2["Clause"] = {"Label", "Text"}
+CHILDREN_1_2["ContinuedDefinition"] = {"Text"}
+CHILDREN_1_2["Definition"].add("Paragraph")
+CHILDREN_1_2["XRefExternal"].add("Keep")
+CHILDREN_1_2["Label"].add("Ins")
+CHILDREN_1_2["Keep"].add("Ins")
+ATTRIBUTES_1_2 = {
+    name: {key: None if values is None else set(values) for key, values in attrs.items()}
+    for name, attrs in ATTRIBUTES_1_1.items()
+}
+ATTRIBUTES_1_2["Provision"]["pointsize"] = {"10"}
+ATTRIBUTES_1_2["AmendedText"] = {"change": {"ins"}}
+ATTRIBUTES_1_2["ContinuedDefinition"] = {"change": {"ins"}}
+ATTRIBUTES_1_2["Heading"]["type"] = {"transitional"}
 
 EMBEDDED_ENACTING_FORMULAS = frozenset({
     "Now, therefore, Her Majesty, by and with the advice and consent of the Senate "
@@ -342,11 +363,56 @@ def _validate_enacting_layout(introduction: Element, extraction_version: str) ->
         _fail("embedded enacting formula requires a populated preceding preamble")
 
 
-def _validate_structure(root: Element, extraction_version: str) -> set[int]:
+def _continued_definition_targets(root: Element) -> dict[int, Element]:
+    """Bind only the observed split bilingual definition layout.
+
+    A continuation follows its structured Definition immediately. The initial
+    block names one English term and has paragraphs; the continuation supplies
+    its French term. A completed definition, orphan/repeated continuation or
+    duplicate English term cannot be treated as a safe association.
+    """
+    targets: dict[int, Element] = {}
+    for piece in root.iter("SectionPiece"):
+        # Index the fragment once. Rescanning all sibling definitions for every
+        # continuation permits quadratic work before the canonical-size gate.
+        term_counts = Counter(
+            " ".join(_text(term).split()).casefold()
+            for sibling in piece if sibling.tag == "Definition"
+            for term in sibling.iter("DefinedTermEn")
+        )
+        for position, node in enumerate(piece):
+            if node.tag != "ContinuedDefinition":
+                continue
+            if position == 0 or piece[position - 1].tag != "Definition":
+                _fail("continued definition must immediately follow its definition")
+            target = piece[position - 1]
+            head = _one(target, "Text")
+            continuation = _one(node, "Text")
+            english = list(head.iter("DefinedTermEn"))
+            french = list(continuation.iter("DefinedTermFr"))
+            if (len(english) != 1 or english[0] not in list(head)
+                    or not _text(english[0]).strip()
+                    or not any(child.tag == "Paragraph" for child in target)
+                    or len(list(target.iter("DefinedTermEn"))) != 1
+                    or any(True for _ in target.iter("DefinedTermFr"))
+                    or len(french) != 1 or french[0] not in list(continuation)
+                    or not _text(french[0]).strip()
+                    or any(True for _ in continuation.iter("DefinedTermEn"))
+                    or node.attrib.get("change") != target.attrib.get("change")):
+                _fail("unsupported or ambiguous continued-definition association")
+            term = " ".join(_text(english[0]).split()).casefold()
+            if term_counts[term] != 1:
+                _fail("continued definition has an ambiguous defined term")
+            targets[id(node)] = target
+    return targets
+
+
+def _validate_structure(root: Element, extraction_version: str) -> tuple[set[int], dict[int, Element]]:
     if root.tag != "Bill" or [child.tag for child in root] != ["Identification", "Introduction", "Body"]:
         _fail("unsupported root or top-level structure")
-    children = CHILDREN if extraction_version == "1.0" else CHILDREN_1_1
-    allowed_attributes = ATTRIBUTES if extraction_version == "1.0" else ATTRIBUTES_1_1
+    children = {"1.0": CHILDREN, "1.1": CHILDREN_1_1, "1.2": CHILDREN_1_2}[extraction_version]
+    allowed_attributes = {"1.0": ATTRIBUTES, "1.1": ATTRIBUTES_1_1,
+                          "1.2": ATTRIBUTES_1_2}[extraction_version]
     empty_markers = set() if extraction_version == "1.0" else _empty_preamble_markers(root)
     parents = {id(child): node for node in root.iter() for child in node}
     for node in root.iter():
@@ -365,7 +431,7 @@ def _validate_structure(root: Element, extraction_version: str) -> set[int]:
                 _fail("unsupported metadata date-time format")
         if any(child.tag not in children[node.tag] for child in node):
             _fail("unsupported parent-child structure; extraction stopped to avoid losing content")
-        if extraction_version == "1.1":
+        if extraction_version in {"1.1", "1.2"}:
             if node.tag == "Heading" and "level" not in node.attrib:
                 _fail("heading level is required by this extraction profile")
             if node.tag in BLOCK_LEAVES and STRUCTURE_MARKER_PREFIX in _text(node):
@@ -374,6 +440,24 @@ def _validate_structure(root: Element, extraction_version: str) -> set[int]:
                 tags = [child.tag for child in node]
                 if tags[:2] != ["Label", "Text"] or any(tag != "Subparagraph" for tag in tags[2:]):
                     _fail("unsupported paragraph label, text, or subparagraph order")
+        if extraction_version == "1.2":
+            tags = [child.tag for child in node]
+            if node.tag == "Clause" and tags != ["Label", "Text"]:
+                _fail("unsupported clause label or text order")
+            if node.tag == "Definition" and (tags[:1] != ["Text"] or any(tag != "Paragraph" for tag in tags[1:])):
+                _fail("unsupported definition text or paragraph order")
+            if node.tag == "ContinuedDefinition" and tags != ["Text"]:
+                _fail("unsupported continued-definition text order")
+            if node.tag == "SectionPiece" and tags:
+                family = {"Definition", "ContinuedDefinition"} if tags[0] == "Definition" else {tags[0]}
+                if tags[0] not in {"Definition", "Paragraph", "Subparagraph", "Clause"} or any(tag not in family for tag in tags):
+                    _fail("unsupported mixed or misordered amendment-fragment blocks")
+            if (node.tag == "Provision" and "pointsize" in node.attrib
+                    and parents[id(node)].tag != "Preamble"):
+                _fail("unsupported presentation attribute in this parent structure")
+            if (node.tag == "Heading" and "type" in node.attrib
+                    and (parents[id(node)].tag != "Body" or node.attrib.get("level") != "1")):
+                _fail("unsupported transitional heading in this parent structure")
         if (node.tag == "Heading" and node.attrib.get("level") == "3"
                 and parents[id(node)].tag != "AmendedText"):
             _fail("unsupported heading level in this parent structure")
@@ -387,11 +471,11 @@ def _validate_structure(root: Element, extraction_version: str) -> set[int]:
         if (node.tag in {"Text", "TitleText", "MarginalNote", "LongTitle"}
                 and not _text(node).strip() and id(node) not in empty_markers):
             _fail("empty substantive text block")
-        if node.tag in {"Section", "Subsection", "Paragraph", "Subparagraph"}:
+        if node.tag in {"Section", "Subsection", "Paragraph", "Subparagraph", "Clause"}:
             _one(node, "Label")
             if not _text(_one(node, "Label")).strip() or not any(n.tag == "Text" for n in node.iter()):
                 _fail("empty or unlabelled provision")
-        if node.tag in {"Definition", "Paragraph", "Subparagraph", "Provision"}:
+        if node.tag in {"Definition", "ContinuedDefinition", "Paragraph", "Subparagraph", "Clause", "Provision"}:
             _one(node, "Text")
         if node.tag == "Heading":
             _one(node, "TitleText")
@@ -403,7 +487,8 @@ def _validate_structure(root: Element, extraction_version: str) -> set[int]:
         _optional(introduction, tag)
     if not any(child.tag == "Section" for child in _one(root, "Body")):
         _fail("no substantive bill sections found")
-    return empty_markers
+    continuations = _continued_definition_targets(root) if extraction_version == "1.2" else {}
+    return empty_markers, continuations
 
 
 def _validate_source_url(source_url: str, parliament: int, session: int, bill_number: str) -> None:
@@ -435,7 +520,7 @@ def parse_bill_xml(
 
     Returned offsets are Python Unicode code points. Each segment preserves its
     logical XML source text exactly, or is explicitly labeled generated structure
-    in profile 1.1. The canonical text joins segments with two LF characters and
+    in profiles 1.1/1.2. The canonical text joins segments with two LF characters and
     adds a final LF. XML's standard entity and line-ending processing occurs
     before source strings are recorded. Profile 1.0 remains available for exact
     historical reconstruction; mixed profiles must not form a comparison pair.
@@ -452,7 +537,7 @@ def parse_bill_xml(
         _fail("invalid requested bill identity")
     _validate_source_url(source_url, parliament, session, bill_number)
     root, parse_counts = _safe_tree(raw)
-    empty_markers = _validate_structure(root, extraction_version)
+    empty_markers, continuations = _validate_structure(root, extraction_version)
     if root.attrib.get(XML_LANG) != language or root.attrib.get("bill-origin") != "commons":
         _fail("document language or chamber does not match the supported request")
     if root.attrib.get("bill-type") not in {"private-public", "govt-public"}:
@@ -525,12 +610,17 @@ def parse_bill_xml(
         offset += len(value)
 
     def structure(node: Element, role: str) -> None:
-        label = (f"Heading level={node.attrib['level']}" if role == "heading_level"
-                 else f"{role} {node.tag}")
+        relation = {}
+        if role == "definition_continuation":
+            label = "continues preceding Definition"
+            relation["continues_xml_path"] = paths[id(continuations[id(node)])]
+        else:
+            label = (f"Heading level={node.attrib['level']}" if role == "heading_level"
+                     else f"{role} {node.tag}")
         append_value(
             f"{STRUCTURE_MARKER_PREFIX} {label}]]",
             f"{paths[id(node)]}/@structure[{role}]", "structure",
-            generated=True, source_xml_path=paths[id(node)], structure_role=role,
+            generated=True, source_xml_path=paths[id(node)], structure_role=role, **relation,
         )
 
     def render(node: Element) -> None:
@@ -539,23 +629,25 @@ def parse_bill_xml(
         # The complete rendered block tree must be visible to the analyst.
         # Merely marking selected new containers permits unmarked parentage or
         # source-block-role changes to collapse to identical input text.
-        if extraction_version == "1.1":
+        if extraction_version in {"1.1", "1.2"}:
             structure(node, "begin")
             if node.tag == "Heading":
                 structure(node, "heading_level")
+            if id(node) in continuations:
+                structure(node, "definition_continuation")
         if node.tag in BLOCK_LEAVES:
             append_value(_text(node), paths[id(node)], BLOCK_LEAVES[node.tag])
         else:
             for child in node:
                 render(child)
-        if extraction_version == "1.1":
+        if extraction_version in {"1.1", "1.2"}:
             structure(node, "end")
 
-    if extraction_version == "1.1":
+    if extraction_version in {"1.1", "1.2"}:
         structure(root, "begin")
         structure(identity, "begin")
     render(_one(identity, "LongTitle"))
-    if extraction_version == "1.1":
+    if extraction_version in {"1.1", "1.2"}:
         structure(identity, "end")
     included = ["Identification/LongTitle"]
     omitted = [
@@ -569,7 +661,7 @@ def parse_bill_xml(
         "element_count": 1,
     } for node in root.iter() if id(node) in empty_markers)
     introduction = _one(root, "Introduction")
-    if extraction_version == "1.1":
+    if extraction_version in {"1.1", "1.2"}:
         structure(introduction, "begin")
     for child in introduction:
         if child.tag == "TableOfProvisions":
@@ -579,12 +671,12 @@ def parse_bill_xml(
         else:
             included.append("Introduction/" + child.tag)
             render(child)
-    if extraction_version == "1.1":
+    if extraction_version in {"1.1", "1.2"}:
         structure(introduction, "end")
     body = _one(root, "Body")
     included.append("Body")
     render(body)
-    if extraction_version == "1.1":
+    if extraction_version in {"1.1", "1.2"}:
         structure(root, "end")
     text = "\n\n".join(segment["text"] for segment in segments) + "\n"
     if len(text) > MAX_TEXT_CHARS:
@@ -596,9 +688,12 @@ def parse_bill_xml(
         "schedules": 0, "page_breaks": sum(n.tag == "PageBreak" for n in root.iter()),
         "canonical_text_chars": len(text),
     }
-    if extraction_version == "1.1":
+    if extraction_version in {"1.1", "1.2"}:
         counts["empty_preamble_markers"] = len(empty_markers)
         counts["generated_structure_segments"] = sum(s["kind"] == "structure" for s in segments)
+    if extraction_version == "1.2":
+        counts["clauses"] = body_tags["Clause"]
+        counts["continued_definitions"] = len(continuations)
     return {
         "document": {
             "parliament": parliament, "session": session, "bill_number": bill_number,
@@ -620,6 +715,8 @@ def parse_bill_xml(
                 "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF."
                 if extraction_version == "1.0" else
                 "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF."
+                + (" ContinuedDefinition relation markers bind the observed continuation to its immediately preceding Definition; target XML paths are recorded separately from visible wording."
+                   if extraction_version == "1.2" else "")
             ),
             "limitations": [
                 "Only the documented observed English House bill XML vocabulary is supported.",

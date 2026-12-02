@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "kind": "post_freeze_failure_diagnosis",
+  "execution_commit": "27dde1823af4dbe19b1db9d71167f09e444674ca",
+  "freeze_commit": "9afcb41f8cf1789aa986c55b88052c159f239845",
+  "method": {
+    "scope": "Read-only post-evaluation diagnosis of four failed fixed-selection pairs. No source fetching, code changes, model calls, replacement cases, output rewriting or score changes.",
+    "first_blocker": "For retained rejected documents, call the unchanged frozen structural validator and inspect the failing node in its exception traceback. The benchmark still stopped on the old publication; new-document diagnostics are separate and not rescored.",
+    "later_blockers": "Static comparison of retained XML against frozen profile 1.2 child/attribute tables and paragraph ordering. No guard was bypassed, disabled or broadened. This is not an exhaustive future-support certificate.",
+    "title_check": "Run unchanged profile 1.2 discovery on retained HTML, compare its publication title with XML under the existing narrow title rule, and compare the XML stage value with the requested slot. This does not independently qualify wording retention or validate an entire unavailable pair.",
+    "xml_paths": "Root /Bill, then same-name sibling indices beginning at 1, consistent with production extraction paths.",
+    "quotes": "Every raw_utf8_quote was checked as an exact substring of the referenced retained XML bytes decoded as UTF-8.",
+    "network_calls": 0,
+    "model_api_calls": 0
+  },
+  "protected_code_evidence": {
+    "src/government_watch/parliament_xml.py": "313bd2d7b46311d52f64915b5bb4528271ede907572966bc8ba5646c258ec560",
+    "src/government_watch/parliament_http.py": "a1fdc5f308c611a18bb7520d13e5c2ab228ee418fc7f72ec0c70e2ad3eb859ee",
+    "src/government_watch/acquisition.py": "80daa4a6ffe2f355a7f28cb89279f9fa3aa3124c37110c512f538be7975d83c9"
+  },
+  "cases": [
+    {
+      "case_id": "e01_c241",
+      "bill": "C-241",
+      "source_manifest": {
+        "path": "evaluation_sources/e01_c241/manifest.json",
+        "sha256": "4b7ee222f6093dfa07c6cbec24ba64c65cba42c0710487193501339a080912d6"
+      },
+      "outcome": {
+        "path": "results/e01_c241/outcome.json",
+        "sha256": "ac29af62bf1c2c1b8e03a48f197587da4bb7445bce6762cdd51d303029578b96"
+      },
+      "retained_statuses": {
+        "1.1": "rejected",
+        "1.2": "rejected"
+      },
+      "documents": [
+        {
+          "side": "old",
+          "html": {
+            "path": "evaluation_sources/e01_c241/sources/old.html",
+            "sha256": "1d94d6f7c76278a139e9f8ecbaee7cc1905f864236db9bed9ec872410ca1b3f9"
+          },
+          "xml": {
+            "path": "evaluation_sources/e01_c241/sources/old.xml",
+            "sha256": "b2fd0689be25f6e99bcf5b5d077072b954a17b3dafa5852490ecdc7b8788694e"
+          },
+          "publication_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_1/C-241_E.xml",
+          "title_and_stage_diagnostic": {
+            "observation": "Frozen profile 1.2 title discovery succeeded on the retained HTML; title and stage comparisons below are diagnostic only, not successful pair extraction.",
+            "layout": "legacy_title_tables",
+            "display_title": "An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)",
+            "publication_title": "An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)",
+            "xml_long_title": "An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)",
+            "publication_title_matches_xml_under_profile_rule": true,
+            "display_title_equals_publication_title": true,
+            "xml_stage": "first-reading-house",
+            "expected_stage": "first-reading-house",
+            "xml_stage_matches_requested_slot": true
+          },
+          "first_xml_structure_rejection": {
+            "1.1": {
+              "error": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]"
+            },
+            "1.2": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]"
+            }
+          },
+          "static_profile_1_2_vocabulary_and_paragraph_order_mismatches": [
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/MarginalNote[1]",
+              "parent": "Paragraph",
+              "child": "MarginalNote"
+            },
+            {
+              "kind": "unsupported_paragraph_order",
+              "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]",
+              "child_tags": [
+                "MarginalNote",
+                "Label",
+                "Text",
+                "Subparagraph",
+                "Subparagraph",
+                "Subparagraph"
+              ]
+            }
+          ]
+        },
+        {
+          "side": "new",
+          "html": {
+            "path": "evaluation_sources/e01_c241/sources/new.html",
+            "sha256": "531f99238b76f8af2729f7b95daf2d8ce244b9920cafb95f47e798d4a18a5265"
+          },
+          "xml": {
+            "path": "evaluation_sources/e01_c241/sources/new.xml",
+            "sha256": "0d88b7d9cc7f20ca2804abfd05d51220f8b44df0969baf66bd189d7ca0e0b88a"
+          },
+          "publication_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/third-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_3/C-241_E.xml",
+          "title_and_stage_diagnostic": {
+            "observation": "Frozen profile 1.2 title discovery succeeded on the retained HTML; title and stage comparisons below are diagnostic only, not successful pair extraction.",
+            "layout": "named_long_titles",
+            "display_title": "An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)",
+            "publication_title": "An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)",
+            "xml_long_title": "An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)",
+            "publication_title_matches_xml_under_profile_rule": true,
+            "display_title_equals_publication_title": true,
+            "xml_stage": "third-reading-house",
+            "expected_stage": "third-reading-house",
+            "xml_stage_matches_requested_slot": true
+          },
+          "first_xml_structure_rejection": {
+            "1.1": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]"
+            },
+            "1.2": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]"
+            }
+          },
+          "static_profile_1_2_vocabulary_and_paragraph_order_mismatches": [
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/MarginalNote[1]",
+              "parent": "Paragraph",
+              "child": "MarginalNote"
+            },
+            {
+              "kind": "unsupported_paragraph_order",
+              "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]",
+              "child_tags": [
+                "MarginalNote",
+                "Label",
+                "Text",
+                "Subparagraph",
+                "Subparagraph",
+                "Subparagraph"
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnosis": {
+        "observed_first_blocker": "The old publication reaches a Paragraph containing MarginalNote. Profile 1.2 has not qualified Paragraph→MarginalNote. The same structure occurs in the new publication.",
+        "masked_constraints": "The paragraph begins MarginalNote, Label, Text, followed by Subparagraph blocks. Merely adding the child vocabulary would still fail the required Label, Text ordering.",
+        "prior_profile": "Profile 1.1 stops earlier in the old publication at AmendedText@change=\"ins\". Profile 1.2 already supports that bounded annotation.",
+        "recommendation": "In a new development run, define and review the exact paragraph marginal-note position and rendering ancestry, with negative cases for misplaced, repeated and hidden labels. Preserve this evaluation outcome."
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "evaluation_sources/e01_c241/sources/old.xml",
+            "sha256": "b2fd0689be25f6e99bcf5b5d077072b954a17b3dafa5852490ecdc7b8788694e"
+          },
+          "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/MarginalNote[1]",
+          "raw_utf8_quote": "<MarginalNote>Tradesperson’s travel expenses</MarginalNote>",
+          "observation": "Unsupported marginal note inside paragraph; exact source substring."
+        },
+        {
+          "source": {
+            "path": "evaluation_sources/e01_c241/sources/old.xml",
+            "sha256": "b2fd0689be25f6e99bcf5b5d077072b954a17b3dafa5852490ecdc7b8788694e"
+          },
+          "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]",
+          "raw_utf8_quote": "<AmendedText change=\"ins\">",
+          "observation": "Earlier profile 1.1 blocker; accepted vocabulary in profile 1.2."
+        }
+      ]
+    },
+    {
+      "case_id": "e04_c291",
+      "bill": "C-291",
+      "source_manifest": {
+        "path": "evaluation_sources/e04_c291/manifest.json",
+        "sha256": "3137594069745e733cd37e7c8d2cd29e190b91a0c1a8a8fc038ee38a18a01f15"
+      },
+      "outcome": {
+        "path": "results/e04_c291/outcome.json",
+        "sha256": "3f9669c839d92caa1a128d6d893996f25c3185cb72fe115d187c1e7d5a203941"
+      },
+      "retained_statuses": {
+        "1.1": "rejected",
+        "1.2": "rejected"
+      },
+      "documents": [
+        {
+          "side": "old",
+          "html": {
+            "path": "evaluation_sources/e04_c291/sources/old.html",
+            "sha256": "9eae84a0f47c06901c2f2bb7dc16963164a44fc2c8eed4212c6b4e16872d2c0a"
+          },
+          "xml": {
+            "path": "evaluation_sources/e04_c291/sources/old.xml",
+            "sha256": "512412c72e6f408d7c7bec596a849b27a204299c5547e7e8f473065bf9def63e"
+          },
+          "publication_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-291/C-291_1/C-291_E.xml",
+          "title_and_stage_diagnostic": {
+            "observation": "Frozen profile 1.2 title discovery succeeded on the retained HTML; title and stage comparisons below are diagnostic only, not successful pair extraction.",
+            "layout": "named_long_titles",
+            "display_title": "An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material)",
+            "publication_title": "An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse material)",
+            "xml_long_title": "An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse material)",
+            "publication_title_matches_xml_under_profile_rule": true,
+            "display_title_equals_publication_title": false,
+            "xml_stage": "first-reading-house",
+            "expected_stage": "first-reading-house",
+            "xml_stage_matches_requested_slot": true
+          },
+          "first_xml_structure_rejection": {
+            "1.1": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/MarginalNote[1]"
+            },
+            "1.2": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/MarginalNote[1]"
+            }
+          },
+          "static_profile_1_2_vocabulary_and_paragraph_order_mismatches": [
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/MarginalNote[1]/DefinedTermEn[1]",
+              "parent": "MarginalNote",
+              "child": "DefinedTermEn"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/Subsection[1]/Text[1]/DefinedTermEn[1]/Ins[1]",
+              "parent": "DefinedTermEn",
+              "child": "Ins"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]/DefinitionRef[1]/Ins[1]",
+              "parent": "DefinitionRef",
+              "child": "Ins"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/Section[1]/Subsection[1]/Text[1]/DefinitionRef[1]/Ins[1]",
+              "parent": "DefinitionRef",
+              "child": "Ins"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/Subsection[1]/Text[1]/DefinitionRef[1]/Ins[1]",
+              "parent": "DefinitionRef",
+              "child": "Ins"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/Subsection[1]/Text[1]/DefinitionRef[1]/Ins[1]",
+              "parent": "DefinitionRef",
+              "child": "Ins"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Subsection[1]/MarginalNote[1]/DefinedTermEn[1]",
+              "parent": "MarginalNote",
+              "child": "DefinedTermEn"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Subsection[1]/Text[1]/DefinitionRef[1]/Ins[1]",
+              "parent": "DefinitionRef",
+              "child": "Ins"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[6]/AmendedText[1]/Subsection[1]/Text[1]/DefinitionRef[1]/Ins[1]",
+              "parent": "DefinitionRef",
+              "child": "Ins"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[9]/AmendedText[1]/Subsection[1]/Text[1]/DefinitionRef[1]/Ins[1]",
+              "parent": "DefinitionRef",
+              "child": "Ins"
+            },
+            {
+              "kind": "unsupported_attribute_value",
+              "xml_path": "/Bill/Body[1]/Section[12]/Paragraph[1]/Text[1]/XRefExternal[1]",
+              "attribute": "reference-type",
+              "value": "standard"
+            },
+            {
+              "kind": "unsupported_attribute_value",
+              "xml_path": "/Bill/Body[1]/Section[12]/Paragraph[4]/Text[1]/XRefExternal[2]",
+              "attribute": "reference-type",
+              "value": "standard"
+            }
+          ]
+        },
+        {
+          "side": "new",
+          "html": {
+            "path": "evaluation_sources/e04_c291/sources/new.html",
+            "sha256": "883e2a1fbea2e1802d322abf057ed37df7ec6afe2db2d3221022ba2cb18e911a"
+          },
+          "xml": {
+            "path": "evaluation_sources/e04_c291/sources/new.xml",
+            "sha256": "a5e7a0cad35c1ac5e55385c85a727c6322d430adbb1097cef9b0e32ba72b1ec0"
+          },
+          "publication_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-291/third-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-291/C-291_3/C-291_E.xml",
+          "title_and_stage_diagnostic": {
+            "observation": "Frozen profile 1.2 title discovery succeeded on the retained HTML; title and stage comparisons below are diagnostic only, not successful pair extraction.",
+            "layout": "named_long_titles",
+            "display_title": "An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material)",
+            "publication_title": "An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material)",
+            "xml_long_title": "An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material)",
+            "publication_title_matches_xml_under_profile_rule": true,
+            "display_title_equals_publication_title": true,
+            "xml_stage": "third-reading-house",
+            "expected_stage": "third-reading-house",
+            "xml_stage_matches_requested_slot": true
+          },
+          "first_xml_structure_rejection": {
+            "1.1": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/MarginalNote[1]"
+            },
+            "1.2": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/MarginalNote[1]"
+            }
+          },
+          "static_profile_1_2_vocabulary_and_paragraph_order_mismatches": [
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/MarginalNote[1]/DefinedTermEn[1]",
+              "parent": "MarginalNote",
+              "child": "DefinedTermEn"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Subsection[1]/MarginalNote[1]/DefinedTermEn[1]",
+              "parent": "MarginalNote",
+              "child": "DefinedTermEn"
+            },
+            {
+              "kind": "unsupported_attribute_value",
+              "xml_path": "/Bill/Body[1]/Section[12]/Paragraph[1]/Text[1]/XRefExternal[1]",
+              "attribute": "reference-type",
+              "value": "standard"
+            },
+            {
+              "kind": "unsupported_attribute_value",
+              "xml_path": "/Bill/Body[1]/Section[12]/Paragraph[4]/Text[1]/XRefExternal[2]",
+              "attribute": "reference-type",
+              "value": "standard"
+            }
+          ]
+        }
+      ],
+      "diagnosis": {
+        "observed_first_blocker": "Both profiles stop at MarginalNote→DefinedTermEn in the old publication; the same nesting also occurs in the new publication.",
+        "masked_constraints": "Static inspection also identifies DefinedTermEn→Ins and DefinitionRef→Ins in the old publication, plus XRefExternal@reference-type=\"standard\" in both publications. These later observations are not additional benchmark executions or proof that this list exhausts all future failures.",
+        "title_context": "The old page display title includes “and exploitation”; its selected publication title and XML LongTitle do not. Frozen profile 1.2 keeps that distinction and matches the publication title to XML. This diagnostic does not make the rejected pair available.",
+        "recommendation": "In a new development run, specify supported inline insertion nesting, exact adjacent text retention and definition-versus-reference roles, and qualify the observed external-reference value. Retain bounded ancestry and attribute rejection."
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "evaluation_sources/e04_c291/sources/old.xml",
+            "sha256": "512412c72e6f408d7c7bec596a849b27a204299c5547e7e8f473065bf9def63e"
+          },
+          "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/MarginalNote[1]/DefinedTermEn[1]",
+          "raw_utf8_quote": "<DefinedTermEn>child sexual abuse material</DefinedTermEn>",
+          "observation": "First unsupported child occurs in a marginal note."
+        },
+        {
+          "source": {
+            "path": "evaluation_sources/e04_c291/sources/old.xml",
+            "sha256": "512412c72e6f408d7c7bec596a849b27a204299c5547e7e8f473065bf9def63e"
+          },
+          "xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/Section[1]/Subsection[1]/Text[1]/DefinedTermEn[1]",
+          "raw_utf8_quote": "<DefinedTermEn>child <Ins>sexual abuse material</Ins></DefinedTermEn>",
+          "observation": "Later unsupported insertion inside a defined term."
+        },
+        {
+          "source": {
+            "path": "evaluation_sources/e04_c291/sources/old.xml",
+            "sha256": "512412c72e6f408d7c7bec596a849b27a204299c5547e7e8f473065bf9def63e"
+          },
+          "xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]/DefinitionRef[1]",
+          "raw_utf8_quote": "<DefinitionRef>child <Ins>sexual abuse material</Ins></DefinitionRef>",
+          "observation": "Later unsupported insertion inside a definition reference."
+        },
+        {
+          "source": {
+            "path": "evaluation_sources/e04_c291/sources/old.xml",
+            "sha256": "512412c72e6f408d7c7bec596a849b27a204299c5547e7e8f473065bf9def63e"
+          },
+          "xml_path": "/Bill/Body[1]/Section[12]/Paragraph[1]/Text[1]/XRefExternal[1]",
+          "raw_utf8_quote": "<XRefExternal reference-type=\"standard\">",
+          "observation": "Later unsupported reference-type value; same value also occurs in the new publication."
+        }
+      ]
+    },
+    {
+      "case_id": "e05_c318",
+      "bill": "C-318",
+      "source_manifest": {
+        "path": "evaluation_sources/e05_c318/manifest.json",
+        "sha256": "ce2b8190443b056d722a5b7b078077cf88a4594ed3c27d6803d3ae71851f9f32"
+      },
+      "outcome": {
+        "path": "results/e05_c318/outcome.json",
+        "sha256": "45396817418c8c83ba341e74d284da5b5a085732c2ec4064cdc49d95e57673f2"
+      },
+      "retained_statuses": {
+        "1.1": "unavailable",
+        "1.2": "unavailable"
+      },
+      "documents": [
+        {
+          "side": "old",
+          "html": {
+            "path": "evaluation_sources/e05_c318/sources/old.html",
+            "sha256": "df65291215158fdc1078b57720f2d07bde10b562a99bf9dade6ff9a55309a6cb"
+          },
+          "xml": {
+            "path": "evaluation_sources/e05_c318/sources/old.xml",
+            "sha256": "7554d2a607976044adb9f1e9c4e0da39f2125206af1245477b3efbb31a1b46ba"
+          },
+          "publication_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-318/C-318_1/C-318_E.xml",
+          "title_and_stage_diagnostic": {
+            "observation": "Frozen profile 1.2 title discovery succeeded on the retained HTML; title and stage comparisons below are diagnostic only, not successful pair extraction.",
+            "layout": "named_long_titles",
+            "display_title": "An Act to amend the Employment Insurance Act and the Canada Labour Code (adoptive and intended parents)",
+            "publication_title": "An Act to amend the Employment Insurance Act and the Canada Labour Code (adoptive and intended parents)",
+            "xml_long_title": "An Act to amend the Employment Insurance Act and the Canada Labour Code (adoptive and intended parents)",
+            "publication_title_matches_xml_under_profile_rule": true,
+            "display_title_equals_publication_title": true,
+            "xml_stage": "first-reading-house",
+            "expected_stage": "first-reading-house",
+            "xml_stage_matches_requested_slot": true
+          }
+        }
+      ],
+      "diagnosis": {
+        "observed_first_blocker": "Source acquisition is incomplete: the selected later-publication request failed with HTTP 302; redirects and retries were disabled. Old HTML and XML remain retained, but no new source document was saved.",
+        "observation_limit": "The saved old discovery record lists only first-reading. Neither that list nor the HTTP 302 establishes that a third-reading publication does not exist. No redirect target or unretained response body is available in this record.",
+        "recommendation": "Treat availability discovery as a separate future task. Keep this fixed selection and its unavailable outcome unchanged. If redirect support is later considered, require bounded destination validation and new retained evidence; do not follow arbitrary redirects or substitute a different pair."
+      },
+      "request_evidence": {
+        "selected_later_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/third-reading",
+        "new_source_record": {
+          "status": "failed",
+          "origin": "bounded_official_https",
+          "error": "Official source request failed (HTTP 302); redirects and retries are disabled.",
+          "discovery": null,
+          "documents": [],
+          "network_requests": 1
+        },
+        "retained_old_version_ids": [
+          "first-reading"
+        ],
+        "network_requests_recorded": 3,
+        "no_new_publication_documents": true
+      }
+    },
+    {
+      "case_id": "e06_c320",
+      "bill": "C-320",
+      "source_manifest": {
+        "path": "evaluation_sources/e06_c320/manifest.json",
+        "sha256": "e4c3ec69b2e7d001b14aae73b0b7330a042da804fe920e8a79c59c9a32d79ae3"
+      },
+      "outcome": {
+        "path": "results/e06_c320/outcome.json",
+        "sha256": "1eeadd41e2b92a942d3e36749e90c8ae9d5fd8161ee8c30cdeae10e0a091fc75"
+      },
+      "retained_statuses": {
+        "1.1": "rejected",
+        "1.2": "rejected"
+      },
+      "documents": [
+        {
+          "side": "old",
+          "html": {
+            "path": "evaluation_sources/e06_c320/sources/old.html",
+            "sha256": "5f29a1ebb45c1384ba26e418967b77871f3295ec9d9880d0892ccefe10f6ded7"
+          },
+          "xml": {
+            "path": "evaluation_sources/e06_c320/sources/old.xml",
+            "sha256": "e42aabec6c708ae2b4806547a9f677b1d1b95341a16b1f583722cd91193661df"
+          },
+          "publication_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-320/C-320_1/C-320_E.xml",
+          "title_and_stage_diagnostic": {
+            "observation": "Frozen profile 1.2 title discovery succeeded on the retained HTML; title and stage comparisons below are diagnostic only, not successful pair extraction.",
+            "layout": "named_long_titles",
+            "display_title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+            "publication_title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+            "xml_long_title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+            "publication_title_matches_xml_under_profile_rule": true,
+            "display_title_equals_publication_title": true,
+            "xml_stage": "first-reading-house",
+            "expected_stage": "first-reading-house",
+            "xml_stage_matches_requested_slot": true
+          },
+          "first_xml_structure_rejection": {
+            "1.1": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]"
+            },
+            "1.2": {
+              "error": "Official bill XML: unsupported attribute value or publication stage",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/XRefExternal[1]"
+            }
+          },
+          "static_profile_1_2_vocabulary_and_paragraph_order_mismatches": [
+            {
+              "kind": "unsupported_attribute_value",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/XRefExternal[1]",
+              "attribute": "reference-type",
+              "value": "standard"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]",
+              "parent": "Paragraph",
+              "child": "AmendedText"
+            },
+            {
+              "kind": "unsupported_paragraph_order",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]",
+              "child_tags": [
+                "Label",
+                "Text",
+                "AmendedText"
+              ]
+            }
+          ]
+        },
+        {
+          "side": "new",
+          "html": {
+            "path": "evaluation_sources/e06_c320/sources/new.html",
+            "sha256": "21eb2875be6d3548c17464c61fa0973239244b9c3a0a2dd10faaa68c41285c94"
+          },
+          "xml": {
+            "path": "evaluation_sources/e06_c320/sources/new.xml",
+            "sha256": "fa821cbe883feccb5113708d28d87055838634e7fbf923ab38a3e7b9566ff361"
+          },
+          "publication_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/third-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-320/C-320_3/C-320_E.xml",
+          "title_and_stage_diagnostic": {
+            "observation": "Frozen profile 1.2 title discovery succeeded on the retained HTML; title and stage comparisons below are diagnostic only, not successful pair extraction.",
+            "layout": "named_long_titles",
+            "display_title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+            "publication_title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+            "xml_long_title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+            "publication_title_matches_xml_under_profile_rule": true,
+            "display_title_equals_publication_title": true,
+            "xml_stage": "third-reading-house",
+            "expected_stage": "third-reading-house",
+            "xml_stage_matches_requested_slot": true
+          },
+          "first_xml_structure_rejection": {
+            "1.1": {
+              "error": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]"
+            },
+            "1.2": {
+              "error": "Official bill XML: unsupported attribute value or publication stage",
+              "validator_node_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/XRefExternal[1]"
+            }
+          },
+          "static_profile_1_2_vocabulary_and_paragraph_order_mismatches": [
+            {
+              "kind": "unsupported_attribute_value",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/XRefExternal[1]",
+              "attribute": "reference-type",
+              "value": "standard"
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]",
+              "parent": "Paragraph",
+              "child": "AmendedText"
+            },
+            {
+              "kind": "unsupported_paragraph_order",
+              "xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]",
+              "child_tags": [
+                "Label",
+                "Text",
+                "AmendedText"
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnosis": {
+        "observed_first_blocker": "Profile 1.2 stops at XRefExternal@reference-type=\"standard\" in the old publication. The generic error mentions attribute value or stage; this occurrence is an unsupported reference attribute, not a demonstrated publication-stage mismatch. The same reference value occurs in the new publication.",
+        "masked_constraints": "Both publications later contain Paragraph→AmendedText. That child is unsupported and violates the current trailing-Subparagraph-only ordering rule, so accepting the reference value alone would not qualify this pair.",
+        "prior_profile": "Profile 1.1 stops earlier at SectionPiece→Subparagraph, which profile 1.2 supports in its bounded amendment-fragment layout.",
+        "recommendation": "In a new development run, qualify the observed reference value and nested amendment paragraph layout while preserving conditional parent scope, label order, generated structural boundaries and exact wording. Include negative cases for ambiguous nesting and unsupported reference types."
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "evaluation_sources/e06_c320/sources/old.xml",
+            "sha256": "e42aabec6c708ae2b4806547a9f677b1d1b95341a16b1f583722cd91193661df"
+          },
+          "xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/XRefExternal[1]",
+          "raw_utf8_quote": "<XRefExternal reference-type=\"standard\">An Act to Bring Fairness for the Victims of Violent Offenders</XRefExternal>",
+          "observation": "The precise unsupported reference attribute at the first profile 1.2 failure."
+        },
+        {
+          "source": {
+            "path": "evaluation_sources/e06_c320/sources/old.xml",
+            "sha256": "e42aabec6c708ae2b4806547a9f677b1d1b95341a16b1f583722cd91193661df"
+          },
+          "xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]",
+          "raw_utf8_quote": "</Text><AmendedText><SectionPiece><Subparagraph><Label>(i)</Label>",
+          "observation": "A raw boundary substring corroborates amendment content after paragraph text; the XML path supplies its enclosing paragraph."
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "These observations diagnose conservative rejection; they do not establish legal effects or model accuracy.",
+    "Early rejection masks later unsupported structure. A vocabulary addition alone cannot be assumed to recover a pair.",
+    "The six-pair result stays 2 available, 3 rejected and 1 unavailable under each profile. No fresh-sample coverage gain was demonstrated.",
+    "Any follow-up implementation needs a new code freeze and a new evaluation selection; this evidence can become development material."
+  ]
+}

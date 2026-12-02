@@ -1,0 +1,812 @@
+{
+  "schema_version": "1.0",
+  "kind": "independent_evaluation_retention_review",
+  "recorded_at_utc": "2026-12-02T19:36:34.878002+00:00",
+  "review": {
+    "source_inventory": {
+      "file": "benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation-source-inventory.json",
+      "sha256": "b24125989c849fb741c6fb382b713a8c92496521963d0ec6aba233ef73fcd53d",
+      "bytes": 2573232
+    },
+    "source_inventory_commit_as_reported": "7f8bd36733f6fd5c57cb6591b5f2c871d1905c79",
+    "source_builder_bindings": {
+      "builder_file": "benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation_build_source_inventory.py",
+      "builder_sha256": "9ae5f8dad800a34679594e8e2a687a51786efb590fd03494ae7a542ecbf1eba8",
+      "generic_source_parser_file": "benchmarks/extraction-1.2-2026-12-02/retention_review/development_build_source_inventory.py",
+      "generic_source_parser_sha256": "0b852c275413e19b588d65381611b18e98e974ad8977a0a696331cff71e5c301"
+    },
+    "checker": {
+      "file": "benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation_verify_retention.py",
+      "sha256": "9f22dbea4cb16d27711cb98b031babe5b5470fb69b476d3742282720516b60d7",
+      "bytes": 34028
+    },
+    "execution_commit_as_recorded": "27dde1823af4dbe19b1db9d71167f09e444674ca",
+    "execution_record_binding_as_recorded": {
+      "path": "execution.json",
+      "sha256": "a091ae4582dd18aa0ec4324d61fd212e6be8f0f8d5b1b17767b5203d3bd9fc85"
+    },
+    "source_statistics": {
+      "selected_pairs": 6,
+      "complete_source_pairs": 5,
+      "incomplete_source_pairs": 1,
+      "failed_publication_sides": 1,
+      "source_files": 22,
+      "xml_documents": 11,
+      "html_documents": 11,
+      "xml_elements": 1967,
+      "html_title_candidates": 46,
+      "network_requests_as_recorded": 23,
+      "model_api_calls_as_recorded": 0
+    },
+    "profile_coverage": {
+      "1.1": {
+        "available_pairs": 2,
+        "rejected_pairs": 3,
+        "unavailable_pairs": 1,
+        "selected_pairs": 6
+      },
+      "1.2": {
+        "available_pairs": 2,
+        "rejected_pairs": 3,
+        "unavailable_pairs": 1,
+        "selected_pairs": 6
+      }
+    },
+    "reviewed_profile": "1.2",
+    "retention_passed_pairs": 2,
+    "retention_unscored_pairs": 4,
+    "reviewed_documents": 4,
+    "reviewed_document_totals": {
+      "xml_elements": 463,
+      "source_segments": 206,
+      "source_text_codepoints": 18451,
+      "generated_structure_segments": 680,
+      "rendered_blocks": 336,
+      "heading_levels": 8,
+      "all_segments": 886,
+      "canonical_codepoints": 46235,
+      "non_whitespace_direct_text_slots_accounted": 338
+    },
+    "fresh_source_shape_counts": {
+      "ContinuedDefinition": 0,
+      "Clause": 0
+    },
+    "cases": [
+      {
+        "case_id": "e01_c241",
+        "bill_number": "C-241",
+        "acquisition_status": "downloaded",
+        "profile_statuses": {
+          "1.1": "rejected",
+          "1.2": "rejected"
+        },
+        "retention_pass": null,
+        "documents": [],
+        "reasons": {
+          "1.1": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning",
+          "1.2": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content"
+        }
+      },
+      {
+        "case_id": "e02_c275",
+        "bill_number": "C-275",
+        "acquisition_status": "downloaded",
+        "profile_statuses": {
+          "1.1": "available",
+          "1.2": "available"
+        },
+        "retention_pass": true,
+        "documents": [
+          {
+            "side": "old",
+            "pass": true,
+            "checks": {
+              "exact_source_wording_and_inline_adjacency": true,
+              "source_order_and_roles": true,
+              "complete_rendered_block_ancestry": true,
+              "generated_markers_and_heading_levels": true,
+              "canonical_offsets_and_separators": true,
+              "whole_xml_omission_accounting": true,
+              "raw_source_and_publication_bindings": true,
+              "publication_title_evidence_and_xml_agreement": true
+            },
+            "metrics": {
+              "xml_elements": 83,
+              "node_dispositions": {
+                "explicit_publication_metadata_omission": 19,
+                "inline_in_exact_source_segment": 6,
+                "rendered_container": 24,
+                "rendered_source_block": 34
+              },
+              "source_segments": 34,
+              "source_text_codepoints": 2207,
+              "generated_structure_segments": 117,
+              "rendered_blocks": 58,
+              "heading_levels": 1,
+              "all_segments": 151,
+              "canonical_codepoints": 6969,
+              "non_whitespace_direct_text_slots_accounted": 56
+            },
+            "source_xml_sha256": "9e5702cb3fa8beb6f9e17c34a6e88f0809c0fd38bbbfcf30badac0fbf1d5b0d6",
+            "canonical_text_sha256": "ad56934183d4bba874d53f557f0c7214a2bf1f1f401461486699b5e68893e750",
+            "omitted_publication_metadata": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "element_count": 1,
+                "decoded_characters": 5,
+                "logical_text_sha256": "3340ec6b26e6dd19e5d17ecdb06dfab316c6aec792fc78e1c585bec3ace8f255"
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "element_count": 7,
+                "decoded_characters": 29,
+                "logical_text_sha256": "22820e436373b34db8251e84bbca5d7e5e181a3bbf6f7d3c5dbddd16169582bb"
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "element_count": 1,
+                "decoded_characters": 0,
+                "logical_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "element_count": 1,
+                "decoded_characters": 64,
+                "logical_text_sha256": "3eb3a3d3868125adacd7b367737bcbc12c65e124f68d039de6a8159f19b92831"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "element_count": 6,
+                "decoded_characters": 7,
+                "logical_text_sha256": "ef45ce7bf0257682267079e09e003e95f9555c415151016394b9660c9716743c"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillSponsor[1]",
+                "element_count": 2,
+                "decoded_characters": 10,
+                "logical_text_sha256": "dcd762a2b74023d66242fc680e9756c1511681d950baa538dbfaf04eb1444fb5"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "element_count": 1,
+                "decoded_characters": 6,
+                "logical_text_sha256": "333b228fb09cbda22d6d372724d528bfeb05d7b9d1f5a9d1d3bfbcbdd5c0b05b"
+              }
+            ],
+            "title_review": {
+              "pass": true,
+              "layout": "named_long_titles",
+              "display_title": "An Act to amend the Health of Animals Act (biosecurity on farms)",
+              "publication_title": "An Act to amend the Health of Animals Act (biosecurity on farms)",
+              "xml_title": "An Act to amend the Health of Animals Act (biosecurity on farms)",
+              "normalization": "Whitespace collapse and U+2019 to ASCII apostrophe only.",
+              "contexts": {
+                "cover": {
+                  "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                  "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "selector": "en-LongTitle-cover-mem",
+                  "exact_text_sha256": "3eb3a3d3868125adacd7b367737bcbc12c65e124f68d039de6a8159f19b92831"
+                },
+                "body": {
+                  "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                  "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                  "selector": "en-LongTitle-body",
+                  "exact_text_sha256": "3eb3a3d3868125adacd7b367737bcbc12c65e124f68d039de6a8159f19b92831"
+                }
+              }
+            }
+          },
+          {
+            "side": "new",
+            "pass": true,
+            "checks": {
+              "exact_source_wording_and_inline_adjacency": true,
+              "source_order_and_roles": true,
+              "complete_rendered_block_ancestry": true,
+              "generated_markers_and_heading_levels": true,
+              "canonical_offsets_and_separators": true,
+              "whole_xml_omission_accounting": true,
+              "raw_source_and_publication_bindings": true,
+              "publication_title_evidence_and_xml_agreement": true
+            },
+            "metrics": {
+              "xml_elements": 80,
+              "node_dispositions": {
+                "explicit_publication_metadata_omission": 17,
+                "inline_in_exact_source_segment": 5,
+                "rendered_container": 24,
+                "rendered_source_block": 34
+              },
+              "source_segments": 34,
+              "source_text_codepoints": 2220,
+              "generated_structure_segments": 117,
+              "rendered_blocks": 58,
+              "heading_levels": 1,
+              "all_segments": 151,
+              "canonical_codepoints": 6982,
+              "non_whitespace_direct_text_slots_accounted": 53
+            },
+            "source_xml_sha256": "58d59235ed7ae15f1f634e839c95260ef7faf812ff26c8a0edd637e04f92b8f4",
+            "canonical_text_sha256": "e44cc413d157f42f5303dd1319334ae12e00df6f039179a84ee2c59404e56d13",
+            "omitted_publication_metadata": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "element_count": 1,
+                "decoded_characters": 5,
+                "logical_text_sha256": "3340ec6b26e6dd19e5d17ecdb06dfab316c6aec792fc78e1c585bec3ace8f255"
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "element_count": 7,
+                "decoded_characters": 52,
+                "logical_text_sha256": "9fecd51289d11bf0a552959dd4facab704cb86fd12105f62cea1a251b9d20127"
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "element_count": 1,
+                "decoded_characters": 0,
+                "logical_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "element_count": 1,
+                "decoded_characters": 64,
+                "logical_text_sha256": "3eb3a3d3868125adacd7b367737bcbc12c65e124f68d039de6a8159f19b92831"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "element_count": 6,
+                "decoded_characters": 8,
+                "logical_text_sha256": "0af3164ae3ad03dfc3800948568d044ec684afbd1157929b2b3f145793258d60"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "element_count": 1,
+                "decoded_characters": 6,
+                "logical_text_sha256": "333b228fb09cbda22d6d372724d528bfeb05d7b9d1f5a9d1d3bfbcbdd5c0b05b"
+              }
+            ],
+            "title_review": {
+              "pass": true,
+              "layout": "named_long_titles",
+              "display_title": "An Act to amend the Health of Animals Act (biosecurity on farms)",
+              "publication_title": "An Act to amend the Health of Animals Act (biosecurity on farms)",
+              "xml_title": "An Act to amend the Health of Animals Act (biosecurity on farms)",
+              "normalization": "Whitespace collapse and U+2019 to ASCII apostrophe only.",
+              "contexts": {
+                "cover": {
+                  "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                  "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "selector": "en-LongTitle-cover-mem",
+                  "exact_text_sha256": "3eb3a3d3868125adacd7b367737bcbc12c65e124f68d039de6a8159f19b92831"
+                },
+                "body": {
+                  "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                  "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                  "selector": "en-LongTitle-body",
+                  "exact_text_sha256": "3eb3a3d3868125adacd7b367737bcbc12c65e124f68d039de6a8159f19b92831"
+                }
+              }
+            }
+          }
+        ],
+        "reasons": {
+          "1.1": null,
+          "1.2": null
+        }
+      },
+      {
+        "case_id": "e03_c280",
+        "bill_number": "C-280",
+        "acquisition_status": "downloaded",
+        "profile_statuses": {
+          "1.1": "available",
+          "1.2": "available"
+        },
+        "retention_pass": true,
+        "documents": [
+          {
+            "side": "old",
+            "pass": true,
+            "checks": {
+              "exact_source_wording_and_inline_adjacency": true,
+              "source_order_and_roles": true,
+              "complete_rendered_block_ancestry": true,
+              "generated_markers_and_heading_levels": true,
+              "canonical_offsets_and_separators": true,
+              "whole_xml_omission_accounting": true,
+              "raw_source_and_publication_bindings": true,
+              "publication_title_evidence_and_xml_agreement": true
+            },
+            "metrics": {
+              "xml_elements": 151,
+              "node_dispositions": {
+                "explicit_publication_metadata_omission": 19,
+                "inline_in_exact_source_segment": 22,
+                "rendered_container": 41,
+                "rendered_source_block": 69
+              },
+              "source_segments": 69,
+              "source_text_codepoints": 7012,
+              "generated_structure_segments": 223,
+              "rendered_blocks": 110,
+              "heading_levels": 3,
+              "all_segments": 292,
+              "canonical_codepoints": 16142,
+              "non_whitespace_direct_text_slots_accounted": 115
+            },
+            "source_xml_sha256": "05b56d700aef1d29e9031cf6b5c5d7d39ae1a044f784a802bfcdc47b8796bbb2",
+            "canonical_text_sha256": "6d1f9979d6ab79bc69008393c36cfeff152818f631bde7e23119dd14b3d7bf7f",
+            "omitted_publication_metadata": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "element_count": 1,
+                "decoded_characters": 5,
+                "logical_text_sha256": "51c171094a8df82fbd7c1aa59684630eb76fb607a7662952acb0f3b2ac28235b"
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "element_count": 7,
+                "decoded_characters": 29,
+                "logical_text_sha256": "22820e436373b34db8251e84bbca5d7e5e181a3bbf6f7d3c5dbddd16169582bb"
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "element_count": 1,
+                "decoded_characters": 0,
+                "logical_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "element_count": 1,
+                "decoded_characters": 144,
+                "logical_text_sha256": "1e0a96cc85623e68daeeb308f49e859187d8be3fe00d7bbc3291e69af04320d8"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "element_count": 6,
+                "decoded_characters": 6,
+                "logical_text_sha256": "28f2bd0e20cf7b10988570fecb2bb4a729bbb2b0d748a4a069122fba78ab5584"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillSponsor[1]",
+                "element_count": 2,
+                "decoded_characters": 12,
+                "logical_text_sha256": "14a8f97b466103b0db957d2d4b8c445c04b19bd48d929d7e286f11264387058f"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "element_count": 1,
+                "decoded_characters": 6,
+                "logical_text_sha256": "97ff91166c51042cfa6ddcef2917c86e0e82ef523b29b73bd5ef67580557a70e"
+              }
+            ],
+            "title_review": {
+              "pass": true,
+              "layout": "named_long_titles",
+              "display_title": "Financial Protection for Fresh Fruit and Vegetable Farmers Act",
+              "publication_title": "An Act to amend the Bankruptcy and Insolvency Act and the Companies’ Creditors Arrangement Act (deemed trust — perishable fruits and vegetables)",
+              "xml_title": "An Act to amend the Bankruptcy and Insolvency Act and the Companies’ Creditors Arrangement Act (deemed trust — perishable fruits and vegetables)",
+              "normalization": "Whitespace collapse and U+2019 to ASCII apostrophe only.",
+              "contexts": {
+                "cover": {
+                  "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                  "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "selector": "en-LongTitle-cover-mem",
+                  "exact_text_sha256": "1e0a96cc85623e68daeeb308f49e859187d8be3fe00d7bbc3291e69af04320d8"
+                },
+                "body": {
+                  "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                  "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                  "selector": "en-LongTitle-body",
+                  "exact_text_sha256": "1e0a96cc85623e68daeeb308f49e859187d8be3fe00d7bbc3291e69af04320d8"
+                }
+              }
+            }
+          },
+          {
+            "side": "new",
+            "pass": true,
+            "checks": {
+              "exact_source_wording_and_inline_adjacency": true,
+              "source_order_and_roles": true,
+              "complete_rendered_block_ancestry": true,
+              "generated_markers_and_heading_levels": true,
+              "canonical_offsets_and_separators": true,
+              "whole_xml_omission_accounting": true,
+              "raw_source_and_publication_bindings": true,
+              "publication_title_evidence_and_xml_agreement": true
+            },
+            "metrics": {
+              "xml_elements": 149,
+              "node_dispositions": {
+                "explicit_publication_metadata_omission": 17,
+                "inline_in_exact_source_segment": 22,
+                "rendered_container": 41,
+                "rendered_source_block": 69
+              },
+              "source_segments": 69,
+              "source_text_codepoints": 7012,
+              "generated_structure_segments": 223,
+              "rendered_blocks": 110,
+              "heading_levels": 3,
+              "all_segments": 292,
+              "canonical_codepoints": 16142,
+              "non_whitespace_direct_text_slots_accounted": 114
+            },
+            "source_xml_sha256": "fea5f9165ce7cf63cf3f91f72cc9a94727da5d19b06c03ef7e93f8e527316d63",
+            "canonical_text_sha256": "add319ec377f587b07eb14f3ec6651aefd72b99dbddee87ef1b4fa729bbfc65b",
+            "omitted_publication_metadata": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "element_count": 1,
+                "decoded_characters": 5,
+                "logical_text_sha256": "51c171094a8df82fbd7c1aa59684630eb76fb607a7662952acb0f3b2ac28235b"
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "element_count": 7,
+                "decoded_characters": 52,
+                "logical_text_sha256": "9fecd51289d11bf0a552959dd4facab704cb86fd12105f62cea1a251b9d20127"
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "element_count": 1,
+                "decoded_characters": 0,
+                "logical_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "element_count": 1,
+                "decoded_characters": 144,
+                "logical_text_sha256": "1e0a96cc85623e68daeeb308f49e859187d8be3fe00d7bbc3291e69af04320d8"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "element_count": 6,
+                "decoded_characters": 8,
+                "logical_text_sha256": "ed3b97aee576728b87e44e1763fb6f5533d457cf723e14cae466fb7f6ce0627a"
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "element_count": 1,
+                "decoded_characters": 6,
+                "logical_text_sha256": "97ff91166c51042cfa6ddcef2917c86e0e82ef523b29b73bd5ef67580557a70e"
+              }
+            ],
+            "title_review": {
+              "pass": true,
+              "layout": "named_long_titles",
+              "display_title": "Financial Protection for Fresh Fruit and Vegetable Farmers Act",
+              "publication_title": "An Act to amend the Bankruptcy and Insolvency Act and the Companies’ Creditors Arrangement Act (deemed trust — perishable fruits and vegetables)",
+              "xml_title": "An Act to amend the Bankruptcy and Insolvency Act and the Companies’ Creditors Arrangement Act (deemed trust — perishable fruits and vegetables)",
+              "normalization": "Whitespace collapse and U+2019 to ASCII apostrophe only.",
+              "contexts": {
+                "cover": {
+                  "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+                  "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]",
+                  "selector": "en-LongTitle-cover-mem",
+                  "exact_text_sha256": "1e0a96cc85623e68daeeb308f49e859187d8be3fe00d7bbc3291e69af04320d8"
+                },
+                "body": {
+                  "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+                  "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]",
+                  "selector": "en-LongTitle-body",
+                  "exact_text_sha256": "1e0a96cc85623e68daeeb308f49e859187d8be3fe00d7bbc3291e69af04320d8"
+                }
+              }
+            }
+          }
+        ],
+        "reasons": {
+          "1.1": null,
+          "1.2": null
+        }
+      },
+      {
+        "case_id": "e04_c291",
+        "bill_number": "C-291",
+        "acquisition_status": "downloaded",
+        "profile_statuses": {
+          "1.1": "rejected",
+          "1.2": "rejected"
+        },
+        "retention_pass": null,
+        "documents": [],
+        "reasons": {
+          "1.1": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+          "1.2": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content"
+        }
+      },
+      {
+        "case_id": "e05_c318",
+        "bill_number": "C-318",
+        "acquisition_status": "incomplete",
+        "profile_statuses": {
+          "1.1": "unavailable",
+          "1.2": "unavailable"
+        },
+        "retention_pass": null,
+        "documents": [],
+        "reasons": {
+          "1.1": "Selected pair lacks two complete retained publication sources.",
+          "1.2": "Selected pair lacks two complete retained publication sources."
+        }
+      },
+      {
+        "case_id": "e06_c320",
+        "bill_number": "C-320",
+        "acquisition_status": "downloaded",
+        "profile_statuses": {
+          "1.1": "rejected",
+          "1.2": "rejected"
+        },
+        "retention_pass": null,
+        "documents": [],
+        "reasons": {
+          "1.1": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+          "1.2": "Official bill XML: unsupported attribute value or publication stage"
+        }
+      }
+    ],
+    "bound_files": [
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/selection.json",
+        "sha256": "57ecebaa4d7e290b7b001733ab125f67978935648de95d01ba6dd693b08d0d97",
+        "bytes": 3578
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/run.json",
+        "sha256": "510c697779dc008b2795725510206e9938c97971956b955098126efc53d34674",
+        "bytes": 2083
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/summary.json",
+        "sha256": "6a821a241c6b2772a217620b29f49b22b5c07d6b0caf9d636bd1677ac34b7633",
+        "bytes": 78356
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e01_c241/outcome.json",
+        "sha256": "ac29af62bf1c2c1b8e03a48f197587da4bb7445bce6762cdd51d303029578b96",
+        "bytes": 4648
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/outcome.json",
+        "sha256": "081a8d5c4fab992197a913c0e716584a27a385e9d05e6a41f38f563f2f8f822c",
+        "bytes": 10251
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/extraction/new.json",
+        "sha256": "3b2b978e6b33bbb653325b7b860b614c5855b437dfad870bcad29d06ac277e3b",
+        "bytes": 56729
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/extraction/old.json",
+        "sha256": "c17bc8c03765fc57bf1f10288cdeede50033203f5d1aedeff0c818ac39ba6f31",
+        "bytes": 56904
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/manifest.json",
+        "sha256": "0d4242b97621a7dbff1fa671ebe27695b76a0ad0f91652407cc2d40086e4cce9",
+        "bytes": 11126
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/pair.json",
+        "sha256": "8b5879154682a6e39975dad1f0ec2f531efcc67a6e5ba1ae1034005b1d7b95eb",
+        "bytes": 15943
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/sources/new.html",
+        "sha256": "c295d9c2978727e731c20a5e50d7c2d86bbec0860f82e7c2c98f471fd2ea4231",
+        "bytes": 30153
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/sources/new.xml",
+        "sha256": "58d59235ed7ae15f1f634e839c95260ef7faf812ff26c8a0edd637e04f92b8f4",
+        "bytes": 4220
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/sources/old.html",
+        "sha256": "f5636d52a549581e6e4886363a0baca89a2f6d416211e955fa70f7d00d29de87",
+        "bytes": 31023
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/sources/old.xml",
+        "sha256": "9e5702cb3fa8beb6f9e17c34a6e88f0809c0fd38bbbfcf30badac0fbf1d5b0d6",
+        "bytes": 4307
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/text/new.txt",
+        "sha256": "e44cc413d157f42f5303dd1319334ae12e00df6f039179a84ee2c59404e56d13",
+        "bytes": 6986
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.1/bundle/text/old.txt",
+        "sha256": "ad56934183d4bba874d53f557f0c7214a2bf1f1f401461486699b5e68893e750",
+        "bytes": 6973
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/extraction/new.json",
+        "sha256": "b47f41848aeee25bbda129a1504f15c38c17d407927b2a41c33bc0c405b09bac",
+        "bytes": 56955
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/extraction/old.json",
+        "sha256": "0ffd9452d206bda59fed26fa6e61323114f826b77d70f96e9e455150a1f15e94",
+        "bytes": 57130
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/manifest.json",
+        "sha256": "1e8507608a018b66d10e8fbb258b49285d137588932c010617eaa10f90a9e00d",
+        "bytes": 17827
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/pair.json",
+        "sha256": "8b5879154682a6e39975dad1f0ec2f531efcc67a6e5ba1ae1034005b1d7b95eb",
+        "bytes": 15943
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/sources/new.html",
+        "sha256": "c295d9c2978727e731c20a5e50d7c2d86bbec0860f82e7c2c98f471fd2ea4231",
+        "bytes": 30153
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/sources/new.xml",
+        "sha256": "58d59235ed7ae15f1f634e839c95260ef7faf812ff26c8a0edd637e04f92b8f4",
+        "bytes": 4220
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/sources/old.html",
+        "sha256": "f5636d52a549581e6e4886363a0baca89a2f6d416211e955fa70f7d00d29de87",
+        "bytes": 31023
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/sources/old.xml",
+        "sha256": "9e5702cb3fa8beb6f9e17c34a6e88f0809c0fd38bbbfcf30badac0fbf1d5b0d6",
+        "bytes": 4307
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/text/new.txt",
+        "sha256": "e44cc413d157f42f5303dd1319334ae12e00df6f039179a84ee2c59404e56d13",
+        "bytes": 6986
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e02_c275/1.2/bundle/text/old.txt",
+        "sha256": "ad56934183d4bba874d53f557f0c7214a2bf1f1f401461486699b5e68893e750",
+        "bytes": 6973
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/outcome.json",
+        "sha256": "6f27381a9a133080364c8b26e327f68b56378f1b0b13f1103cfa4ccc0c3a158e",
+        "bytes": 10267
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/extraction/new.json",
+        "sha256": "55c8ccd1664daa50ad71a2beccd274841989929f6831d8b122993c36d3fc9c59",
+        "bytes": 108286
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/extraction/old.json",
+        "sha256": "b888cf76a8e53bee2d59ef60983848b37bc77442b35cf8224dddabfcf256ba51",
+        "bytes": 108464
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/manifest.json",
+        "sha256": "46016935baf5396e8496a50b2d97f7d35dda4d06ff92a349abefe7afaa432bd9",
+        "bytes": 11302
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/pair.json",
+        "sha256": "265d3d0c4f7f2b442184cf131ccf196fbbc702ebe5c2fb01672950c78c651853",
+        "bytes": 34942
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/sources/new.html",
+        "sha256": "3e22319e5c4da0086c60a5fd3cde8137da36b0a0bdba0187234ecb9808853734",
+        "bytes": 41416
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/sources/new.xml",
+        "sha256": "fea5f9165ce7cf63cf3f91f72cc9a94727da5d19b06c03ef7e93f8e527316d63",
+        "bytes": 10765
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/sources/old.html",
+        "sha256": "192eb1e9acf2fe4b0b93a6a6abdf68365b0e796cb9c2864486030a657b5a3c56",
+        "bytes": 44328
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/sources/old.xml",
+        "sha256": "05b56d700aef1d29e9031cf6b5c5d7d39ae1a044f784a802bfcdc47b8796bbb2",
+        "bytes": 10830
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/text/new.txt",
+        "sha256": "add319ec377f587b07eb14f3ec6651aefd72b99dbddee87ef1b4fa729bbfc65b",
+        "bytes": 16203
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.1/bundle/text/old.txt",
+        "sha256": "6d1f9979d6ab79bc69008393c36cfeff152818f631bde7e23119dd14b3d7bf7f",
+        "bytes": 16191
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/extraction/new.json",
+        "sha256": "ea9088d889b2126ccbdc1958011f3a717e9b73cacca792e95d4c3681efa3ec36",
+        "bytes": 108512
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/extraction/old.json",
+        "sha256": "1ffbbdee55fb2f3dd0343c527c9412036650a964bf522d964f0847b5ce8e55f7",
+        "bytes": 108690
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/manifest.json",
+        "sha256": "cb7b2b4c92e9958b7fc0555b16f2862f22078e1f9e9b6fa127384bf7c600c906",
+        "bytes": 18651
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/pair.json",
+        "sha256": "265d3d0c4f7f2b442184cf131ccf196fbbc702ebe5c2fb01672950c78c651853",
+        "bytes": 34942
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/sources/new.html",
+        "sha256": "3e22319e5c4da0086c60a5fd3cde8137da36b0a0bdba0187234ecb9808853734",
+        "bytes": 41416
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/sources/new.xml",
+        "sha256": "fea5f9165ce7cf63cf3f91f72cc9a94727da5d19b06c03ef7e93f8e527316d63",
+        "bytes": 10765
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/sources/old.html",
+        "sha256": "192eb1e9acf2fe4b0b93a6a6abdf68365b0e796cb9c2864486030a657b5a3c56",
+        "bytes": 44328
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/sources/old.xml",
+        "sha256": "05b56d700aef1d29e9031cf6b5c5d7d39ae1a044f784a802bfcdc47b8796bbb2",
+        "bytes": 10830
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/text/new.txt",
+        "sha256": "add319ec377f587b07eb14f3ec6651aefd72b99dbddee87ef1b4fa729bbfc65b",
+        "bytes": 16203
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e03_c280/1.2/bundle/text/old.txt",
+        "sha256": "6d1f9979d6ab79bc69008393c36cfeff152818f631bde7e23119dd14b3d7bf7f",
+        "bytes": 16191
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e04_c291/outcome.json",
+        "sha256": "3f9669c839d92caa1a128d6d893996f25c3185cb72fe115d187c1e7d5a203941",
+        "bytes": 4661
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e05_c318/outcome.json",
+        "sha256": "45396817418c8c83ba341e74d284da5b5a085732c2ec4064cdc49d95e57673f2",
+        "bytes": 4186
+      },
+      {
+        "file": "benchmarks/extraction-1.2-2026-12-02/results/e06_c320/outcome.json",
+        "sha256": "1eeadd41e2b92a942d3e36749e90c8ae9d5fd8161ee8c30cdeae10e0a091fc75",
+        "bytes": 4631
+      }
+    ],
+    "limitations": [
+      "Source facts were inventoried before output access and committed before comparison; this is procedural assistant separation, not independent human qualification.",
+      "The six identifiers form a small purposive sample, not a representative or randomly sampled benchmark.",
+      "Only four successful profile 1.2 publications receive source-retention review. Rejected and unavailable pairs receive null, not a retention pass or a no-change conclusion.",
+      "Profile 1.1 outcomes and bundle bytes are bound for denominator consistency; this review does not separately score their source retention.",
+      "No ContinuedDefinition or Clause occurs in any of the eleven fresh XML sources. Neither form receives independent fresh-source qualification here.",
+      "All four successful publications use named title selectors. The fresh retention passes do not qualify the legacy title-table path.",
+      "Exact wording means XML-decoded logical text; publication metadata omissions are explicit. No claim is made about page layout, visual emphasis or browser visibility.",
+      "The checker makes no network or model calls and imports no production code. It verifies retained consistency, not current law, legal effect, retrieval authenticity, semantic accuracy or a general adversarial resistance rate.",
+      "Git commit identifiers and retrieval timestamps are recorded procedural evidence; this independent checker does not authenticate those events or re-run the protected production extractor."
+    ]
+  },
+  "markdown_sha256": "88533528627611aac32ad451fac488857a0db3758312ff3f6c2b5cce05d00ef8"
+}

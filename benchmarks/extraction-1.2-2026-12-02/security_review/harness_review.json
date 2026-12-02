@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-12-02T19:12:51.815802+00:00",
+  "kind": "primary_assistant_revision_binding_review",
+  "checked_files_sha256": {
+    "scripts/benchmark_extraction_v12.py": "7d3427379b2a6592d66b882f90b361c47ffe1c62b46221edf257ff9a5ff37c2f",
+    "scripts/verify_historical_extraction.py": "50fe37b3629cc459bb6f91d0e5a93bc80de022a596568145846bf19011421495",
+    "scripts/fetch_extraction_v12_sources.py": "cf26a25e2a44cef552cdcc17b6d102c52a1ead8a5005146d5d59e1102afc1a51",
+    "tests/test_extraction_v12_freeze.py": "6bdfc48ff5b3c4f155201d397cae44ecb4e679b7cc583a5764c56d0254bc405b"
+  },
+  "regression_methods_passed": 10,
+  "full_suite_tests_passed": 268,
+  "git_revision_and_record_consistency": "pass",
+  "git_environment_routing_regression": "pass",
+  "explicit_no_replacement_invocation_regression": "pass",
+  "independent_git_replacement_before_after_replay_retained": false,
+  "secondary_review_final_signoff": false,
+  "review_provenance": "A secondary reviewer reported the intermediate Git-reference finding but its turn was interrupted by an automated content check before final sign-off. Primary worker applied defensive settings and executed the retained regression checks.",
+  "network_calls": 0,
+  "model_api_calls": 0,
+  "limits": [
+    "Recorded byte/order consistency does not authenticate clocks, publisher identity, local Git object storage or the verification environment.",
+    "No general attack-resistance rate or independent human security validation is claimed."
+  ]
+}

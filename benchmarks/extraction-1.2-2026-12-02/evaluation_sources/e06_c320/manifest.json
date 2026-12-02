@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e06_c320",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "57ecebaa4d7e290b7b001733ab125f67978935648de95d01ba6dd693b08d0d97",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-320",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-320/C-320_1/C-320_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/first-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/third-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2023-03-08",
+        "title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+        "page_title": "Private Member's Bill C-320 (44-1) - First Reading - An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims) - Parliament of Canada",
+        "document_id": "12273918",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:21:17.302269+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "5f29a1ebb45c1384ba26e418967b77871f3295ec9d9880d0892ccefe10f6ded7",
+          "bytes": 34775
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-320/C-320_1/C-320_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:20.190759+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "e42aabec6c708ae2b4806547a9f677b1d1b95341a16b1f583722cd91193661df",
+          "bytes": 6371
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-320",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-320/C-320_3/C-320_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/first-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/third-reading"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2024-02-28",
+        "title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+        "page_title": "Private Member's Bill C-320 (44-1) - Third Reading - An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims) - Parliament of Canada",
+        "document_id": "12929862",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-320/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:21:23.545825+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "21eb2875be6d3548c17464c61fa0973239244b9c3a0a2dd10faaa68c41285c94",
+          "bytes": 34392
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-320/C-320_3/C-320_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:27.997468+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "fa821cbe883feccb5113708d28d87055838634e7fbf923ab38a3e7b9566ff361",
+          "bytes": 6248
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded",
+  "freeze_record": {
+    "commit": "9afcb41f8cf1789aa986c55b88052c159f239845",
+    "record_sha256": "a091ae4582dd18aa0ec4324d61fd212e6be8f0f8d5b1b17767b5203d3bd9fc85",
+    "committed_at_utc": "2026-12-02T19:20:17+00:00"
+  }
+}
