@@ -7,6 +7,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -80,6 +81,81 @@ class AcquisitionTests(unittest.TestCase):
             # Original HTML newline bytes must survive every bundle write.
             self.assertEqual((output / "sources/old.html").read_bytes(),
                              client.sources[client.calls[0][0]][0])
+
+    def test_new_and_legacy_profiles_are_explicit_and_do_not_share_canonical_text(self):
+        with tempfile.TemporaryDirectory() as temp:
+            modern = create_bundle(Path(temp) / "modern")
+            legacy = create_bundle(Path(temp) / "legacy", extraction_version="1.0")
+            for side in ("old", "new"):
+                self.assertEqual(modern["manifest"]["sources"][side]["extraction_metadata"]["version"], "1.1")
+                self.assertEqual(legacy["manifest"]["sources"][side]["extraction_metadata"]["version"], "1.0")
+                self.assertNotEqual(modern["pair"][side]["text"], legacy["pair"][side]["text"])
+                self.assertIn("[[Government Watch XML:", modern["pair"][side]["text"])
+                self.assertNotIn("[[Government Watch XML:", legacy["pair"][side]["text"])
+            self.assertIn("parser-generated context", modern["pair"]["scope"]["description"])
+            self.assertNotIn("parser-generated", legacy["pair"]["scope"]["description"])
+
+    def test_historical_bundle_reconstructs_with_its_retained_legacy_profile(self):
+        directory = ROOT / "examples/acquired/c234"
+        original = read_json(directory / "manifest.json")
+        checked = verify_bundle(directory)
+        self.assertEqual(checked["manifest"], original)
+        self.assertEqual(checked["pair"], read_json(directory / "pair.json"))
+        self.assertTrue(all(original["sources"][side]["extraction_metadata"]["version"] == "1.0"
+                            for side in ("old", "new")))
+
+    def test_invalid_requested_profile_is_rejected_before_transport(self):
+        with tempfile.TemporaryDirectory() as temp:
+            client = FixtureClient()
+            for version in (None, [], {}, True, "2.0-SENSITIVE_SENTINEL"):
+                with self.subTest(version=version), self.assertRaises(ContractError) as caught:
+                    create_bundle(Path(temp) / "unused", client=client, extraction_version=version)
+                self.assertNotIn("SENSITIVE_SENTINEL", str(caught.exception))
+            self.assertEqual(client.calls, [])
+
+    def test_invalid_retained_profile_never_falls_back_to_current_parser(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "bundle"
+            create_bundle(output)
+            original = read_json(output / "manifest.json")
+            for value in (None, [], True, {}, {"version": []}, {"version": "2.0-SENSITIVE_SENTINEL"}):
+                manifest = copy.deepcopy(original)
+                manifest["sources"]["old"]["extraction_metadata"] = value
+                write_json(output / "manifest.json", manifest)
+                with self.subTest(value=value), self.assertRaises(ContractError) as caught:
+                    verify_bundle(output)
+                self.assertNotIn("SENSITIVE_SENTINEL", str(caught.exception))
+
+    def test_internally_rehashed_mixed_profile_bundle_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            modern, legacy = Path(temp) / "modern", Path(temp) / "legacy"
+            create_bundle(modern)
+            create_bundle(legacy, extraction_version="1.0")
+            current = read_json(modern / "manifest.json")
+            old = read_json(legacy / "manifest.json")
+            current["sources"]["old"] = old["sources"]["old"]
+            for filename in ("sources/old.html", "sources/old.xml", "text/old.txt", "extraction/old.json"):
+                shutil.copyfile(legacy / filename, modern / filename)
+            pair = read_json(modern / "pair.json")
+            pair["old"] = read_json(legacy / "pair.json")["old"]
+            current["pair_sha256"] = canonical_hash(pair)
+            write_json(modern / "pair.json", pair)
+            write_json(modern / "manifest.json", current)
+            with self.assertRaisesRegex(ContractError, "same extraction profile"):
+                verify_bundle(modern)
+
+    def test_extraction_file_profile_must_match_manifest_and_reconstruction(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "bundle"
+            create_bundle(output)
+            metadata = read_json(output / "extraction/old.json")
+            metadata["extraction"]["version"] = "1.0"
+            write_json(output / "extraction/old.json", metadata)
+            manifest = read_json(output / "manifest.json")
+            manifest["sources"]["old"]["extraction"]["sha256"] = hashlib.sha256((output / "extraction/old.json").read_bytes()).hexdigest()
+            write_json(output / "manifest.json", manifest)
+            with self.assertRaisesRegex(ContractError, "reconstruct"):
+                verify_bundle(output)
 
     def test_versions_uses_the_advertised_tabs(self):
         result = list_versions(parliament=44, session=1, bill_number="C-234", client=FixtureClient())
