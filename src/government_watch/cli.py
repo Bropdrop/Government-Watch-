@@ -81,7 +81,8 @@ def _summary(report: dict[str, Any], output: Path) -> int:
 def _add_analysis_options(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--out", type=Path, default=Path("out"))
     parser.add_argument("--candidate-limit", type=int, default=20)
-    parser.add_argument("--display-limit", type=int, default=5)
+    parser.add_argument("--display-limit", type=int, default=5,
+                        help="Prominent findings, from 1 to 5; all accepted findings remain in the report")
     parser.add_argument("--max-chars", type=int, default=100000,
                         help="Maximum characters per supplied document (no silent truncation)")
 

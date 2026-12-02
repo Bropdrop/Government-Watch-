@@ -107,8 +107,10 @@ def analyze_pair(
     review_mode: str = "supplied_review",
 ) -> dict[str, Any]:
     """Run bounded analysis. Every candidate must pass code and semantic checks."""
-    if not 1 <= candidate_limit <= 50 or not 1 <= display_limit <= 50:
-        raise ContractError("Candidate and display limits must be between 1 and 50")
+    if not 1 <= candidate_limit <= 50:
+        raise ContractError("Candidate limit must be between 1 and 50")
+    if not 1 <= display_limit <= 5:
+        raise ContractError("Display limit must be between 1 and 5")
     if review_mode not in {"fixture_replay", "supplied_review", "live_model"}:
         raise ContractError("Unknown review mode")
     # Private snapshots prevent a caller/provider from changing evidence mid-run.

@@ -231,6 +231,8 @@ class GateTests(unittest.TestCase):
         self.assertEqual(len(report["findings"]), 7)
         self.assertEqual(report["counts"]["displayed"], 5)
         self.assertEqual(report["counts"]["not_displayed"], 2)
+        with self.assertRaisesRegex(ContractError, "Display limit"):
+            analyze_pair(p, lambda *a: candidates(*fs), lambda *a: approval(), display_limit=6)
 
     def test_duplicate_evidence_not_counted_twice(self):
         f1, f2 = finding(), finding()

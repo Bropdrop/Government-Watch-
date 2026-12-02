@@ -1,6 +1,6 @@
 # Government Watch alpha implementation contract
 
-This is the shared implementation contract for the initial build (2026-12-02).
+This describes the initial developer alpha (2026-12-02).
 
 ## Scope
 
@@ -86,7 +86,7 @@ string cannot override a failed check. Auditor text is untrusted. The report
 binds every finding and review to pair hash, finding hash, and reviewer mode.
 Replay files cannot be mistaken for independently verified live model runs.
 
-## Core API owned by root
+## Core API
 
 - `contracts.py`: schemas, strict JSON loading and validation, constants.
 - `engine.py`: `analyze_pair(pair, analyst, auditor, *, candidate_limit=20,
@@ -120,24 +120,25 @@ Span = {"start": 0,"end": 10,"quote":"...","side":"old"|"new"}
 ```
 
 All approved findings are kept in JSON. The renderer displays the first
-`counts.displayed` prominently and the rest separately. No-result phrasing is
+`counts.displayed` prominently (configurable from one to five) and the rest separately. No-result phrasing is
 always limited to supplied scope; audit rejection/coverage gaps stay visible.
 
-## Files delegated
+## Supporting modules and fixtures
 
-Prompts/fixtures agent: `src/government_watch/prompts/*`, `examples/*`,
-`docs/SOURCES.md`. No other edits.
+The versioned instructions live in `src/government_watch/prompts/`. The
+`examples/` directory retains source pairs, candidate responses, bound audits
+and rendered reports. `docs/SOURCES.md` records source scope and provenance.
 
-Provider agent: `src/government_watch/provider.py`, `tests/test_provider.py`.
-Expose `OpenAIReviewer(model, *, max_calls=21, max_input_chars=220000,
+`provider.py` exposes `OpenAIReviewer(model, *, max_calls=21, max_input_chars=220000,
 max_output_tokens=5000, timeout=60)` with `.analyst(pair, limit)`,
-`.auditor(pair, finding)`, `.provenance()`; contracts imported lazily if needed.
-No paid calls. Read local/docs before implementing Responses API.
+`.auditor(pair, finding)`, `.provenance()`. Its tests use mocked HTTP transport;
+no paid calls were made during this build.
 
-Report agent: `src/government_watch/render.py`, `tests/test_render.py`,
-`docs/REPORT_DESIGN.md`. Expose `render_html(report)->str` and
-`render_markdown(report)->str`. HTML is a standalone accessible evidence report
+`render.py` exposes `render_html(report)->str` and
+`render_markdown(report)->str`; design notes are in `docs/REPORT_DESIGN.md`.
+HTML is a standalone evidence report
 with escaped text, safe https links, no scripts or remote assets. Clear status,
 synthetic/replay labels, exact quotes, assumptions, and rejected findings.
 
-Root also owns packaging, CLI, README, engine tests, CI, commits and publication.
+The CI workflow runs the offline test suite, source reconstruction and example
+replays without model credentials.
