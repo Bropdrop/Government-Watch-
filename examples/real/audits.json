@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "pair_sha256": "624d1d78cefed42dd2e02f21d02449ef0bd244586eb3c67ccfe8fe2984bc5f79",
+  "finding_sha256": {
+    "c234-building-description": "234d0362e9a96558c2930572d99a98bc4b8a5618d983df7b3450d4cb25556b09"
+  },
+  "reviews": {
+    "c234-building-description": {
+      "checks": {
+        "real_change": {
+          "pass": true,
+          "reason": "The building-description wording changes from an illustrative livestock phrase to an express livestock-or-crops formulation."
+        },
+        "context_preserved": {
+          "pass": true,
+          "reason": "The complete proposed paragraph and its amendment instruction are included; no tax-treatment, duration, or whole-Act claim is made."
+        },
+        "summary_accurate": {
+          "pass": true,
+          "reason": "The summary describes only the visible replacement wording."
+        },
+        "category_correct": {
+          "pass": true,
+          "reason": "The evidence is a proposed paragraph in the eligible farming machinery definition."
+        },
+        "priority_defensible": {
+          "pass": true,
+          "reason": "Medium is a limited review priority for a scoped definition-wording change, not a legal-materiality judgment."
+        },
+        "neutral_tone": {
+          "pass": true,
+          "reason": "The finding describes text without alleging motives or political effects."
+        },
+        "significance_grounded": {
+          "pass": true,
+          "reason": "The significance sentence stays with the definition wording and does not claim crops became newly eligible for an exemption."
+        },
+        "scope_and_status": {
+          "pass": true,
+          "reason": "The finding describes a revised proposed paragraph and makes no current-law or enactment claim."
+        },
+        "absence_supported": {
+          "pass": true,
+          "reason": "Both sides are quoted as a rewording; no claim of absence elsewhere is made."
+        }
+      },
+      "verdict": "approve",
+      "suggested_fix": ""
+    }
+  }
+}

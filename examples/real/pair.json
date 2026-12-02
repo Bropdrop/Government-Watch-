@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "comparison_id": "c234-44-1-clause-1-1-house-versions",
+  "jurisdiction": "CA-federal",
+  "comparison_type": "bill_versions",
+  "origin": "supplied",
+  "scope": {
+    "kind": "selected_clauses",
+    "description": "Clause 1(1) only: the complete amendment instruction and proposed paragraph (b.1) concerning the wording of eligible farming machinery. Other clauses, the underlying Act, later Senate versions, and current law are outside this historical comparison."
+  },
+  "old": {
+    "parliament": 44,
+    "session": 1,
+    "bill_number": "C-234",
+    "language": "en",
+    "version_label": "House of Commons first reading",
+    "published_at": "2022-02-07",
+    "source_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/first-reading",
+    "text": "1 (1) The definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):\n\n(b.‍1) property used for the purpose of providing heating or cooling to a building or similar structure, including those used for raising or housing livestock;\n",
+    "completeness": "complete"
+  },
+  "new": {
+    "parliament": 44,
+    "session": 1,
+    "bill_number": "C-234",
+    "language": "en",
+    "version_label": "As passed by the House of Commons (third reading)",
+    "published_at": "2023-03-29",
+    "source_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/third-reading",
+    "text": "1 (1) The definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):\n\n(b.‍1) property used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;\n",
+    "completeness": "complete"
+  }
+}

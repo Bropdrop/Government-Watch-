@@ -1,0 +1,224 @@
+"""Strict input/output contracts, stable hashes and safe JSON decoding."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from datetime import date
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlsplit
+
+from jsonschema import Draft202012Validator
+
+CATEGORIES = (
+    "scope_and_definitions", "rights_duties_and_permissions",
+    "eligibility_and_benefits", "taxes_fees_and_funding",
+    "enforcement_and_penalties", "government_powers",
+    "oversight_appeals_and_review", "privacy_and_disclosure",
+    "commencement_and_transition", "other_substantive_change",
+)
+AUDIT_CHECKS = (
+    "real_change", "context_preserved", "summary_accurate", "category_correct",
+    "priority_defensible", "neutral_tone", "significance_grounded",
+    "scope_and_status", "absence_supported",
+)
+MAX_JSON_BYTES = 4_000_000
+
+
+def obj(properties: dict[str, Any]) -> dict[str, Any]:
+    return {"type": "object", "properties": properties,
+            "required": list(properties), "additionalProperties": False}
+
+
+def enum(*values: str) -> dict[str, Any]:
+    return {"type": "string", "enum": list(values)}
+
+
+STRING = {"type": "string"}
+NULLABLE_STRING = {"type": ["string", "null"]}
+DOCUMENT_SCHEMA = obj({
+    "parliament": {"type": "integer", "minimum": 1},
+    "session": {"type": "integer", "minimum": 1},
+    "bill_number": STRING, "language": enum("en", "fr"),
+    "version_label": STRING, "published_at": STRING,
+    "source_url": STRING, "text": STRING,
+    "completeness": enum("complete", "incomplete", "unknown"),
+})
+PAIR_SCHEMA = obj({
+    "schema_version": enum("1.0"), "comparison_id": STRING,
+    "jurisdiction": enum("CA-federal"), "comparison_type": enum("bill_versions"),
+    "origin": enum("synthetic", "supplied"),
+    "scope": obj({"kind": enum("full_bill", "selected_clauses"), "description": STRING}),
+    "old": DOCUMENT_SCHEMA, "new": DOCUMENT_SCHEMA,
+})
+FINDING_SCHEMA = obj({
+    "finding_id": STRING,
+    "change_type": enum("addition", "deletion", "rewording"),
+    "category": enum(*CATEGORIES), "review_priority": enum("high", "medium", "low"),
+    "headline": STRING, "old_quote": NULLABLE_STRING, "new_quote": NULLABLE_STRING,
+    "old_clause": NULLABLE_STRING, "new_clause": NULLABLE_STRING,
+    "what_changed": STRING, "why_it_may_matter": STRING,
+    "context_quotes": {"type": "array", "items": obj({
+        "side": enum("old", "new"), "quote": STRING, "role": STRING,
+    })},
+})
+ANALYST_SCHEMA = obj({
+    "findings": {"type": "array", "items": FINDING_SCHEMA},
+    "coverage_complete": {"type": "boolean"},
+    "candidate_limit_reached": {"type": "boolean"},
+})
+AUDIT_SCHEMA = obj({
+    "checks": obj({name: obj({"pass": {"type": "boolean"}, "reason": STRING})
+                   for name in AUDIT_CHECKS}),
+    "verdict": enum("approve", "reject"), "suggested_fix": STRING,
+})
+
+
+class ContractError(ValueError):
+    """Input violates the documented data contract."""
+
+
+def canonical_hash(value: Any) -> str:
+    encoded = json.dumps(value, sort_keys=True, separators=(",", ":"),
+                         ensure_ascii=False, allow_nan=False).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def text_hash(value: str) -> str:
+    return hashlib.sha256(value.encode("utf-8")).hexdigest()
+
+
+def _unique_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ContractError("Duplicate JSON object key")
+        result[key] = value
+    return result
+
+
+def _reject_constant(value: str) -> None:
+    raise ContractError(f"Non-finite JSON value is not permitted: {value}")
+
+
+def load_json_text(text: str) -> Any:
+    try:
+        if len(text.encode("utf-8")) > MAX_JSON_BYTES:
+            raise ContractError("JSON input exceeds 4 MB limit")
+        return json.loads(text, object_pairs_hook=_unique_keys,
+                          parse_constant=_reject_constant)
+    except (json.JSONDecodeError, UnicodeError, RecursionError) as exc:
+        raise ContractError("Invalid JSON input") from exc
+
+
+def read_json(path: str | Path) -> Any:
+    with Path(path).open("rb") as stream:
+        raw = stream.read(MAX_JSON_BYTES + 1)
+    if len(raw) > MAX_JSON_BYTES:
+        raise ContractError("JSON input exceeds 4 MB limit")
+    try:
+        return load_json_text(raw.decode("utf-8"))
+    except UnicodeError as exc:
+        raise ContractError("Input must be valid UTF-8") from exc
+
+
+def _schema_validate(value: Any, schema: dict[str, Any], label: str) -> None:
+    error = next(Draft202012Validator(schema).iter_errors(value), None)
+    if error:
+        location = ".".join(str(x) for x in error.absolute_path) or "root"
+        # Do not echo arbitrary source/model content in exceptions or API logs.
+        raise ContractError(f"{label}: invalid {location} ({error.validator})")
+
+
+def safe_https_url(value: str) -> bool:
+    try:
+        parsed = urlsplit(value)
+        return bool(parsed.scheme == "https" and parsed.hostname
+                    and not parsed.username and not parsed.password
+                    and not re.search(r"[\x00-\x20\\]", value))
+    except ValueError:
+        return False
+
+
+def validate_pair(pair: Any, *, max_chars: int = 100000) -> dict[str, Any]:
+    _schema_validate(pair, PAIR_SCHEMA, "Pair")
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,119}", pair["comparison_id"]):
+        raise ContractError("comparison_id must be a short safe identifier")
+    if not pair["scope"]["description"].strip():
+        raise ContractError("The compared scope needs a description")
+    identity = ("parliament", "session", "bill_number", "language")
+    if any(pair["old"][key] != pair["new"][key] for key in identity):
+        raise ContractError("Both documents must identify the same bill, session and language")
+    dates = []
+    for side in ("old", "new"):
+        doc = pair[side]
+        if not re.fullmatch(r"[CS]-[1-9][0-9]{0,4}", doc["bill_number"]):
+            raise ContractError(f"{side}: expected a Canadian federal bill number")
+        if not doc["version_label"].strip() or len(doc["version_label"]) > 300:
+            raise ContractError(f"{side}: invalid version label")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", doc["published_at"]):
+            raise ContractError(f"{side}: publication date must be YYYY-MM-DD")
+        try:
+            dates.append(date.fromisoformat(doc["published_at"]))
+        except ValueError as exc:
+            raise ContractError(f"{side}: invalid publication date") from exc
+        if not safe_https_url(doc["source_url"]):
+            raise ContractError(f"{side}: source URL must be a credential-free HTTPS URL")
+        if doc["completeness"] != "complete":
+            raise ContractError(f"{side}: supplied scope completeness is {doc['completeness']}")
+        if not doc["text"].strip():
+            raise ContractError(f"{side}: empty text cannot establish additions or deletions")
+        if len(doc["text"]) > max_chars:
+            raise ContractError(f"{side}: text exceeds the {max_chars}-character scope limit")
+        if "\x00" in doc["text"]:
+            raise ContractError(f"{side}: source text contains a NUL character")
+    if dates[0] > dates[1]:
+        raise ContractError("Old publication date must not follow the new publication date")
+    return pair
+
+
+def validate_analyst(payload: Any, candidate_limit: int = 20) -> dict[str, Any]:
+    _schema_validate(payload, ANALYST_SCHEMA, "Analyst output")
+    if len(payload["findings"]) > candidate_limit:
+        raise ContractError("Analyst exceeded the configured candidate limit")
+    seen = set()
+    for finding in payload["findings"]:
+        fid = finding["finding_id"]
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}", fid) or fid in seen:
+            raise ContractError("Finding identifiers must be unique, short safe identifiers")
+        seen.add(fid)
+        if len(finding["headline"].split()) > 15:
+            raise ContractError(f"{fid}: headline exceeds 15 words")
+        for key in ("headline", "what_changed", "why_it_may_matter"):
+            if not finding[key].strip() or len(finding[key]) > 3000:
+                raise ContractError(f"{fid}: invalid {key} length")
+        if len(finding["context_quotes"]) > 10:
+            raise ContractError(f"{fid}: too many context quotations")
+        for side in ("old", "new"):
+            quote, clause = finding[f"{side}_quote"], finding[f"{side}_clause"]
+            if (quote is None) != (clause is None):
+                raise ContractError(f"{fid}: null quotation and clause must agree")
+            if quote is not None and (not quote.strip() or len(quote) > 20000):
+                raise ContractError(f"{fid}: quotation must be nonempty and at most 20000 characters")
+            if clause is not None and (not clause.strip() or len(clause) > 300):
+                raise ContractError(f"{fid}: invalid clause label")
+        for context in finding["context_quotes"]:
+            if not context["quote"].strip() or len(context["quote"]) > 20000:
+                raise ContractError(f"{fid}: invalid context quotation")
+            if not context["role"].strip() or len(context["role"]) > 300:
+                raise ContractError(f"{fid}: invalid context role")
+    return payload
+
+
+def validate_audit(payload: Any) -> dict[str, Any]:
+    _schema_validate(payload, AUDIT_SCHEMA, "Auditor output")
+    for key, check in payload["checks"].items():
+        if not check["pass"] and not check["reason"].strip():
+            raise ContractError(f"Failed audit check {key} needs a reason")
+        if len(check["reason"]) > 2000:
+            raise ContractError("Audit reason exceeds limit")
+    if len(payload["suggested_fix"]) > 2000:
+        raise ContractError("Suggested fix exceeds limit")
+    return payload
