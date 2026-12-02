@@ -89,8 +89,13 @@ def selection() -> dict:
 
 
 def code_hashes() -> dict[str, str]:
+    # Schemas affect acceptance just as Python does; prompts and packaged input
+    # resources also belong to the checked runtime, not an unbound side channel.
+    package = ROOT / "src/government_watch"
     paths = REQUIRED_CODE | {path.relative_to(ROOT).as_posix()
-                             for path in (ROOT / "src/government_watch").glob("*.py")}
+                             for path in package.rglob("*")
+                             if path.is_file() and path.suffix in {".py", ".json", ".md"}
+                             and "__pycache__" not in path.parts}
     return {path: digest(_read_bound(ROOT, path)) for path in sorted(paths)}
 
 

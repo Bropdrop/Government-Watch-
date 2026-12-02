@@ -47,7 +47,8 @@ production and reproducer hashes observed by the primary worker after the fixes.
 
 ## Revision and chronology checks
 
-The new benchmark binds every protected source file to the declared Git
+The new benchmark binds every protected source file, JSON schema, prompt and
+packaged JSON resource to the declared Git
 execution revision, checks the committed selection and its ancestry, and requires
 the freeze record itself to be committed before fetching additional sources.
 Recorded UTC times must place retrieval after the committed freeze and execution
@@ -64,8 +65,10 @@ Ten real-Git/unit regression checks in `tests/test_extraction_v12_freeze.py`
 cover fabricated or wrong revisions, replacement code with a rewritten declared
 hash, uncommitted/edited freeze records, contradictory recorded ordering,
 repository-routing overrides and explicit no-replacement invocation. The saved
-[harness review](harness_review.json) distinguishes these executed checks from
+[final harness review](harness_review_final.json) distinguishes these executed checks from
 the reported intermediate Git-reference finding.
+The earlier `harness_review.json` observation remains preserved from before the
+protected runtime inventory was expanded to include schemas and packaged data.
 
 ## Review provenance and limits
 

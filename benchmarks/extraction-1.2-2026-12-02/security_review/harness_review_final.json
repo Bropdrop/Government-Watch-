@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-12-02T19:16:41.741289+00:00",
+  "kind": "primary_assistant_revision_binding_review",
+  "checked_files_sha256": {
+    "scripts/benchmark_extraction_v12.py": "8b0db203caa0d26ef8bcabc16440a59e83f8d6e49d9213fab1a3dcf40f13ee29",
+    "scripts/verify_historical_extraction.py": "50fe37b3629cc459bb6f91d0e5a93bc80de022a596568145846bf19011421495",
+    "scripts/fetch_extraction_v12_sources.py": "cf26a25e2a44cef552cdcc17b6d102c52a1ead8a5005146d5d59e1102afc1a51",
+    "tests/test_extraction_v12_freeze.py": "6bdfc48ff5b3c4f155201d397cae44ecb4e679b7cc583a5764c56d0254bc405b"
+  },
+  "regression_methods_passed": 10,
+  "full_suite_tests_passed": 268,
+  "git_revision_and_record_consistency": "pass",
+  "git_environment_routing_regression": "pass",
+  "explicit_no_replacement_invocation_regression": "pass",
+  "independent_git_replacement_before_after_replay_retained": false,
+  "secondary_review_final_signoff": false,
+  "review_provenance": "A secondary reviewer reported the intermediate Git-reference finding but its turn was interrupted by an automated content check before final sign-off. Primary worker applied defensive settings and executed the retained regression checks.",
+  "network_calls": 0,
+  "model_api_calls": 0,
+  "limits": [
+    "Recorded byte/order consistency does not authenticate clocks, publisher identity, local Git object storage or the verification environment.",
+    "No general attack-resistance rate or independent human security validation is claimed."
+  ],
+  "prior_observation": "harness_review.json",
+  "protected_runtime_files": [
+    "pyproject.toml",
+    "scripts/benchmark_extraction_v12.py",
+    "scripts/fetch_extraction_v12_sources.py",
+    "scripts/verify_extraction_v12.py",
+    "scripts/verify_historical_extraction.py",
+    "src/government_watch/__init__.py",
+    "src/government_watch/__main__.py",
+    "src/government_watch/acquisition.py",
+    "src/government_watch/benchmark.py",
+    "src/government_watch/cli.py",
+    "src/government_watch/contracts.py",
+    "src/government_watch/demo_data/audits.json",
+    "src/government_watch/demo_data/candidates.json",
+    "src/government_watch/demo_data/pair.json",
+    "src/government_watch/engine.py",
+    "src/government_watch/evaluation.py",
+    "src/government_watch/parliament_http.py",
+    "src/government_watch/parliament_xml.py",
+    "src/government_watch/prompts/analyst.md",
+    "src/government_watch/prompts/auditor.md",
+    "src/government_watch/provider.py",
+    "src/government_watch/render.py"
+  ],
+  "additional_protection": "Python modules, JSON schemas, prompt Markdown and packaged JSON fixtures are all bound to the execution revision."
+}
