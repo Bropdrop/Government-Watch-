@@ -1,0 +1,493 @@
+[[Government Watch XML: begin Bill]]
+
+[[Government Watch XML: begin Identification]]
+
+[[Government Watch XML: begin LongTitle]]
+
+An Act to establish a national strategy for eye care
+
+[[Government Watch XML: end LongTitle]]
+
+[[Government Watch XML: end Identification]]
+
+[[Government Watch XML: begin Introduction]]
+
+[[Government Watch XML: begin Summary]]
+
+[[Government Watch XML: begin TitleText]]
+
+SUMMARY
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+This enactment provides for the development of a national strategy to support the prevention and treatment of eye disease, as well as vision rehabilitation, to ensure better health outcomes for Canadians.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+It also designates the month of February as “Age-Related Macular Degeneration Awareness Month”.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Summary]]
+
+[[Government Watch XML: begin Preamble]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Preamble
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas vision loss in Canada is associated with a number of causes, including macular degeneration, cataracts, glaucoma and diabetic retinopathy;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas millions of Canadians live with eye disease that could lead to vision loss or blindness if not treated;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas it is estimated that vision loss costs Canadians billions of dollars every year, both in financial costs and in loss of well-being;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas the loss of central vision can severely impact a person’s independence and quality of life;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas coordination and information sharing between the federal and provincial governments is needed to ensure new treatments are made available, to prevent and treat eye disease and to prevent health inequities among people with vision loss;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+And whereas Parliament considers that it is desirable to be proactive in the fight against vision loss and to implement a national strategy on eye care;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Now, therefore, His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Preamble]]
+
+[[Government Watch XML: end Introduction]]
+
+[[Government Watch XML: begin Body]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Short Title
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Short title
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+This Act may be cited as the National Strategy for Eye Care Act.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+National Strategy for Eye Care
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Development
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+2
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister of Health must, in consultation with the representatives of the provincial governments responsible for health, Indigenous groups and other relevant stakeholders, develop a national strategy to support the prevention and treatment of eye disease, as well as vision rehabilitation, to ensure better health outcomes for Canadians.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Content
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The national strategy must describe the various forms of eye disease and may include measures to
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(a)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+identify the needs of health care professionals and other professionals in relation to training and guidance on the prevention and treatment of eye disease and on vision rehabilitation;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(b)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+promote research and improve data collection on eye disease prevention and treatment and on vision rehabilitation;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(c)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+promote information and knowledge sharing between the federal and provincial governments in relation to eye disease prevention and treatment and to vision rehabilitation; and
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(d)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+ensure that the Minister is able to rapidly examine, in accordance with the Food and Drugs Act, certain applications and submissions in respect of devices and drugs, as those terms are defined in section 2 of that Act, that are intended for use in relation to eye disease, including macular degeneration, cataracts, glaucoma and diabetic retinopathy.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Considerations
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(3)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The national strategy must take into consideration existing frameworks, strategies and best practices related to the prevention and treatment of eye disease and to vision rehabilitation, including those that focus on addressing health inequalities.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Conference
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(4)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+For the purpose of developing the strategy, the Minister must hold at least one conference with the persons referred to in subsection (1).
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Reports to Parliament
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Tabling of strategy
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+3
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Within 18 months after the day on which this Act comes into force, the Minister of Health must prepare a report setting out the national strategy and cause it to be tabled in each House of Parliament on any of the first 15 days on which that House is sitting after the report is completed.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Publication
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister must publish the report on the website of the Department of Health within 10 days after the day on which it is tabled in Parliament.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Report
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+4
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Within five years after the report referred to in section 3 has been tabled in both Houses of Parliament, the Minister of Health must prepare a report on the effectiveness of the national strategy and on the state of eye disease prevention and treatment that also sets out the Minister’s conclusions and recommendations regarding the strategy.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Tabling of report
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister must cause the report to be tabled in each House of Parliament on any of the first 15 days on which that House is sitting after the report is completed.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Age-Related Macular Degeneration Awareness Month
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Designation
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+5
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Throughout Canada, in each year, the month of February is to be known as “Age-Related Macular Degeneration Awareness Month”.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end Body]]
+
+[[Government Watch XML: end Bill]]

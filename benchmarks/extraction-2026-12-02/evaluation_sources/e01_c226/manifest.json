@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e01_c226",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "da051192756ab1098fb3adc2fed6cb0ba1bdb0501d94b5b98c382a35073f5829",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-226",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-226/C-226_1/C-226_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/first-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/royal-assent"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-02-02",
+        "title": "National Strategy Respecting Environmental Racism and Environmental Justice Act",
+        "page_title": "Private Member's Bill C-226 (44-1) - First Reading - National Strategy Respecting Environmental Racism and Environmental Justice Act - Parliament of Canada",
+        "document_id": "11537178",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:19.926008+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "83e8a11cab6327c592404be4f8d3a3e3184d17d17363452003b60242692e08bd",
+          "bytes": 38172
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-226/C-226_1/C-226_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:23.034054+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "26bf07b48dfc7ebb2ecd2959549846af3685fadd32151519cfdeeb2fb659c79c",
+          "bytes": 7324
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-226",
+        "language": "en",
+        "version": "royal-assent",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/royal-assent",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-226/C-226_4/C-226_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/first-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/royal-assent"
+          }
+        ],
+        "version_label": "Royal Assent",
+        "version_tab_label": "Royal Assent",
+        "stage_label_en": "Royal Assent",
+        "stage_label_fr": "sanction royale",
+        "published_at": "2024-06-20",
+        "title": "National Strategy Respecting Environmental Racism and Environmental Justice Act",
+        "page_title": "Private Member's Bill C-226 (44-1) - Royal Assent - National Strategy Respecting Environmental Racism and Environmental Justice Act - Parliament of Canada",
+        "document_id": "13222427",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/royal-assent",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:26.306261+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "7c8aa44d68e41dd9e313708416ca8df421aac5b36a6a5008203d39c1f4efddd9",
+          "bytes": 36907
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-226/C-226_4/C-226_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:29.936940+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "cdd16c3b711a127088aab3823dd7e9d4a89d2ab45b895785f53a241896625b2b",
+          "bytes": 7415
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded"
+}

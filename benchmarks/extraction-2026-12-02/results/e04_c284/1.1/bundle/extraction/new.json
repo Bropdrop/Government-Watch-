@@ -1,0 +1,2384 @@
+{
+  "extraction": {
+    "method": "parliament_bill_xml",
+    "version": "1.1",
+    "title": "An Act to establish a national strategy for eye care",
+    "short_title": "",
+    "publication_slot": "third-reading",
+    "stage": "third-reading-house",
+    "stage_text": null,
+    "chapter": null,
+    "source_sha256": "69a8a644161f6f496fdd8a645765f5c1e59a360680b1116482143eccd948c1ce",
+    "text_sha256": "12f8357d6fd4d2986338e903b7d176db345733e69c416fe78631df3e3ca27025",
+    "scope": "full_bill",
+    "included_sections": [
+      "Identification/LongTitle",
+      "Introduction/Summary",
+      "Introduction/Preamble",
+      "Body"
+    ],
+    "omitted_sections": [
+      {
+        "path": "/Bill/Identification[1]/BillNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/Parliament[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 7
+      },
+      {
+        "path": "/Bill/Identification[1]/ShortTitle[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/RunningHead[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/BillHistory[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 6
+      },
+      {
+        "path": "/Bill/Identification[1]/BillRefNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      }
+    ],
+    "counts": {
+      "elements": 116,
+      "source_text_chars": 4532,
+      "comments_ignored": 0,
+      "segments": 247,
+      "sections": 5,
+      "definitions": 0,
+      "preambles": 1,
+      "schedules": 0,
+      "page_breaks": 0,
+      "canonical_text_chars": 12194,
+      "empty_preamble_markers": 0,
+      "generated_structure_segments": 190
+    },
+    "limits": {
+      "max_bytes": 2000000,
+      "max_depth": 64,
+      "max_elements": 50000,
+      "max_text_chars": 100000,
+      "max_source_text_chars": 2000000
+    },
+    "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF.",
+    "limitations": [
+      "Only the documented observed English House bill XML vocabulary is supported.",
+      "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+      "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+      "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+      "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+      "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+    ]
+  },
+  "segments": [
+    {
+      "path": "/Bill/@structure[begin]",
+      "kind": "structure",
+      "start": 0,
+      "end": 36,
+      "text": "[[Government Watch XML: begin Bill]]",
+      "generated": true,
+      "source_xml_path": "/Bill",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 38,
+      "end": 84,
+      "text": "[[Government Watch XML: begin Identification]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 86,
+      "end": 127,
+      "text": "[[Government Watch XML: begin LongTitle]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]/LongTitle[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]",
+      "kind": "long_title",
+      "start": 129,
+      "end": 181,
+      "text": "An Act to establish a national strategy for eye care"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]/@structure[end]",
+      "kind": "structure",
+      "start": 183,
+      "end": 222,
+      "text": "[[Government Watch XML: end LongTitle]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]/LongTitle[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Identification[1]/@structure[end]",
+      "kind": "structure",
+      "start": 224,
+      "end": 268,
+      "text": "[[Government Watch XML: end Identification]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 270,
+      "end": 314,
+      "text": "[[Government Watch XML: begin Introduction]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 316,
+      "end": 355,
+      "text": "[[Government Watch XML: begin Summary]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 357,
+      "end": 398,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 400,
+      "end": 407,
+      "text": "SUMMARY"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 409,
+      "end": 448,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 450,
+      "end": 491,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 493,
+      "end": 529,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 531,
+      "end": 735,
+      "text": "This enactment provides for the development of a national strategy to support the prevention and treatment of eye disease, as well as vision rehabilitation, to ensure better health outcomes for Canadians."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 737,
+      "end": 771,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/@structure[end]",
+      "kind": "structure",
+      "start": 773,
+      "end": 812,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 814,
+      "end": 855,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 857,
+      "end": 893,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]",
+      "kind": "text",
+      "start": 895,
+      "end": 990,
+      "text": "It also designates the month of February as “Age-Related Macular Degeneration Awareness Month”."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 992,
+      "end": 1026,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/@structure[end]",
+      "kind": "structure",
+      "start": 1028,
+      "end": 1067,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1069,
+      "end": 1106,
+      "text": "[[Government Watch XML: end Summary]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1108,
+      "end": 1148,
+      "text": "[[Government Watch XML: begin Preamble]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1150,
+      "end": 1191,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1193,
+      "end": 1237,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 1239,
+      "end": 1247,
+      "text": "Preamble"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1249,
+      "end": 1291,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1293,
+      "end": 1329,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 1331,
+      "end": 1477,
+      "text": "Whereas vision loss in Canada is associated with a number of causes, including macular degeneration, cataracts, glaucoma and diabetic retinopathy;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1479,
+      "end": 1513,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1515,
+      "end": 1554,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 1556,
+      "end": 1597,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1599,
+      "end": 1635,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "kind": "text",
+      "start": 1637,
+      "end": 1748,
+      "text": "Whereas millions of Canadians live with eye disease that could lead to vision loss or blindness if not treated;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1750,
+      "end": 1784,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/@structure[end]",
+      "kind": "structure",
+      "start": 1786,
+      "end": 1825,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 1827,
+      "end": 1868,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1870,
+      "end": 1906,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "kind": "text",
+      "start": 1908,
+      "end": 2047,
+      "text": "Whereas it is estimated that vision loss costs Canadians billions of dollars every year, both in financial costs and in loss of well-being;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2049,
+      "end": 2083,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/@structure[end]",
+      "kind": "structure",
+      "start": 2085,
+      "end": 2124,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 2126,
+      "end": 2167,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2169,
+      "end": 2205,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "kind": "text",
+      "start": 2207,
+      "end": 2306,
+      "text": "Whereas the loss of central vision can severely impact a person’s independence and quality of life;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2308,
+      "end": 2342,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/@structure[end]",
+      "kind": "structure",
+      "start": 2344,
+      "end": 2383,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/@structure[begin]",
+      "kind": "structure",
+      "start": 2385,
+      "end": 2426,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2428,
+      "end": 2464,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "kind": "text",
+      "start": 2466,
+      "end": 2709,
+      "text": "Whereas coordination and information sharing between the federal and provincial governments is needed to ensure new treatments are made available, to prevent and treat eye disease and to prevent health inequities among people with vision loss;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2711,
+      "end": 2745,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/@structure[end]",
+      "kind": "structure",
+      "start": 2747,
+      "end": 2786,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/@structure[begin]",
+      "kind": "structure",
+      "start": 2788,
+      "end": 2829,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2831,
+      "end": 2867,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "kind": "text",
+      "start": 2869,
+      "end": 3021,
+      "text": "And whereas Parliament considers that it is desirable to be proactive in the fight against vision loss and to implement a national strategy on eye care;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3023,
+      "end": 3057,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/@structure[end]",
+      "kind": "structure",
+      "start": 3059,
+      "end": 3098,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/@structure[begin]",
+      "kind": "structure",
+      "start": 3100,
+      "end": 3141,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3143,
+      "end": 3179,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "kind": "text",
+      "start": 3181,
+      "end": 3309,
+      "text": "Now, therefore, His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3311,
+      "end": 3345,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/@structure[end]",
+      "kind": "structure",
+      "start": 3347,
+      "end": 3386,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3388,
+      "end": 3426,
+      "text": "[[Government Watch XML: end Preamble]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3428,
+      "end": 3470,
+      "text": "[[Government Watch XML: end Introduction]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3472,
+      "end": 3508,
+      "text": "[[Government Watch XML: begin Body]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3510,
+      "end": 3549,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 3551,
+      "end": 3592,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3594,
+      "end": 3635,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 3637,
+      "end": 3648,
+      "text": "Short Title"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3650,
+      "end": 3689,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3691,
+      "end": 3728,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3730,
+      "end": 3769,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3771,
+      "end": 3815,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 3817,
+      "end": 3828,
+      "text": "Short title"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3830,
+      "end": 3872,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3874,
+      "end": 3911,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 3913,
+      "end": 3914,
+      "text": "1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3916,
+      "end": 3951,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3953,
+      "end": 3989,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "kind": "text",
+      "start": 3991,
+      "end": 4055,
+      "text": "This Act may be cited as the National Strategy for Eye Care Act."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4057,
+      "end": 4091,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4093,
+      "end": 4130,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 4132,
+      "end": 4171,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 4173,
+      "end": 4214,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4216,
+      "end": 4257,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "kind": "heading",
+      "start": 4259,
+      "end": 4289,
+      "text": "National Strategy for Eye Care"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4291,
+      "end": 4330,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[end]",
+      "kind": "structure",
+      "start": 4332,
+      "end": 4369,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 4371,
+      "end": 4410,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4412,
+      "end": 4456,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 4458,
+      "end": 4469,
+      "text": "Development"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4471,
+      "end": 4513,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4515,
+      "end": 4552,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "kind": "label",
+      "start": 4554,
+      "end": 4555,
+      "text": "2"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4557,
+      "end": 4592,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4594,
+      "end": 4636,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4638,
+      "end": 4675,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 4677,
+      "end": 4680,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4682,
+      "end": 4717,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4719,
+      "end": 4755,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 4757,
+      "end": 5097,
+      "text": "The Minister of Health must, in consultation with the representatives of the provincial governments responsible for health, Indigenous groups and other relevant stakeholders, develop a national strategy to support the prevention and treatment of eye disease, as well as vision rehabilitation, to ensure better health outcomes for Canadians."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5099,
+      "end": 5133,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5135,
+      "end": 5175,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 5177,
+      "end": 5219,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5221,
+      "end": 5265,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 5267,
+      "end": 5274,
+      "text": "Content"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5276,
+      "end": 5318,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5320,
+      "end": 5357,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 5359,
+      "end": 5362,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5364,
+      "end": 5399,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5401,
+      "end": 5437,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 5439,
+      "end": 5535,
+      "text": "The national strategy must describe the various forms of eye disease and may include measures to"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5537,
+      "end": 5571,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5573,
+      "end": 5614,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5616,
+      "end": 5653,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 5655,
+      "end": 5658,
+      "text": "(a)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5660,
+      "end": 5695,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5697,
+      "end": 5733,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 5735,
+      "end": 5920,
+      "text": "identify the needs of health care professionals and other professionals in relation to training and guidance on the prevention and treatment of eye disease and on vision rehabilitation;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5922,
+      "end": 5956,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5958,
+      "end": 5997,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 5999,
+      "end": 6040,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6042,
+      "end": 6079,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Label[1]",
+      "kind": "label",
+      "start": 6081,
+      "end": 6084,
+      "text": "(b)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6086,
+      "end": 6121,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6123,
+      "end": 6159,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Text[1]",
+      "kind": "text",
+      "start": 6161,
+      "end": 6275,
+      "text": "promote research and improve data collection on eye disease prevention and treatment and on vision rehabilitation;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6277,
+      "end": 6311,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]/@structure[end]",
+      "kind": "structure",
+      "start": 6313,
+      "end": 6352,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 6354,
+      "end": 6395,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6397,
+      "end": 6434,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Label[1]",
+      "kind": "label",
+      "start": 6436,
+      "end": 6439,
+      "text": "(c)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6441,
+      "end": 6476,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6478,
+      "end": 6514,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Text[1]",
+      "kind": "text",
+      "start": 6516,
+      "end": 6690,
+      "text": "promote information and knowledge sharing between the federal and provincial governments in relation to eye disease prevention and treatment and to vision rehabilitation; and"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6692,
+      "end": 6726,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]/@structure[end]",
+      "kind": "structure",
+      "start": 6728,
+      "end": 6767,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 6769,
+      "end": 6810,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6812,
+      "end": 6849,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Label[1]",
+      "kind": "label",
+      "start": 6851,
+      "end": 6854,
+      "text": "(d)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6856,
+      "end": 6891,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6893,
+      "end": 6929,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Text[1]",
+      "kind": "text",
+      "start": 6931,
+      "end": 7281,
+      "text": "ensure that the Minister is able to rapidly examine, in accordance with the Food and Drugs Act, certain applications and submissions in respect of devices and drugs, as those terms are defined in section 2 of that Act, that are intended for use in relation to eye disease, including macular degeneration, cataracts, glaucoma and diabetic retinopathy."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7283,
+      "end": 7317,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]/@structure[end]",
+      "kind": "structure",
+      "start": 7319,
+      "end": 7358,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Paragraph[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 7360,
+      "end": 7400,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 7402,
+      "end": 7444,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7446,
+      "end": 7490,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[3]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 7492,
+      "end": 7506,
+      "text": "Considerations"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7508,
+      "end": 7550,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[3]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7552,
+      "end": 7589,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/Label[1]",
+      "kind": "label",
+      "start": 7591,
+      "end": 7594,
+      "text": "(3)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7596,
+      "end": 7631,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7633,
+      "end": 7669,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/Text[1]",
+      "kind": "text",
+      "start": 7671,
+      "end": 7919,
+      "text": "The national strategy must take into consideration existing frameworks, strategies and best practices related to the prevention and treatment of eye disease and to vision rehabilitation, including those that focus on addressing health inequalities."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7921,
+      "end": 7955,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[3]/@structure[end]",
+      "kind": "structure",
+      "start": 7957,
+      "end": 7997,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 7999,
+      "end": 8041,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8043,
+      "end": 8087,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[4]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 8089,
+      "end": 8099,
+      "text": "Conference"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8101,
+      "end": 8143,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[4]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8145,
+      "end": 8182,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[4]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/Label[1]",
+      "kind": "label",
+      "start": 8184,
+      "end": 8187,
+      "text": "(4)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8189,
+      "end": 8224,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[4]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8226,
+      "end": 8262,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[4]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/Text[1]",
+      "kind": "text",
+      "start": 8264,
+      "end": 8402,
+      "text": "For the purpose of developing the strategy, the Minister must hold at least one conference with the persons referred to in subsection (1)."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8404,
+      "end": 8438,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[4]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[4]/@structure[end]",
+      "kind": "structure",
+      "start": 8440,
+      "end": 8480,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[end]",
+      "kind": "structure",
+      "start": 8482,
+      "end": 8519,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 8521,
+      "end": 8560,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 8562,
+      "end": 8603,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8605,
+      "end": 8646,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "kind": "heading",
+      "start": 8648,
+      "end": 8669,
+      "text": "Reports to Parliament"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8671,
+      "end": 8710,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[end]",
+      "kind": "structure",
+      "start": 8712,
+      "end": 8749,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 8751,
+      "end": 8790,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8792,
+      "end": 8836,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 8838,
+      "end": 8857,
+      "text": "Tabling of strategy"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8859,
+      "end": 8901,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8903,
+      "end": 8940,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "kind": "label",
+      "start": 8942,
+      "end": 8943,
+      "text": "3"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8945,
+      "end": 8980,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8982,
+      "end": 9024,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9026,
+      "end": 9063,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 9065,
+      "end": 9068,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9070,
+      "end": 9105,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9107,
+      "end": 9143,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 9145,
+      "end": 9434,
+      "text": "Within 18 months after the day on which this Act comes into force, the Minister of Health must prepare a report setting out the national strategy and cause it to be tabled in each House of Parliament on any of the first 15 days on which that House is sitting after the report is completed."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9436,
+      "end": 9470,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9472,
+      "end": 9512,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 9514,
+      "end": 9556,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9558,
+      "end": 9602,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 9604,
+      "end": 9615,
+      "text": "Publication"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9617,
+      "end": 9659,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9661,
+      "end": 9698,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 9700,
+      "end": 9703,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9705,
+      "end": 9740,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9742,
+      "end": 9778,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 9780,
+      "end": 9925,
+      "text": "The Minister must publish the report on the website of the Department of Health within 10 days after the day on which it is tabled in Parliament."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9927,
+      "end": 9961,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 9963,
+      "end": 10003,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[end]",
+      "kind": "structure",
+      "start": 10005,
+      "end": 10042,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 10044,
+      "end": 10083,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10085,
+      "end": 10129,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 10131,
+      "end": 10137,
+      "text": "Report"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10139,
+      "end": 10181,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10183,
+      "end": 10220,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "kind": "label",
+      "start": 10222,
+      "end": 10223,
+      "text": "4"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10225,
+      "end": 10260,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10262,
+      "end": 10304,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10306,
+      "end": 10343,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 10345,
+      "end": 10348,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10350,
+      "end": 10385,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10387,
+      "end": 10423,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 10425,
+      "end": 10768,
+      "text": "Within five years after the report referred to in section 3 has been tabled in both Houses of Parliament, the Minister of Health must prepare a report on the effectiveness of the national strategy and on the state of eye disease prevention and treatment that also sets out the Minister’s conclusions and recommendations regarding the strategy."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10770,
+      "end": 10804,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10806,
+      "end": 10846,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 10848,
+      "end": 10890,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10892,
+      "end": 10936,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 10938,
+      "end": 10955,
+      "text": "Tabling of report"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10957,
+      "end": 10999,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11001,
+      "end": 11038,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 11040,
+      "end": 11043,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11045,
+      "end": 11080,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11082,
+      "end": 11118,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 11120,
+      "end": 11285,
+      "text": "The Minister must cause the report to be tabled in each House of Parliament on any of the first 15 days on which that House is sitting after the report is completed."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11287,
+      "end": 11321,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 11323,
+      "end": 11363,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/@structure[end]",
+      "kind": "structure",
+      "start": 11365,
+      "end": 11402,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 11404,
+      "end": 11443,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 11445,
+      "end": 11486,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11488,
+      "end": 11529,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/TitleText[1]",
+      "kind": "heading",
+      "start": 11531,
+      "end": 11579,
+      "text": "Age-Related Macular Degeneration Awareness Month"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11581,
+      "end": 11620,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/@structure[end]",
+      "kind": "structure",
+      "start": 11622,
+      "end": 11659,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/@structure[begin]",
+      "kind": "structure",
+      "start": 11661,
+      "end": 11700,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11702,
+      "end": 11746,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 11748,
+      "end": 11759,
+      "text": "Designation"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11761,
+      "end": 11803,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11805,
+      "end": 11842,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "kind": "label",
+      "start": 11844,
+      "end": 11845,
+      "text": "5"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11847,
+      "end": 11882,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11884,
+      "end": 11920,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Text[1]",
+      "kind": "text",
+      "start": 11922,
+      "end": 12046,
+      "text": "Throughout Canada, in each year, the month of February is to be known as “Age-Related Macular Degeneration Awareness Month”."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12048,
+      "end": 12082,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/@structure[end]",
+      "kind": "structure",
+      "start": 12084,
+      "end": 12121,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12123,
+      "end": 12157,
+      "text": "[[Government Watch XML: end Body]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/@structure[end]",
+      "kind": "structure",
+      "start": 12159,
+      "end": 12193,
+      "text": "[[Government Watch XML: end Bill]]",
+      "generated": true,
+      "source_xml_path": "/Bill",
+      "structure_role": "end"
+    }
+  ]
+}

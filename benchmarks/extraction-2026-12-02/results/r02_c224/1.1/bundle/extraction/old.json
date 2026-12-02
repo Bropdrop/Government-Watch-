@@ -1,0 +1,2807 @@
+{
+  "extraction": {
+    "method": "parliament_bill_xml",
+    "version": "1.1",
+    "title": "An Act to establish a national framework for the prevention and treatment of cancers linked to firefighting",
+    "short_title": "National Framework on Cancers Linked to Firefighting Act",
+    "publication_slot": "first-reading",
+    "stage": "first-reading-house",
+    "stage_text": null,
+    "chapter": null,
+    "source_sha256": "7524d0e42af9c3da7319e7419469b8192716dcaa6ceb3974b8f2bc1cb20dec0b",
+    "text_sha256": "ffd606c34dda692d481c0dec8f4aac0afb1b15d5ffe46572d500849cb0d722a8",
+    "scope": "full_bill",
+    "included_sections": [
+      "Identification/LongTitle",
+      "Introduction/Summary",
+      "Introduction/Preamble",
+      "Body"
+    ],
+    "omitted_sections": [
+      {
+        "path": "/Bill/Identification[1]/BillNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/Parliament[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 7
+      },
+      {
+        "path": "/Bill/Identification[1]/ShortTitle[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/RunningHead[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/BillHistory[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 6
+      },
+      {
+        "path": "/Bill/Identification[1]/BillSponsor[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 2
+      },
+      {
+        "path": "/Bill/Identification[1]/BillRefNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+        "reason": "empty heading-only preamble Text marker; its marginal heading and following substantive provisions are retained",
+        "element_count": 1
+      }
+    ],
+    "counts": {
+      "elements": 138,
+      "source_text_chars": 5038,
+      "comments_ignored": 0,
+      "segments": 291,
+      "sections": 6,
+      "definitions": 2,
+      "preambles": 1,
+      "schedules": 0,
+      "page_breaks": 0,
+      "canonical_text_chars": 14043,
+      "empty_preamble_markers": 1,
+      "generated_structure_segments": 225
+    },
+    "limits": {
+      "max_bytes": 2000000,
+      "max_depth": 64,
+      "max_elements": 50000,
+      "max_text_chars": 100000,
+      "max_source_text_chars": 2000000
+    },
+    "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF.",
+    "limitations": [
+      "Only the documented observed English House bill XML vocabulary is supported.",
+      "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+      "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+      "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+      "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+      "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+    ]
+  },
+  "segments": [
+    {
+      "path": "/Bill/@structure[begin]",
+      "kind": "structure",
+      "start": 0,
+      "end": 36,
+      "text": "[[Government Watch XML: begin Bill]]",
+      "generated": true,
+      "source_xml_path": "/Bill",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 38,
+      "end": 84,
+      "text": "[[Government Watch XML: begin Identification]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 86,
+      "end": 127,
+      "text": "[[Government Watch XML: begin LongTitle]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]/LongTitle[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]",
+      "kind": "long_title",
+      "start": 129,
+      "end": 236,
+      "text": "An Act to establish a national framework for the prevention and treatment of cancers linked to firefighting"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]/@structure[end]",
+      "kind": "structure",
+      "start": 238,
+      "end": 277,
+      "text": "[[Government Watch XML: end LongTitle]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]/LongTitle[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Identification[1]/@structure[end]",
+      "kind": "structure",
+      "start": 279,
+      "end": 323,
+      "text": "[[Government Watch XML: end Identification]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 325,
+      "end": 369,
+      "text": "[[Government Watch XML: begin Introduction]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 371,
+      "end": 410,
+      "text": "[[Government Watch XML: begin Summary]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 412,
+      "end": 453,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 455,
+      "end": 462,
+      "text": "SUMMARY"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 464,
+      "end": 503,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 505,
+      "end": 546,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 548,
+      "end": 584,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 586,
+      "end": 800,
+      "text": "This enactment provides for the development of a national framework designed to raise awareness of cancers linked to firefighting and to support improved access for firefighters to cancer prevention and treatment. "
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 802,
+      "end": 836,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/@structure[end]",
+      "kind": "structure",
+      "start": 838,
+      "end": 877,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 879,
+      "end": 920,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 922,
+      "end": 958,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]",
+      "kind": "text",
+      "start": 960,
+      "end": 1066,
+      "text": "The enactment also designates the month of January, in each year, as “Firefighter Cancer Awareness Month”."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1068,
+      "end": 1102,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/@structure[end]",
+      "kind": "structure",
+      "start": 1104,
+      "end": 1143,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1145,
+      "end": 1182,
+      "text": "[[Government Watch XML: end Summary]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1184,
+      "end": 1224,
+      "text": "[[Government Watch XML: begin Preamble]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1226,
+      "end": 1267,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1269,
+      "end": 1313,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 1315,
+      "end": 1323,
+      "text": "Preamble"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1325,
+      "end": 1367,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1369,
+      "end": 1408,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 1410,
+      "end": 1451,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1453,
+      "end": 1489,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "kind": "text",
+      "start": 1491,
+      "end": 1581,
+      "text": "Whereas firefighters play a critical role in keeping Canadians and their communities safe;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1583,
+      "end": 1617,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/@structure[end]",
+      "kind": "structure",
+      "start": 1619,
+      "end": 1658,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 1660,
+      "end": 1701,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1703,
+      "end": 1739,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "kind": "text",
+      "start": 1741,
+      "end": 1899,
+      "text": "Whereas Canadians have a profound appreciation of and respect for the dedicated firefighters who put themselves in harm's way to provide an essential service;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1901,
+      "end": 1935,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/@structure[end]",
+      "kind": "structure",
+      "start": 1937,
+      "end": 1976,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 1978,
+      "end": 2019,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2021,
+      "end": 2057,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "kind": "text",
+      "start": 2059,
+      "end": 2181,
+      "text": "Whereas firefighters face numerous occupational hazards in performing their duties, including exposure to toxic chemicals;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2183,
+      "end": 2217,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/@structure[end]",
+      "kind": "structure",
+      "start": 2219,
+      "end": 2258,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/@structure[begin]",
+      "kind": "structure",
+      "start": 2260,
+      "end": 2301,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2303,
+      "end": 2339,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "kind": "text",
+      "start": 2341,
+      "end": 2456,
+      "text": "Whereas research has shown that exposure to some of these chemicals may lead to the development of various cancers;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2458,
+      "end": 2492,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/@structure[end]",
+      "kind": "structure",
+      "start": 2494,
+      "end": 2533,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/@structure[begin]",
+      "kind": "structure",
+      "start": 2535,
+      "end": 2576,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2578,
+      "end": 2614,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "kind": "text",
+      "start": 2616,
+      "end": 2773,
+      "text": "Whereas awareness and education are crucial to helping firefighters identify early signs of occupational cancers so that they can seek testing and treatment;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2775,
+      "end": 2809,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/@structure[end]",
+      "kind": "structure",
+      "start": 2811,
+      "end": 2850,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/@structure[begin]",
+      "kind": "structure",
+      "start": 2852,
+      "end": 2893,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2895,
+      "end": 2931,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "kind": "text",
+      "start": 2933,
+      "end": 3086,
+      "text": "Whereas federal and provincial collaboration and information sharing can facilitate the prevention and early detection of cancers linked to firefighting;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3088,
+      "end": 3122,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/@structure[end]",
+      "kind": "structure",
+      "start": 3124,
+      "end": 3163,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/@structure[begin]",
+      "kind": "structure",
+      "start": 3165,
+      "end": 3206,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3208,
+      "end": 3244,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]",
+      "kind": "text",
+      "start": 3246,
+      "end": 3386,
+      "text": "Whereas establishing national standards on occupational cancers linked to firefighting could help provide greater consistency across Canada;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3388,
+      "end": 3422,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/@structure[end]",
+      "kind": "structure",
+      "start": 3424,
+      "end": 3463,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/@structure[begin]",
+      "kind": "structure",
+      "start": 3465,
+      "end": 3506,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3508,
+      "end": 3544,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]",
+      "kind": "text",
+      "start": 3546,
+      "end": 3893,
+      "text": "And whereas the Government of Canada, through the Memorial Grant Program for First Responders, recognizes the service and sacrifice of first responders who have died as a result of their duties, including firefighters who succumb to cancers brought about by their employment, by providing a benefit to the beneficiaries of those first responders; "
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3895,
+      "end": 3929,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/@structure[end]",
+      "kind": "structure",
+      "start": 3931,
+      "end": 3970,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/@structure[begin]",
+      "kind": "structure",
+      "start": 3972,
+      "end": 4013,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4015,
+      "end": 4051,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]",
+      "kind": "text",
+      "start": 4053,
+      "end": 4181,
+      "text": "Now, therefore, Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4183,
+      "end": 4217,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/@structure[end]",
+      "kind": "structure",
+      "start": 4219,
+      "end": 4258,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4260,
+      "end": 4298,
+      "text": "[[Government Watch XML: end Preamble]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4300,
+      "end": 4342,
+      "text": "[[Government Watch XML: end Introduction]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4344,
+      "end": 4380,
+      "text": "[[Government Watch XML: begin Body]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4382,
+      "end": 4421,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 4423,
+      "end": 4464,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4466,
+      "end": 4507,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 4509,
+      "end": 4520,
+      "text": "Short Title"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4522,
+      "end": 4561,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4563,
+      "end": 4600,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4602,
+      "end": 4641,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4643,
+      "end": 4687,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 4689,
+      "end": 4700,
+      "text": "Short title"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4702,
+      "end": 4744,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4746,
+      "end": 4783,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 4785,
+      "end": 4786,
+      "text": "1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4788,
+      "end": 4823,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4825,
+      "end": 4861,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "kind": "text",
+      "start": 4863,
+      "end": 4949,
+      "text": "This Act may be cited as the National Framework on Cancers Linked to Firefighting Act."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4951,
+      "end": 4985,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4987,
+      "end": 5024,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 5026,
+      "end": 5065,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 5067,
+      "end": 5108,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5110,
+      "end": 5151,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "kind": "heading",
+      "start": 5153,
+      "end": 5167,
+      "text": "Interpretation"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5169,
+      "end": 5208,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[end]",
+      "kind": "structure",
+      "start": 5210,
+      "end": 5247,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 5249,
+      "end": 5288,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5290,
+      "end": 5334,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 5336,
+      "end": 5347,
+      "text": "Definitions"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5349,
+      "end": 5391,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5393,
+      "end": 5430,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "kind": "label",
+      "start": 5432,
+      "end": 5433,
+      "text": "2"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5435,
+      "end": 5470,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5472,
+      "end": 5508,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Text[1]",
+      "kind": "text",
+      "start": 5510,
+      "end": 5554,
+      "text": "The following definitions apply in this Act."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5556,
+      "end": 5590,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5592,
+      "end": 5634,
+      "text": "[[Government Watch XML: begin Definition]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Definition[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5636,
+      "end": 5672,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Definition[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[1]/Text[1]",
+      "kind": "text",
+      "start": 5674,
+      "end": 5939,
+      "text": "Indigenous governing body means a council, government or other entity that is authorized to act on behalf of an Indigenous group, community or people that holds rights recognized and affirmed by section 35 of the Constitution Act, 1982. (corps dirigeant autochtone)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5941,
+      "end": 5975,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Definition[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5977,
+      "end": 6017,
+      "text": "[[Government Watch XML: end Definition]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Definition[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 6019,
+      "end": 6061,
+      "text": "[[Government Watch XML: begin Definition]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Definition[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6063,
+      "end": 6099,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Definition[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[2]/Text[1]",
+      "kind": "text",
+      "start": 6101,
+      "end": 6150,
+      "text": "Minister means the Minister of Health. (ministre)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6152,
+      "end": 6186,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Definition[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Definition[2]/@structure[end]",
+      "kind": "structure",
+      "start": 6188,
+      "end": 6228,
+      "text": "[[Government Watch XML: end Definition]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Definition[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[end]",
+      "kind": "structure",
+      "start": 6230,
+      "end": 6267,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 6269,
+      "end": 6308,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 6310,
+      "end": 6351,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6353,
+      "end": 6394,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "kind": "heading",
+      "start": 6396,
+      "end": 6481,
+      "text": "National Framework for the Prevention and Treatment of Cancers Linked to Firefighting"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6483,
+      "end": 6522,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[end]",
+      "kind": "structure",
+      "start": 6524,
+      "end": 6561,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 6563,
+      "end": 6602,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6604,
+      "end": 6648,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 6650,
+      "end": 6661,
+      "text": "Development"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6663,
+      "end": 6705,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6707,
+      "end": 6744,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "kind": "label",
+      "start": 6746,
+      "end": 6747,
+      "text": "3"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6749,
+      "end": 6784,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6786,
+      "end": 6828,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6830,
+      "end": 6867,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 6869,
+      "end": 6872,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6874,
+      "end": 6909,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6911,
+      "end": 6947,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 6949,
+      "end": 7141,
+      "text": "The Minister must develop a national framework designed to raise awareness of cancers linked to firefighting and to support improved access for firefighters to cancer prevention and treatment."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7143,
+      "end": 7177,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7179,
+      "end": 7219,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 7221,
+      "end": 7263,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7265,
+      "end": 7309,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 7311,
+      "end": 7323,
+      "text": "Consultation"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7325,
+      "end": 7367,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7369,
+      "end": 7406,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 7408,
+      "end": 7411,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7413,
+      "end": 7448,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7450,
+      "end": 7486,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 7488,
+      "end": 7735,
+      "text": "In developing the strategy, the Minister must consult with the representatives of the provincial governments responsible for health, with municipal governments, with Indigenous governing bodies and with stakeholders in the firefighting community. "
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7737,
+      "end": 7771,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 7773,
+      "end": 7813,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 7815,
+      "end": 7857,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7859,
+      "end": 7903,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 7905,
+      "end": 7912,
+      "text": "Content"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7914,
+      "end": 7956,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7958,
+      "end": 7995,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]",
+      "kind": "label",
+      "start": 7997,
+      "end": 8000,
+      "text": "(3)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8002,
+      "end": 8037,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8039,
+      "end": 8075,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]",
+      "kind": "text",
+      "start": 8077,
+      "end": 8124,
+      "text": "The national framework must include measures to"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8126,
+      "end": 8160,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8162,
+      "end": 8203,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8205,
+      "end": 8242,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 8244,
+      "end": 8247,
+      "text": "(a)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8249,
+      "end": 8284,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8286,
+      "end": 8322,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 8324,
+      "end": 8390,
+      "text": "explain the link between firefighting and certain types of cancer;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8392,
+      "end": 8426,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8428,
+      "end": 8467,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 8469,
+      "end": 8510,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8512,
+      "end": 8549,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Label[1]",
+      "kind": "label",
+      "start": 8551,
+      "end": 8554,
+      "text": "(b)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8556,
+      "end": 8591,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8593,
+      "end": 8629,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Text[1]",
+      "kind": "text",
+      "start": 8631,
+      "end": 8836,
+      "text": "identify the training, education and guidance needs of health care and other professionals related to the prevention and treatment of cancers linked to firefighting, including clinical practice guidelines;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8838,
+      "end": 8872,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]/@structure[end]",
+      "kind": "structure",
+      "start": 8874,
+      "end": 8913,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 8915,
+      "end": 8956,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8958,
+      "end": 8995,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Label[1]",
+      "kind": "label",
+      "start": 8997,
+      "end": 9000,
+      "text": "(c)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9002,
+      "end": 9037,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9039,
+      "end": 9075,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Text[1]",
+      "kind": "text",
+      "start": 9077,
+      "end": 9176,
+      "text": "provide for firefighters across Canada to be regularly screened for cancers linked to firefighting;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9178,
+      "end": 9212,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]/@structure[end]",
+      "kind": "structure",
+      "start": 9214,
+      "end": 9253,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 9255,
+      "end": 9296,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9298,
+      "end": 9335,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Label[1]",
+      "kind": "label",
+      "start": 9337,
+      "end": 9340,
+      "text": "(d)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9342,
+      "end": 9377,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9379,
+      "end": 9415,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Text[1]",
+      "kind": "text",
+      "start": 9417,
+      "end": 9528,
+      "text": "promote research and improve data collection on the prevention and treatment of cancers linked to firefighting;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9530,
+      "end": 9564,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]/@structure[end]",
+      "kind": "structure",
+      "start": 9566,
+      "end": 9605,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/@structure[begin]",
+      "kind": "structure",
+      "start": 9607,
+      "end": 9648,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9650,
+      "end": 9687,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Label[1]",
+      "kind": "label",
+      "start": 9689,
+      "end": 9692,
+      "text": "(e)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9694,
+      "end": 9729,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9731,
+      "end": 9767,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Text[1]",
+      "kind": "text",
+      "start": 9769,
+      "end": 9893,
+      "text": "promote information and knowledge sharing in relation to the prevention and treatment of cancers linked to firefighting; and"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9895,
+      "end": 9929,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]/@structure[end]",
+      "kind": "structure",
+      "start": 9931,
+      "end": 9970,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[5]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/@structure[begin]",
+      "kind": "structure",
+      "start": 9972,
+      "end": 10013,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10015,
+      "end": 10052,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Label[1]",
+      "kind": "label",
+      "start": 10054,
+      "end": 10057,
+      "text": "(f)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10059,
+      "end": 10094,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10096,
+      "end": 10132,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Text[1]",
+      "kind": "text",
+      "start": 10134,
+      "end": 10232,
+      "text": "establish national standards to recognize cancers linked to firefighting as occupational diseases."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10234,
+      "end": 10268,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]/@structure[end]",
+      "kind": "structure",
+      "start": 10270,
+      "end": 10309,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Paragraph[6]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/@structure[end]",
+      "kind": "structure",
+      "start": 10311,
+      "end": 10351,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[end]",
+      "kind": "structure",
+      "start": 10353,
+      "end": 10390,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 10392,
+      "end": 10431,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 10433,
+      "end": 10474,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10476,
+      "end": 10517,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/TitleText[1]",
+      "kind": "heading",
+      "start": 10519,
+      "end": 10540,
+      "text": "Reports to Parliament"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10542,
+      "end": 10581,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[4]/@structure[end]",
+      "kind": "structure",
+      "start": 10583,
+      "end": 10620,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 10622,
+      "end": 10661,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10663,
+      "end": 10707,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 10709,
+      "end": 10729,
+      "text": "Tabling of framework"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10731,
+      "end": 10773,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10775,
+      "end": 10812,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "kind": "label",
+      "start": 10814,
+      "end": 10815,
+      "text": "4"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10817,
+      "end": 10852,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10854,
+      "end": 10896,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10898,
+      "end": 10935,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 10937,
+      "end": 10940,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10942,
+      "end": 10977,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10979,
+      "end": 11015,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 11017,
+      "end": 11375,
+      "text": "Within one year after the day on which this Act comes into force, the Minister must prepare a report setting out the national framework for the prevention and treatment of cancers linked to firefighting and cause the report to be tabled before each House of Parliament on any of the first 15 days on which that House is sitting after the report is completed."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11377,
+      "end": 11411,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11413,
+      "end": 11453,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 11455,
+      "end": 11497,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11499,
+      "end": 11543,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 11545,
+      "end": 11556,
+      "text": "Publication"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11558,
+      "end": 11600,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11602,
+      "end": 11639,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 11641,
+      "end": 11644,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11646,
+      "end": 11681,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11683,
+      "end": 11719,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 11721,
+      "end": 11889,
+      "text": "The Minister must publish the report on the website of the Department of Health within 10 days after the day on which the report is tabled in both Houses of Parliament."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11891,
+      "end": 11925,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 11927,
+      "end": 11967,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/@structure[end]",
+      "kind": "structure",
+      "start": 11969,
+      "end": 12006,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/@structure[begin]",
+      "kind": "structure",
+      "start": 12008,
+      "end": 12047,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12049,
+      "end": 12093,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 12095,
+      "end": 12101,
+      "text": "Report"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12103,
+      "end": 12145,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12147,
+      "end": 12184,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "kind": "label",
+      "start": 12186,
+      "end": 12187,
+      "text": "5"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12189,
+      "end": 12224,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12226,
+      "end": 12268,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12270,
+      "end": 12307,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 12309,
+      "end": 12312,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12314,
+      "end": 12349,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12351,
+      "end": 12387,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 12389,
+      "end": 12642,
+      "text": "Within five years after the day on which the report referred to in section 4 is tabled, the Minister must prepare a report on the effectiveness of the national framework and on the state of the prevention and treatment of cancers linked to firefighting."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12644,
+      "end": 12678,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12680,
+      "end": 12720,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 12722,
+      "end": 12764,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12766,
+      "end": 12810,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 12812,
+      "end": 12829,
+      "text": "Tabling of report"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12831,
+      "end": 12873,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12875,
+      "end": 12912,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 12914,
+      "end": 12917,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12919,
+      "end": 12954,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12956,
+      "end": 12992,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 12994,
+      "end": 13163,
+      "text": "The Minister must cause the report to be tabled before each House of Parliament on any of the first 15 days on which that House is sitting after the report is completed."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13165,
+      "end": 13199,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 13201,
+      "end": 13241,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/@structure[end]",
+      "kind": "structure",
+      "start": 13243,
+      "end": 13280,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[5]/@structure[begin]",
+      "kind": "structure",
+      "start": 13282,
+      "end": 13321,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[5]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[5]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 13323,
+      "end": 13364,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[5]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[5]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 13366,
+      "end": 13407,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[5]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[5]/TitleText[1]",
+      "kind": "heading",
+      "start": 13409,
+      "end": 13443,
+      "text": "Firefighter Cancer Awareness Month"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[5]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13445,
+      "end": 13484,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[5]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[5]/@structure[end]",
+      "kind": "structure",
+      "start": 13486,
+      "end": 13523,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[5]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/@structure[begin]",
+      "kind": "structure",
+      "start": 13525,
+      "end": 13564,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 13566,
+      "end": 13610,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 13612,
+      "end": 13623,
+      "text": "Designation"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13625,
+      "end": 13667,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 13669,
+      "end": 13706,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Label[1]",
+      "kind": "label",
+      "start": 13708,
+      "end": 13709,
+      "text": "6"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13711,
+      "end": 13746,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 13748,
+      "end": 13784,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Text[1]",
+      "kind": "text",
+      "start": 13786,
+      "end": 13895,
+      "text": "Throughout Canada, in each year, the month of January is to be known as “Firefighter Cancer Awareness Month”."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13897,
+      "end": 13931,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/@structure[end]",
+      "kind": "structure",
+      "start": 13933,
+      "end": 13970,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13972,
+      "end": 14006,
+      "text": "[[Government Watch XML: end Body]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/@structure[end]",
+      "kind": "structure",
+      "start": 14008,
+      "end": 14042,
+      "text": "[[Government Watch XML: end Bill]]",
+      "generated": true,
+      "source_xml_path": "/Bill",
+      "structure_role": "end"
+    }
+  ]
+}

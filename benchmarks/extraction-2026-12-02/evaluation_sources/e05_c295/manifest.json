@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e05_c295",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "da051192756ab1098fb3adc2fed6cb0ba1bdb0501d94b5b98c382a35073f5829",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-295",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_1/C-295_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-06-20",
+        "title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "page_title": "Private Member's Bill C-295 (44-1) - First Reading - An Act to amend the Criminal Code (neglect of vulnerable adults) - Parliament of Canada",
+        "document_id": "11896426",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:44.974588+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "942f22cf5ba639e8c2533f9c46399ba65eeed55c8eb61ea0f1e38db29d56fe6e",
+          "bytes": 39777
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_1/C-295_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:47.882592+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "c321851f0f2c304d04a5904419c6c774925b6322f9dc9c8a2742039f33371cb1",
+          "bytes": 8088
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-295",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_3/C-295_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2023-12-06",
+        "title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+        "page_title": "Private Member's Bill C-295 (44-1) - Third Reading - An Act to amend the Criminal Code (neglect of vulnerable adults) - Parliament of Canada",
+        "document_id": "12775869",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:50.913646+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "e135f1fb5b9ce3a1c1d4cd67ab94578298e2f93920ad7bfeaec54d9b8b964cff",
+          "bytes": 36765
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_3/C-295_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:53.647871+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "b2f68a161da0bda01c0ae4124783dc27aaa0043eb754cb97ab2317725141110c",
+          "bytes": 7786
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded"
+}

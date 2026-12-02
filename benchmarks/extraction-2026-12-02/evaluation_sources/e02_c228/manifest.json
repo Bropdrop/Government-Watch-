@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e02_c228",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "da051192756ab1098fb3adc2fed6cb0ba1bdb0501d94b5b98c382a35073f5829",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-228",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-228/C-228_1/C-228_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/royal-assent"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-02-03",
+        "title": "Pension Protection Act",
+        "page_title": "Private Member's Bill C-228 (44-1) - First Reading - Pension Protection Act - Parliament of Canada",
+        "document_id": "11539210",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:19.895068+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "922b1d52096a2f2bfbeced5fac1c3096024a5304c7204a16655d83fd81a90174",
+          "bytes": 59740
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-228/C-228_1/C-228_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:23.094417+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "671e5f9f7dddfebc4df07b9306eb3a5115f741e64dd6a829f7fcd5b4132fc19e",
+          "bytes": 15136
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-228",
+        "language": "en",
+        "version": "royal-assent",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/royal-assent",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-228/C-228_4/C-228_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/royal-assent"
+          }
+        ],
+        "version_label": "Royal Assent",
+        "version_tab_label": "Royal Assent",
+        "stage_label_en": "Royal Assent",
+        "stage_label_fr": "sanction royale",
+        "published_at": "2023-04-27",
+        "title": "Pension Protection Act",
+        "page_title": "Private Member's Bill C-228 (44-1) - Royal Assent - Pension Protection Act - Parliament of Canada",
+        "document_id": "12375418",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/royal-assent",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:26.108838+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "a1c66c2d86982f25b3f6b63175b461b7a1e296df387db2ecf9cc4f5d5af79427",
+          "bytes": 48443
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-228/C-228_4/C-228_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:29.990485+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "353fa92f19e7bcef4fc7f4537a6f228842582a962f0d9db9b993e59278562f89",
+          "bytes": 12857
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded"
+}

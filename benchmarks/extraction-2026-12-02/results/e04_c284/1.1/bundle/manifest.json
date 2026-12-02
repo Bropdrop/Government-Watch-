@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "bundle_type": "parliament_bill_versions",
+  "tool_version": "0.4.0a1",
+  "created_at_utc": "2026-12-02T18:18:03.350317+00:00",
+  "identity": {
+    "parliament": 44,
+    "session": 1,
+    "bill_number": "C-284",
+    "language": "en"
+  },
+  "pair_sha256": "1b1c5a5efc2566efe7c6407cd7802ff892dcc75caa4accc2bb4161ed09ab6c0f",
+  "sources": {
+    "old": {
+      "requested_version": "first-reading",
+      "html": {
+        "file": "sources/old.html",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/first-reading",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-12-02T18:17:33.041913+00:00",
+        "sha256": "70a304321156870f70467381c173e26b325f466d29d3fc26b48d337c8d4f33e8",
+        "status": 200,
+        "bytes": 35809
+      },
+      "xml": {
+        "file": "sources/old.xml",
+        "url": "https://www.parl.ca/Content/Bills/441/Private/C-284/C-284_1/C-284_E.xml",
+        "content_type": "text/xml",
+        "retrieved_at_utc": "2026-12-02T18:17:36.031641+00:00",
+        "sha256": "ea70b24d29058a35d008edfdfec7d3faaaf0a539ed66311cc91242a0ad3ef10d",
+        "status": 200,
+        "bytes": 6735
+      },
+      "text": {
+        "file": "text/old.txt",
+        "sha256": "fc5d58ab1eb0d47489519f3d6f80f747adf6f3a9166a70bb052ceb5f3059e9e9",
+        "unicode_codepoints": 11861
+      },
+      "extraction": {
+        "file": "extraction/old.json",
+        "sha256": "596451d14f0e582b8b289a9bfd42cb3e64d35114adf14c994c7dc5e7c6c02a84"
+      },
+      "extraction_metadata": {
+        "method": "parliament_bill_xml",
+        "version": "1.1",
+        "title": "An Act to establish a national strategy for eye care",
+        "short_title": "",
+        "publication_slot": "first-reading",
+        "stage": "first-reading-house",
+        "stage_text": null,
+        "chapter": null,
+        "source_sha256": "ea70b24d29058a35d008edfdfec7d3faaaf0a539ed66311cc91242a0ad3ef10d",
+        "text_sha256": "fc5d58ab1eb0d47489519f3d6f80f747adf6f3a9166a70bb052ceb5f3059e9e9",
+        "scope": "full_bill",
+        "included_sections": [
+          "Identification/LongTitle",
+          "Introduction/Summary",
+          "Introduction/Preamble",
+          "Body"
+        ],
+        "omitted_sections": [
+          {
+            "path": "/Bill/Identification[1]/BillNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/Parliament[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 7
+          },
+          {
+            "path": "/Bill/Identification[1]/ShortTitle[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/RunningHead[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/BillHistory[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 6
+          },
+          {
+            "path": "/Bill/Identification[1]/BillSponsor[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 2
+          },
+          {
+            "path": "/Bill/Identification[1]/BillRefNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          }
+        ],
+        "counts": {
+          "elements": 115,
+          "source_text_chars": 4183,
+          "comments_ignored": 0,
+          "segments": 247,
+          "sections": 5,
+          "definitions": 0,
+          "preambles": 1,
+          "schedules": 0,
+          "page_breaks": 0,
+          "canonical_text_chars": 11861,
+          "empty_preamble_markers": 0,
+          "generated_structure_segments": 190
+        },
+        "limits": {
+          "max_bytes": 2000000,
+          "max_depth": 64,
+          "max_elements": 50000,
+          "max_text_chars": 100000,
+          "max_source_text_chars": 2000000
+        },
+        "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF.",
+        "limitations": [
+          "Only the documented observed English House bill XML vocabulary is supported.",
+          "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+          "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+          "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+          "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+          "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+        ]
+      }
+    },
+    "new": {
+      "requested_version": "third-reading",
+      "html": {
+        "file": "sources/new.html",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/third-reading",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-12-02T18:17:38.986506+00:00",
+        "sha256": "f5c8238134b26b149572fc01b46ba3604b0e6dc24cb89231c9378f0ca7a95203",
+        "status": 200,
+        "bytes": 36356
+      },
+      "xml": {
+        "file": "sources/new.xml",
+        "url": "https://www.parl.ca/Content/Bills/441/Private/C-284/C-284_3/C-284_E.xml",
+        "content_type": "text/xml",
+        "retrieved_at_utc": "2026-12-02T18:17:41.684918+00:00",
+        "sha256": "69a8a644161f6f496fdd8a645765f5c1e59a360680b1116482143eccd948c1ce",
+        "status": 200,
+        "bytes": 7132
+      },
+      "text": {
+        "file": "text/new.txt",
+        "sha256": "12f8357d6fd4d2986338e903b7d176db345733e69c416fe78631df3e3ca27025",
+        "unicode_codepoints": 12194
+      },
+      "extraction": {
+        "file": "extraction/new.json",
+        "sha256": "9d65447989516d17a8d5c6de514fd2de58eabeaf109274b2827b12e36ceca4b6"
+      },
+      "extraction_metadata": {
+        "method": "parliament_bill_xml",
+        "version": "1.1",
+        "title": "An Act to establish a national strategy for eye care",
+        "short_title": "",
+        "publication_slot": "third-reading",
+        "stage": "third-reading-house",
+        "stage_text": null,
+        "chapter": null,
+        "source_sha256": "69a8a644161f6f496fdd8a645765f5c1e59a360680b1116482143eccd948c1ce",
+        "text_sha256": "12f8357d6fd4d2986338e903b7d176db345733e69c416fe78631df3e3ca27025",
+        "scope": "full_bill",
+        "included_sections": [
+          "Identification/LongTitle",
+          "Introduction/Summary",
+          "Introduction/Preamble",
+          "Body"
+        ],
+        "omitted_sections": [
+          {
+            "path": "/Bill/Identification[1]/BillNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/Parliament[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 7
+          },
+          {
+            "path": "/Bill/Identification[1]/ShortTitle[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/RunningHead[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/BillHistory[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 6
+          },
+          {
+            "path": "/Bill/Identification[1]/BillRefNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          }
+        ],
+        "counts": {
+          "elements": 116,
+          "source_text_chars": 4532,
+          "comments_ignored": 0,
+          "segments": 247,
+          "sections": 5,
+          "definitions": 0,
+          "preambles": 1,
+          "schedules": 0,
+          "page_breaks": 0,
+          "canonical_text_chars": 12194,
+          "empty_preamble_markers": 0,
+          "generated_structure_segments": 190
+        },
+        "limits": {
+          "max_bytes": 2000000,
+          "max_depth": 64,
+          "max_elements": 50000,
+          "max_text_chars": 100000,
+          "max_source_text_chars": 2000000
+        },
+        "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF.",
+        "limitations": [
+          "Only the documented observed English House bill XML vocabulary is supported.",
+          "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+          "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+          "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+          "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+          "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Offline reconstruction checks saved bytes, metadata and extraction consistency; it does not authenticate a publisher signature or the recorded retrieval time.",
+    "Publication stages describe these documents, not current law or commencement.",
+    "The extractor supports a bounded, documented XML vocabulary and rejects unsupported structures.",
+    "No semantic analysis, independent review or model accuracy measurement occurs during acquisition."
+  ]
+}

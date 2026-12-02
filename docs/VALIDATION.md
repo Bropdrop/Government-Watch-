@@ -1,5 +1,78 @@
 # Alpha validation record
 
+## Milestone 4: version 0.4.0a1
+
+December 2, 2026. **231 offline tests pass locally.** Profile 1.1 extends the
+observed XML grammar, checks narrowly supported short-title forms and preserves
+the complete rendered block ancestry with separately identified generated
+context. Profile 1.0 remains available for exact historical reconstruction;
+missing, unknown or mixed extraction profiles fail.
+
+The [extraction follow-up](../benchmarks/extraction-2026-12-02/RESULTS.md) keeps
+development recovery separate from the additional evaluation pairs:
+
+| Split | Sources retained | Profile 1.0 reconstructed | Profile 1.1 reconstructed |
+| --- | ---: | ---: | ---: |
+| Three earlier failures used for development | 3/3 | 0/3 | 3/3 |
+| Six additional pairs retrieved after freeze | 6/6 | 0/6 | 2/6 |
+
+C-244 and C-284 reconstruct in the additional split. C-226 and C-228 reject an
+unsupported attribute; C-295 rejects an unsupported parent-child structure;
+C-321 fails the HTML/XML title cross-check. These are the first recorded stopping
+conditions, not an exhaustive diagnosis of each source. No selected pair was
+replaced and no production or harness code changed after the freeze.
+
+The fixed selection preceded source retrieval. The execution record binds all
+production modules and the three extraction scripts to commit
+`076350824f9cc6f58cb03e4a677126856793330d`; the freeze record was committed before
+retrieving the six additional pairs. Both profiles were run on identical saved
+bytes. Profile 1.0 is the retained convention running in the frozen current code,
+not a new live run of version 0.3.0a1. The sample is small and purposive.
+
+A separate assistant source-retention review inventoried the six development
+XML snapshots before reading their extraction outputs. All **429 source-wording
+segments**, containing **39,403 decoded characters**, matched exactly, and all
+**1,500 generated context segments** preserved the reviewed ancestry and roles.
+The final development bundles reproduce the reviewed source, extraction and
+canonical-text hashes. This is a bounded source-retention check: inline
+annotation identities and non-heading XML attributes are not separately encoded
+in canonical markers, and these positive fixtures do not establish every
+unsupported-shape rejection. See the [review record](../benchmarks/extraction-2026-12-02/retention_review/development-review.md).
+
+A fresh source-first assistant context inventoried all twelve additional XML
+documents and sealed that inventory before reading extraction outputs. Its
+[retention review](../benchmarks/extraction-2026-12-02/retention_review/evaluation-review.json)
+then checked the four successful outputs: **169 source-wording segments**,
+**13,120 decoded source characters**, **590 generated structure segments** and
+**10 heading levels**. No concrete retention gap was detected within the stated
+scope. The four rejected pairs remain unscored for retention; they did not receive
+a pass. The independent offline checker reproduces these observations without
+importing the production parser or making network/model calls.
+
+Before the freeze, review of an intermediate 1.1 patch found three canonical-text
+collisions: section/subsection parentage, operative-text/marginal-note role and
+summary/operative placement. The exact intermediate parser and reproduction
+recipes remain in the [structural review](../benchmarks/extraction-2026-12-02/security_review/README.md).
+The revised parser distinguishes all five targeted structural comparisons while
+preserving their ordered source strings. The earlier review's broader no-blocking
+conclusion is explicitly superseded. These five comparisons are separate from
+the historical 20-case code-defense record; they are not pooled into an attack
+resistance percentage.
+
+The original analysis pilot and its recorded failures remain unchanged. Its
+offline integrity gate still passes: 40 sealed files, 23 responses, eight input
+replays, three bundles and two auditor probes. The new extraction verifier
+checks all nine selected pairs and both profile outcomes against the frozen code,
+retained source bytes, request traces and exact aggregate results.
+
+**Zero model API calls were made, and no new legislative findings were generated.**
+The new canonical representation has not been qualified for model interpretation
+accuracy. Extraction success does not establish legal effect, current law,
+independent human review, authenticated retrieval times or general resistance
+to adversarial attacks. Coverage remains narrow: four of six additional pairs
+are rejected. Remote CI results must be checked at the actual commit; workflow
+configuration alone is not passing evidence.
+
 ## Milestone 3: version 0.3.0a1
 
 December 2, 2026. **204 offline tests pass locally**: the prior 170, plus 12

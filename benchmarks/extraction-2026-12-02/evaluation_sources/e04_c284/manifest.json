@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e04_c284",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "da051192756ab1098fb3adc2fed6cb0ba1bdb0501d94b5b98c382a35073f5829",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-284",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-284/C-284_1/C-284_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/royal-assent"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-06-14",
+        "title": "National Strategy for Eye Care Act",
+        "page_title": "Private Member's Bill C-284 (44-1) - First Reading - National Strategy for Eye Care Act - Parliament of Canada",
+        "document_id": "11873738",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:33.041913+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "70a304321156870f70467381c173e26b325f466d29d3fc26b48d337c8d4f33e8",
+          "bytes": 35809
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-284/C-284_1/C-284_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:36.031641+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "ea70b24d29058a35d008edfdfec7d3faaaf0a539ed66311cc91242a0ad3ef10d",
+          "bytes": 6735
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-284",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-284/C-284_3/C-284_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/royal-assent"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2023-10-25",
+        "title": "National Strategy for Eye Care Act",
+        "page_title": "Private Member's Bill C-284 (44-1) - Third Reading - National Strategy for Eye Care Act - Parliament of Canada",
+        "document_id": "12648269",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-284/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:38.986506+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "f5c8238134b26b149572fc01b46ba3604b0e6dc24cb89231c9378f0ca7a95203",
+          "bytes": 36356
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-284/C-284_3/C-284_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:41.684918+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "69a8a644161f6f496fdd8a645765f5c1e59a360680b1116482143eccd948c1ce",
+          "bytes": 7132
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded"
+}

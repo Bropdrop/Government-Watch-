@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e06_c321",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "da051192756ab1098fb3adc2fed6cb0ba1bdb0501d94b5b98c382a35073f5829",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-321",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-321/C-321_1/C-321_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/third-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2023-03-09",
+        "title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+        "page_title": "Private Member's Bill C-321 (44-1) - First Reading - An Act to amend the Criminal Code (assaults against persons who provide health services and first responders) - Parliament of Canada",
+        "document_id": "12274098",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:44.895352+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "25bf5ebd313fc0c1f25f9b7daa4092df1ddf531ec4562f6f71c56e96ffdd5148",
+          "bytes": 26623
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-321/C-321_1/C-321_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:47.842651+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "fe38348ca0c07ee538744cad1367c34b024c0ad4458b8f1b794dd458b6d4eec7",
+          "bytes": 3130
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-321",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-321/C-321_3/C-321_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/third-reading"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2024-02-28",
+        "title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+        "page_title": "Private Member's Bill C-321 (44-1) - Third Reading - An Act to amend the Criminal Code (assaults against persons who provide health services and first responders) - Parliament of Canada",
+        "document_id": "12929921",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:50.860929+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "d59ee67f7bae50ae91a0ce2d28472d15fed6554554efe7c1d7aa9a20893d65fc",
+          "bytes": 26590
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-321/C-321_3/C-321_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:53.580934+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "4e049b75a1f2763d74beb52fa2cece046a0ae8d3392bcfe13b573c17e3fa7c78",
+          "bytes": 3160
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded"
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e03_c244",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "da051192756ab1098fb3adc2fed6cb0ba1bdb0501d94b5b98c382a35073f5829",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-244",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-244/C-244_1/C-244_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/royal-assent"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-02-08",
+        "title": "An Act to amend the Copyright Act (diagnosis, maintenance and repair)",
+        "page_title": "Private Member's Bill C-244 (44-1) - First Reading - An Act to amend the Copyright Act (diagnosis, maintenance and repair) - Parliament of Canada",
+        "document_id": "11553287",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:33.102707+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "c6eb2a9cfbc357d9e249f9f32eed5ee88dca121659b7a3bbbccdf404eccce673",
+          "bytes": 31685
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-244/C-244_1/C-244_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:36.030869+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "3638e387b241a929afec4bb671acd79563b6361e2b0d7802ca60a668daf0d115",
+          "bytes": 4543
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-244",
+        "language": "en",
+        "version": "royal-assent",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/royal-assent",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-244/C-244_4/C-244_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/royal-assent"
+          }
+        ],
+        "version_label": "Royal Assent",
+        "version_tab_label": "Royal Assent",
+        "stage_label_en": "Royal Assent",
+        "stage_label_fr": "sanction royale",
+        "published_at": "2024-11-07",
+        "title": "An Act to amend the Copyright Act (diagnosis, maintenance and repair)",
+        "page_title": "Private Member's Bill C-244 (44-1) - Royal Assent - An Act to amend the Copyright Act (diagnosis, maintenance and repair) - Parliament of Canada",
+        "document_id": "13409560",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-244/royal-assent",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T18:17:38.996671+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "eff81bc00b634b9edd781b532fae336abb64e4682f945600f9478ddc016f6886",
+          "bytes": 29385
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-244/C-244_4/C-244_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T18:17:41.685131+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "e17568b4af609a1ccad95e155c8a44613f2427759b7a908171e2420eba3c889c",
+          "bytes": 4334
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded"
+}
