@@ -9,11 +9,13 @@ eligibility, definitions, penalties and commencement. Every accepted finding
 includes exact quotations. Code checks the quotations; a separate reviewer
 assesses their meaning and context.
 
-**Version `0.4.0a1`: expanded XML extraction with preserved structural context.**
-The new profile recovers three development failures and extracts two of six
-additional bill pairs selected before its code was frozen. Four additional
-pairs remain rejected. This is a bounded developer alpha; production model API
-accuracy and independent human accuracy have not been evaluated.
+**Version `0.5.0a1`: continued definitions, amendment fragments and publication titles.**
+Profile 1.2 recovers all four previously rejected development pairs. On six
+newly selected pairs, both profiles 1.1 and 1.2 reconstruct **2/6**: three pairs
+are rejected and one is unavailable after an HTTP 302 response. **The new sample
+does not demonstrate a coverage increase.** This remains a bounded developer
+alpha; production model API accuracy and independent human accuracy have not
+been evaluated.
 
 ## Try it
 
@@ -42,49 +44,86 @@ Read committed reports:
 
 ## Benchmark and security results
 
-### Extraction follow-up
+### Profile 1.2 extraction benchmark
 
-The [extraction follow-up](benchmarks/extraction-2026-12-02/RESULTS.md) compares
-two explicit extraction profiles on the same retained sources:
+The [new extraction report](benchmarks/extraction-1.2-2026-12-02/RESULTS.md)
+compares profiles 1.1 and 1.2 on identical retained sources. Development recovery
+and newly selected evaluation pairs are counted separately:
 
-| Selected split | Complete source pairs | Profile 1.0 reconstructed | Profile 1.1 reconstructed |
+| Selected split | Complete source pairs | Profile 1.1 reconstructed | Profile 1.2 reconstructed |
 | --- | ---: | ---: | ---: |
-| Development recovery | 3/3 | 0/3 | 3/3 |
-| Additional pairs after code freeze | 6/6 | 0/6 | 2/6 |
+| Four earlier failures used for development | 4/4 | 0/4 | 4/4 |
+| Six new pairs after code freeze | 5/6 | 2/6 | 2/6 |
 
-The additional successes are C-244 and C-284. C-226 and C-228 stop at an
-unsupported attribute, C-295 at an unsupported parent-child structure, and
-C-321 at the HTML/XML title cross-check. Every failure remains in the results;
-the parser was not tuned after this evaluation. Profile 1.0 here is the retained
-legacy convention executed by the frozen current code, not a new run of the old
-release. This small, purposive sample measures extraction coverage, not finding
-precision, recall or legal accuracy. No new legislative findings were generated.
+The recovered development pairs are C-226, C-228, C-295 and C-321. In the new
+split, C-275 and C-280 reconstruct under both profiles; C-241, C-291 and C-320
+are rejected under both. C-318 is unavailable because its later-publication
+request returned HTTP 302 and the client did not follow the redirect. This
+observed request failure does not establish that the publication is absent.
+All six selections remain in the denominator; no cases were replaced and no
+protected code was tuned after evaluation. See the
+[complete outcomes](benchmarks/extraction-1.2-2026-12-02/summary.json).
 
-A separate source-first assistant review checked the four successfully extracted
-additional documents: 169 exact source-wording segments and 590 generated
-context segments, with no retention gap detected within the stated scope. The
-four rejected pairs received no retention pass. See the
-[retained review](benchmarks/extraction-2026-12-02/retention_review/evaluation-review.json).
+Profile 1.1 in this comparison is the retained convention running in the frozen
+new code. The small, purposive sample measures extraction coverage and source
+consistency. No model API calls or new legislative findings were generated;
+extraction success supplies no finding-precision, recall or legal-accuracy score.
 
-Before the freeze, structural review found three ways that different XML roles
-or parentage could collapse into identical text. The revised profile preserves
-the complete rendered block tree with explicitly generated context markers.
-[Five retained structural comparisons](benchmarks/extraction-2026-12-02/security_review/README.md)
-now remain distinct while preserving their source wording. This closes the
-observed representation failures; it does not establish general attack resistance
-or how accurately a model interprets the new context.
+A separate source-first assistant review checked all eight development XML
+outputs: **453 exact source-wording segments**, **38,428 source characters** and
+**1,608 generated context segments**, including their ancestry, heading levels,
+continued-definition relation and eight publication-title pairs. No concrete
+retention gap was detected within that scope. Development sources informed the
+implementation; their recovery is not evidence of new-source coverage. See the
+[development review](benchmarks/extraction-1.2-2026-12-02/retention_review/development-review.md).
+
+A fresh source-first assistant review checked the four successful profile 1.2
+evaluation documents: **206 exact source segments**, **18,451 source characters**,
+**680 generated segments** and **8 heading levels**. No retention gap was
+detected within that scope; the other four pairs remain unscored. None of the
+eleven new XMLs contains Clause or ContinuedDefinition nodes, and the four
+successful publications use named title selectors. The fresh passes therefore
+do not qualify those XML forms or legacy title tables. See the
+[evaluation review](benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation-review.md).
+
+Security review reproduced quadratic repeated work when checking continued
+definitions. The repair uses a per-section index; deterministic visits for
+100/200/400 definition pairs fell from 10,200/40,400/160,800 to 300/600/1,200.
+The [retained reproducer](benchmarks/extraction-1.2-2026-12-02/security_review/README.md)
+also passes 14 XML controls, 22 publication-title controls and three scaling
+inputs. These include expected acceptances as well as rejections. Ten Git and
+record-consistency regressions check the strengthened execution bindings.
+The separate security review was interrupted by an automated content check
+before final Git sign-off; the primary worker completed the changes and ran the
+checks. No final independent security sign-off or general attack-resistance rate
+is claimed.
 
 ```sh
-python scripts/verify_extraction_benchmark.py
-python benchmarks/extraction-2026-12-02/security_review/reproduce_structural_probes.py
-python benchmarks/extraction-2026-12-02/retention_review/evaluation_verify_retention.py
+python scripts/verify_extraction_v12.py
+python scripts/verify_historical_extraction.py
+python benchmarks/extraction-1.2-2026-12-02/security_review/reproduce_v12_security.py
+python benchmarks/extraction-1.2-2026-12-02/retention_review/development_verify_retention.py
+python -B benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation_verify_retention.py
 ```
 
-These checks use retained source bytes without network or model calls. The
-[protocol](benchmarks/extraction-2026-12-02/PROTOCOL.md),
-[frozen execution](benchmarks/extraction-2026-12-02/execution.json) and
-[machine-readable results](benchmarks/extraction-2026-12-02/summary.json) preserve
-the selection, code hashes and all nine outcomes.
+These commands use retained source bytes without network or model calls and
+require the complete local Git history for revision checks. The
+[protocol](benchmarks/extraction-1.2-2026-12-02/PROTOCOL.md),
+[execution freeze](benchmarks/extraction-1.2-2026-12-02/execution.json) and
+[run record](benchmarks/extraction-1.2-2026-12-02/run.json) bind selection,
+protected code and all ten pair outcomes. Hashes and recorded time ordering
+check consistency; they do not authenticate clocks or publisher signatures.
+
+### Preserved profile 1.1 benchmark
+
+The [earlier extraction report](benchmarks/extraction-2026-12-02/RESULTS.md)
+remains unchanged: profile 1.1 recovered its three development pairs and
+reconstructed **2/6** additional pairs, C-244 and C-284. Its four rejections
+became this milestone's development inputs. The original sources, outcomes and
+three runners remain byte-identical. The historical wrapper checks 129 retained
+files, replays the frozen earlier revision and reconstructs all five saved 1.1
+bundles with current code. Recovery in the new corpus never rewrites the old
+2/6 result or its [source-retention review](benchmarks/extraction-2026-12-02/retention_review/evaluation-review.json).
 
 ### Preserved analysis pilot
 
@@ -140,12 +179,15 @@ the pair offline and rejects inconsistent or changed records. Reports and
 prepared requests retain the checked acquisition provenance when given a bundle
 directory.
 
-New bundles use profile **1.1**. Its canonical text includes generated markers
-for rendered XML ancestry, source-block roles and heading levels. The extraction
-record distinguishes these markers from the unchanged logical source wording.
-Exact quotations are checked against that canonical comparison input; generated
-context is not parliamentary wording or raw XML layout. Historical **1.0**
-bundles reconstruct with their recorded convention, and mixed-profile pairs fail.
+New bundles use profile **1.2**. Its canonical text includes generated markers
+for rendered XML ancestry, source-block roles, heading levels and supported
+continued-definition associations. The extraction record distinguishes these
+markers from unchanged logical source wording. Publication-title evidence is
+retained separately from the page's general display title and checked against
+the XML. Exact quotations are checked against canonical comparison input;
+generated context is not parliamentary wording or raw XML layout. Historical
+**1.0** and **1.1** bundles reconstruct with their recorded conventions, and
+mixed-profile pairs fail.
 
 **Automatic extraction currently supports the documented English House-origin
 `C-` bill formats.** Schedules, tables, formulas, deletion markup, French and
@@ -167,7 +209,8 @@ offline. See [network boundaries](docs/ACQUISITION_SECURITY.md) and
 | --- | --- |
 | Acquisition | Bounded official HTTPS; XML exports must be advertised by matching Parliament pages. |
 | Reconstruction | Source bytes, metadata, canonical text, segments and pair hashes checked offline. |
-| XML context | Profile 1.1 retains rendered block ancestry and source roles in explicitly generated segments. |
+| XML context | Profile 1.2 retains rendered block ancestry, source roles and supported continuation relations in generated segments. |
+| Publication titles | Bounded cover/body title evidence is retained separately from general display metadata and matched to XML. |
 | Identity | Matching Parliament, session, bill number and language required. |
 | Scope | Full bill or named clauses, with explicit supplied completeness. |
 | Raw diff | Unreviewed wording differences without a model. |
@@ -306,11 +349,14 @@ python -m unittest discover -s tests -v
 python examples/real/verify_sources.py
 ```
 
-The 231 offline tests cover contracts, evidence, provider mocks, CLI, rendering,
+The 268 offline tests pass locally and cover contracts, evidence, provider mocks, CLI, rendering,
 official-source acquisition, XML extraction, manual evaluation, benchmark
-accounting and adversarial code boundaries. The additional extraction follow-up
-retains all nine selected pairs and both profile outcomes. CI also reconstructs
-the pilot, both original demos and retained sources on Python 3.11–3.13. See
+accounting and adversarial code boundaries. The new extraction verifier replays
+all ten selected pairs and twenty profile outcomes, checks 38 retained source
+files and reconstructs eight successful bundles. CI is configured to add the new
+extraction replay, both source-retention checks and the XML/title security
+reproducer on Python 3.11–3.13. Remote CI must be checked at the actual commit;
+local verification and configuration are not a remote CI result. See
 [validation](docs/VALIDATION.md) and [the handoff log](docs/PROGRESS.md).
 
 - Supplied pair files retain caller assertions. Supported acquisition bundles
@@ -328,9 +374,11 @@ the pilot, both original demos and retained sources on Python 3.11–3.13. See
 
 ## Next milestones
 
-The [four diagnosed extraction failures](benchmarks/extraction-2026-12-02/failure_diagnosis.md)
-are the next development inputs, followed by a new fixed evaluation list.
-Broader XML structure/language support,
+The [read-only failure diagnosis](benchmarks/extraction-1.2-2026-12-02/FAILURE_DIAGNOSIS.md)
+identifies marginal-note/defined-term nesting, external-reference values and
+paragraph amendment scope for the next bounded development task. C-318 needs a
+separate availability investigation. The unchanged 2/6 result on new sources
+makes broader coverage a continuing priority. Broader XML structure/language support,
 independent human annotations, production-model qualification, amendment/vote
 links, proposed regulations and provincial adapters remain future work. The
 same evidence standards apply to every party and government.
