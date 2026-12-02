@@ -30,3 +30,9 @@ jobs:
         run: government-watch demo --out out/demo
       - name: Replay the scoped historical example
         run: government-watch verify examples/real/pair.json --candidates examples/real/candidates.json --audits examples/real/audits.json --out out/real
+      - name: Reconstruct the retained official acquisition
+        run: government-watch verify-bundle examples/acquired/c234
+      - name: Prepare the official source pair without model calls
+        run: government-watch prepare examples/acquired/c234 --out out/official-prepared
+      - name: Prepare an unscored reviewer template
+        run: government-watch evaluation-template out/demo/report.json --out out/annotation-template.json

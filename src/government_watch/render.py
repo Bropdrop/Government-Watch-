@@ -50,6 +50,16 @@ _SCOPE_NOTE = (
     "Completeness refers to the declared supplied scope and is asserted by the supplier. "
     "Accepted findings compare bill wording; they do not establish legal effects."
 )
+_BUNDLE_SOURCE_NOTE = (
+    "The recorded source bundle was reconstructed from retained Parliament HTML and XML. "
+    "Hashes check consistency; they do not authenticate a publisher signature or recorded "
+    "retrieval time, or establish the law currently in force."
+)
+_BUNDLE_SCOPE_NOTE = (
+    "Completeness covers the supported XML publication structure; extraction details and "
+    "explicit omissions are recorded below. Accepted findings compare bill wording; "
+    "they do not establish legal effects."
+)
 
 
 def _text(value: Any) -> str:
@@ -286,6 +296,7 @@ def render_html(report: Mapping[str, Any]) -> str:
     findings = _items(report.get("findings"))
     counts = _mapping(report.get("counts"))
     scope = _mapping(pair.get("scope"))
+    acquired = bool(_mapping(report.get("provenance")).get("source_acquisition"))
     kind, status_title, status_detail = _status(report)
     mode_title, mode_detail = _mode(report)
     origin = _origin(pair)
@@ -320,10 +331,14 @@ def render_html(report: Mapping[str, Any]) -> str:
         chunks.append(f'<div class="metric"><strong>{_number(counts.get(key))}</strong><span>{label}</span></div>')
     chunks.extend([
         '</div><section aria-labelledby="sources-heading"><h2 class="section-heading" id="sources-heading">The compared versions</h2>',
-        '<p class="section-intro">Bill identity and version dates come from the supplied pair.</p><div class="sources">',
+        '<p class="section-intro">' + (
+            'Bill identity, stage and dates were cross-checked between retained HTML and XML.'
+            if acquired else 'Bill identity and version dates come from the supplied pair.'
+        ) + '</p><div class="sources">',
         _source_html("old", old), _source_html("new", new), '</div><div class="scope">',
         f'<p><strong>Declared scope:</strong> {_h(scope.get("kind", "unspecified"))} · {_h(scope.get("description", "Not described"))}</p>',
-        f'<p>{_h(_SOURCE_NOTE)}</p><p>{_h(_SCOPE_NOTE)}</p></div></section>',
+        f'<p>{_h(_BUNDLE_SOURCE_NOTE if acquired else _SOURCE_NOTE)}</p>'
+        f'<p>{_h(_BUNDLE_SCOPE_NOTE if acquired else _SCOPE_NOTE)}</p></div></section>',
     ])
     featured = _featured_count(report, findings)
     if findings:
@@ -393,6 +408,7 @@ def render_markdown(report: Mapping[str, Any]) -> str:
     pair = _mapping(report.get("pair"))
     old, new = _mapping(pair.get("old")), _mapping(pair.get("new"))
     scope, counts = _mapping(pair.get("scope")), _mapping(report.get("counts"))
+    acquired = bool(_mapping(report.get("provenance")).get("source_acquisition"))
     findings = _items(report.get("findings"))
     _, status_title, status_detail = _status(report)
     mode_title, mode_detail = _mode(report)
@@ -415,7 +431,8 @@ def render_markdown(report: Mapping[str, Any]) -> str:
         "", f"Earlier source: {_link_markdown(old.get('source_url'))}", "",
         f"Later source: {_link_markdown(new.get('source_url'))}", "",
         f"**Declared scope:** {_md(scope.get('kind', 'unspecified'))} · {_md(scope.get('description', 'Not described'))}", "",
-        _SOURCE_NOTE, "", _SCOPE_NOTE, "",
+        _BUNDLE_SOURCE_NOTE if acquired else _SOURCE_NOTE, "",
+        _BUNDLE_SCOPE_NOTE if acquired else _SCOPE_NOTE, "",
     ])
     featured = _featured_count(report, findings)
     if findings:

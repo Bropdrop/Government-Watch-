@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "source": "Parliament of Canada official historical bill XML exports",
+  "parser_version": "1.0",
+  "fixtures": [
+    {
+      "file": "c234-first.xml",
+      "source_page_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/first-reading",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml",
+      "retrieved_at_utc": "2026-12-02T15:43:22.403495+00:00",
+      "retrieval_method": "Read-only HTTPS GET of XML export linked by official Parliament DocumentViewer page; observed HTTP 200.",
+      "raw_bytes": 3442,
+      "raw_sha256": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-234",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml",
+        "expected_version": "first-reading"
+      },
+      "expected": {
+        "version_label": "First Reading",
+        "published_at": "2022-02-07",
+        "title": "An Act to amend the Greenhouse Gas Pollution Pricing Act",
+        "stage": "first-reading-house",
+        "text_sha256": "f1fd1cb83641eb0e77da4bee3bf4922d307cc19146091df9c8d192a7c2b53946",
+        "counts": {
+          "sections": 1,
+          "definitions": 1,
+          "preambles": 0,
+          "segments": 20,
+          "canonical_text_chars": 1419
+        }
+      },
+      "observed_features": [
+        "amendment instructions",
+        "inline insertions",
+        "definition"
+      ]
+    },
+    {
+      "file": "c234-second.xml",
+      "source_page_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/second-reading",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_2/C-234_E.xml",
+      "retrieved_at_utc": "2026-12-02T15:47:02.263639+00:00",
+      "retrieval_method": "Read-only HTTPS GET of XML export linked by official Parliament DocumentViewer page; observed HTTP 200.",
+      "raw_bytes": 6977,
+      "raw_sha256": "9446960d19c3b1728486354327908280cdeb4262942a9ede8f2e9b87688fdfdd",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-234",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_2/C-234_E.xml",
+        "expected_version": "second-reading"
+      },
+      "expected": {
+        "version_label": "As amended by committee",
+        "published_at": "2022-11-23",
+        "title": "An Act to amend the Greenhouse Gas Pollution Pricing Act",
+        "stage": "report-house",
+        "text_sha256": "4945cef35a9d829f16dd142938250f7e193fdbcc53e8c10de96de61016443d71",
+        "counts": {
+          "sections": 2,
+          "definitions": 2,
+          "preambles": 0,
+          "segments": 47,
+          "canonical_text_chars": 3502
+        }
+      },
+      "observed_features": [
+        "committee reprint",
+        "stage text",
+        "delayed commencement"
+      ]
+    },
+    {
+      "file": "c234-third.xml",
+      "source_page_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/third-reading",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_3/C-234_E.xml",
+      "retrieved_at_utc": "2026-12-02T15:43:22.406811+00:00",
+      "retrieval_method": "Read-only HTTPS GET of XML export linked by official Parliament DocumentViewer page; observed HTTP 200.",
+      "raw_bytes": 6609,
+      "raw_sha256": "20d7d808d780e8c2d3fd0c4af0d14a23f3f8a9efa95f5f1e0c417520d41406fc",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-234",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_3/C-234_E.xml",
+        "expected_version": "third-reading"
+      },
+      "expected": {
+        "version_label": "Third Reading",
+        "published_at": "2023-03-29",
+        "title": "An Act to amend the Greenhouse Gas Pollution Pricing Act",
+        "stage": "third-reading-house",
+        "text_sha256": "4d75972987b77be9ebd1a472d69fa0847ab5b4517ad80129d72d32e1a2b35d3b",
+        "counts": {
+          "sections": 2,
+          "definitions": 2,
+          "preambles": 0,
+          "segments": 47,
+          "canonical_text_chars": 3503
+        }
+      },
+      "observed_features": [
+        "nested amendment fragments",
+        "two-stage definitions",
+        "commencement"
+      ]
+    },
+    {
+      "file": "c35-first.xml",
+      "source_page_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-35/first-reading",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Government/C-35/C-35_1/C-35_E.xml",
+      "retrieved_at_utc": "2026-12-02T15:44:04.430825+00:00",
+      "retrieval_method": "Read-only HTTPS GET of XML export linked by official Parliament DocumentViewer page; observed HTTP 200.",
+      "raw_bytes": 19583,
+      "raw_sha256": "ff88b40c4fea4ffc2fb0c7fc22121bb13b345a2dff9927f83f5e1aae06c73f08",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-35",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Government/C-35/C-35_1/C-35_E.xml",
+        "expected_version": "first-reading"
+      },
+      "expected": {
+        "version_label": "First Reading",
+        "published_at": "2022-12-08",
+        "title": "An Act respecting early learning and child care in Canada",
+        "stage": "first-reading-house",
+        "text_sha256": "9f04dcad7e3657cfe3422b3790b05909c4e7d687f0eafb49c23cd5303b904564",
+        "counts": {
+          "sections": 17,
+          "definitions": 3,
+          "preambles": 1,
+          "segments": 136,
+          "canonical_text_chars": 13464
+        }
+      },
+      "observed_features": [
+        "recommendation",
+        "substantive preamble",
+        "definitions",
+        "inline Latin language"
+      ]
+    },
+    {
+      "file": "c29-first.xml",
+      "source_page_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-29/first-reading",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Government/C-29/C-29_1/C-29_E.xml",
+      "retrieved_at_utc": "2026-12-02T15:44:04.426529+00:00",
+      "retrieval_method": "Read-only HTTPS GET of XML export linked by official Parliament DocumentViewer page; observed HTTP 200.",
+      "raw_bytes": 20048,
+      "raw_sha256": "ff28d1af0dbcef4342ee4b46131b2d111415e9da3ec1d15fbf4d3b35d4a78e04",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-29",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Government/C-29/C-29_1/C-29_E.xml",
+        "expected_version": "first-reading"
+      },
+      "expected": {
+        "version_label": "First Reading",
+        "published_at": "2022-06-22",
+        "title": "An Act to provide for the establishment of a national council for reconciliation",
+        "stage": "first-reading-house",
+        "text_sha256": "32e4e7121a511fb0acaea7b350c6ee658555ea874b819411e6df72027a3346f5",
+        "counts": {
+          "sections": 20,
+          "definitions": 5,
+          "preambles": 1,
+          "segments": 148,
+          "canonical_text_chars": 10558
+        }
+      },
+      "observed_features": [
+        "preamble",
+        "table of provisions",
+        "empty page break",
+        "definitions"
+      ]
+    },
+    {
+      "file": "c233-assent.xml",
+      "source_page_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-233/royal-assent",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_4/C-233_E.xml",
+      "retrieved_at_utc": "2026-12-02T15:47:02.299956+00:00",
+      "retrieval_method": "Read-only HTTPS GET of XML export linked by official Parliament DocumentViewer page; observed HTTP 200.",
+      "raw_bytes": 4790,
+      "raw_sha256": "74e894ede1cbfd122063509ac7c675e4711e9504760623acdc17baa6ff3a1dd5",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-233",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_4/C-233_E.xml",
+        "expected_version": "royal-assent"
+      },
+      "expected": {
+        "version_label": "Royal Assent",
+        "published_at": "2023-04-27",
+        "title": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)",
+        "stage": "assented-to",
+        "text_sha256": "3d9f8a6d42aea9c459b986d79a05419bae8fb23c61f5318e5457db70e0f2b0d6",
+        "counts": {
+          "sections": 5,
+          "definitions": 0,
+          "preambles": 0,
+          "segments": 31,
+          "canonical_text_chars": 2432
+        }
+      },
+      "observed_features": [
+        "assent chapter metadata",
+        "nested amended section",
+        "commencement"
+      ]
+    }
+  ],
+  "limitations": [
+    "Snapshots and hashes preserve observed bytes; this is not a digital signature by Parliament.",
+    "These fixtures test extraction, not current law or the effect of an enactment.",
+    "The second-reading URL slot for C-234 contains a report-stage committee reprint; expected stage and date follow the XML and official page metadata.",
+    "Only the observed English House publication formats are supported."
+  ]
+}

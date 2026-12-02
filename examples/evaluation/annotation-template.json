@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "report_sha256": "2c0870f8771f6f679e754ae8b3c30490821b6db99ff9a7e615d49ee6ba07361f",
+  "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26",
+  "scope": {
+    "kind": "full_bill",
+    "description": "Complete invented five-clause demonstration. No real bill, government policy, or current law is represented."
+  },
+  "review_provenance": {
+    "reviewer_id": null,
+    "reviewer_kind": null,
+    "independence_declared": null,
+    "independence_basis": null,
+    "reviewed_at": null,
+    "method": null
+  },
+  "inventory": {
+    "complete": null,
+    "scope_note": null,
+    "expected_changes": []
+  },
+  "adjudication_complete": null,
+  "judgments": [
+    {
+      "finding_id": "penalty-ceiling",
+      "finding_sha256": "337fa415c6dcb233db2d188c651abd7b03f2301dbc199214e3262fb005158191",
+      "disposition": null,
+      "expected_change_ids": [],
+      "reason": null
+    },
+    {
+      "finding_id": "provider-threshold",
+      "finding_sha256": "69b3c41dc7db384fbfcde83689a0652f691ea6aa9af64253f2618d96fd9d3ada",
+      "disposition": null,
+      "expected_change_ids": [],
+      "reason": null
+    },
+    {
+      "finding_id": "reporting-deadline",
+      "finding_sha256": "6df2ebee935c4ef13d8b5650839a5f6fdd82cb2763f4f1cb9bd1f8277fb13835",
+      "disposition": null,
+      "expected_change_ids": [],
+      "reason": null
+    },
+    {
+      "finding_id": "commencement-trigger",
+      "finding_sha256": "5d73518d752a076bb7cdb2b0dc39107f4cff620bc70a5f095aa407151002486a",
+      "disposition": null,
+      "expected_change_ids": [],
+      "reason": null
+    }
+  ]
+}

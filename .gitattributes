@@ -1,3 +1,5 @@
 * text=auto eol=lf
 # Keep original source snapshots byte-for-byte for the recorded SHA-256 hashes.
 examples/real/sources/*.html -text
+tests/fixtures/** -text
+examples/acquired/**/sources/* -text
