@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e02_c275",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "57ecebaa4d7e290b7b001733ab125f67978935648de95d01ba6dd693b08d0d97",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-275",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-275/C-275_1/C-275_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/third-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-05-30",
+        "title": "An Act to amend the Health of Animals Act (biosecurity on farms)",
+        "page_title": "Private Member's Bill C-275 (44-1) - First Reading - An Act to amend the Health of Animals Act (biosecurity on farms) - Parliament of Canada",
+        "document_id": "11819763",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:20:52.491651+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "f5636d52a549581e6e4886363a0baca89a2f6d416211e955fa70f7d00d29de87",
+          "bytes": 31023
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-275/C-275_1/C-275_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:20:56.162769+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "9e5702cb3fa8beb6f9e17c34a6e88f0809c0fd38bbbfcf30badac0fbf1d5b0d6",
+          "bytes": 4307
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-275",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-275/C-275_3/C-275_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/third-reading"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2023-11-29",
+        "title": "An Act to amend the Health of Animals Act (biosecurity on farms)",
+        "page_title": "Private Member's Bill C-275 (44-1) - Third Reading - An Act to amend the Health of Animals Act (biosecurity on farms) - Parliament of Canada",
+        "document_id": "12750521",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-275/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:20:59.098870+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "c295d9c2978727e731c20a5e50d7c2d86bbec0860f82e7c2c98f471fd2ea4231",
+          "bytes": 30153
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-275/C-275_3/C-275_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:01.877600+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "58d59235ed7ae15f1f634e839c95260ef7faf812ff26c8a0edd637e04f92b8f4",
+          "bytes": 4220
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded",
+  "freeze_record": {
+    "commit": "9afcb41f8cf1789aa986c55b88052c159f239845",
+    "record_sha256": "a091ae4582dd18aa0ec4324d61fd212e6be8f0f8d5b1b17767b5203d3bd9fc85",
+    "committed_at_utc": "2026-12-02T19:20:17+00:00"
+  }
+}

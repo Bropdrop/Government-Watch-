@@ -1,0 +1,301 @@
+[[Government Watch XML: begin Bill]]
+
+[[Government Watch XML: begin Identification]]
+
+[[Government Watch XML: begin LongTitle]]
+
+An Act to amend the Health of Animals Act (biosecurity on farms)
+
+[[Government Watch XML: end LongTitle]]
+
+[[Government Watch XML: end Identification]]
+
+[[Government Watch XML: begin Introduction]]
+
+[[Government Watch XML: begin Summary]]
+
+[[Government Watch XML: begin TitleText]]
+
+SUMMARY
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+This enactment amends the Health of Animals Act to make it an offence to enter, without lawful authority or excuse, a place in which animals are kept if doing so could reasonably be expected to result in the exposure of the animals to a disease or toxic substance that is capable of affecting or contaminating them. 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Summary]]
+
+[[Government Watch XML: begin Enacts]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Enacts]]
+
+[[Government Watch XML: end Introduction]]
+
+[[Government Watch XML: begin Body]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+1990, c. 21
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin TitleText]]
+
+Health of Animals Act
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin Label]]
+
+1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Health of Animals Act is amended by adding the following after section 9:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Exposure of animals to disease or toxic substance
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+9.1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+No person shall, without lawful authority or excuse, enter a building or other enclosed place in which animals are kept, or take in any animal or thing, if their entering such a place or taking in the animal or thing could reasonably be expected to result in the exposure of the animals to a disease or toxic substance that is capable of affecting or contaminating them.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin Label]]
+
+2
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The portion of subsection 65(1) of the Act before paragraph (a) is replaced by the following:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+General offence
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+65
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Every person who contravenes any provision of this Act, other than section 9.1 or 15, or the regulations or who refuses or neglects to perform any duty imposed by or under the Act or the regulations is guilty of
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Section 65 of the Act is amended by adding the following after subsection (1):
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Exposure of animals to disease — individuals
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(1.1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Every individual who contravenes section 9.1 is guilty of 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(a)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+an offence punishable on summary conviction and liable to a fine not exceeding twenty-five thousand dollars or to imprisonment for a term not exceeding three months, or to both; or
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(b)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+an indictable offence and liable to a fine not exceeding one hundred thousand dollars or to imprisonment for a term not exceeding one year, or to both.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Exposure of animals to disease — other persons
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(1.2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Every person, other than an individual, that contravenes section 9.1 is guilty of
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(a)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+an offence punishable on summary conviction and liable to a fine not exceeding one hundred thousand dollars; or
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(b)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+an indictable offence and liable to a fine not exceeding five hundred thousand dollars.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end Body]]
+
+[[Government Watch XML: end Bill]]

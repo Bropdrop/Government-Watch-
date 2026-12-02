@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e01_c241",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "57ecebaa4d7e290b7b001733ab125f67978935648de95d01ba6dd693b08d0d97",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-241",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_1/C-241_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/first-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/third-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-02-08",
+        "title": "An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)",
+        "page_title": "Private Member's Bill C-241 (44-1) - First Reading - An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons) - Parliament of Canada",
+        "document_id": "11553456",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:20:52.777719+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "1d94d6f7c76278a139e9f8ecbaee7cc1905f864236db9bed9ec872410ca1b3f9",
+          "bytes": 27561
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_1/C-241_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:20:56.160741+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "b2fd0689be25f6e99bcf5b5d077072b954a17b3dafa5852490ecdc7b8788694e",
+          "bytes": 3085
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-241",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_3/C-241_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/first-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/third-reading"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2023-03-22",
+        "title": "An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)",
+        "page_title": "Private Member's Bill C-241 (44-1) - Third Reading - An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons) - Parliament of Canada",
+        "document_id": "12297306",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:20:59.112921+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "531f99238b76f8af2729f7b95daf2d8ce244b9920cafb95f47e798d4a18a5265",
+          "bytes": 27229
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_3/C-241_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:01.877140+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "0d88b7d9cc7f20ca2804abfd05d51220f8b44df0969baf66bd189d7ca0e0b88a",
+          "bytes": 3021
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded",
+  "freeze_record": {
+    "commit": "9afcb41f8cf1789aa986c55b88052c159f239845",
+    "record_sha256": "a091ae4582dd18aa0ec4324d61fd212e6be8f0f8d5b1b17767b5203d3bd9fc85",
+    "committed_at_utc": "2026-12-02T19:20:17+00:00"
+  }
+}

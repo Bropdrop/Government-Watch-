@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e03_c280",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "57ecebaa4d7e290b7b001733ab125f67978935648de95d01ba6dd693b08d0d97",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-280",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-280/C-280_1/C-280_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/first-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/royal-assent"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-06-08",
+        "title": "Financial Protection for Fresh Fruit and Vegetable Farmers Act",
+        "page_title": "Private Member's Bill C-280 (44-1) - First Reading - Financial Protection for Fresh Fruit and Vegetable Farmers Act - Parliament of Canada",
+        "document_id": "11856959",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:21:05.306504+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "192eb1e9acf2fe4b0b93a6a6abdf68365b0e796cb9c2864486030a657b5a3c56",
+          "bytes": 44328
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-280/C-280_1/C-280_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:08.422818+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "05b56d700aef1d29e9031cf6b5c5d7d39ae1a044f784a802bfcdc47b8796bbb2",
+          "bytes": 10830
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-280",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-280/C-280_3/C-280_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/first-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/royal-assent"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2023-10-25",
+        "title": "Financial Protection for Fresh Fruit and Vegetable Farmers Act",
+        "page_title": "Private Member's Bill C-280 (44-1) - Third Reading - Financial Protection for Fresh Fruit and Vegetable Farmers Act - Parliament of Canada",
+        "document_id": "12648164",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-280/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:21:11.078467+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "3e22319e5c4da0086c60a5fd3cde8137da36b0a0bdba0187234ecb9808853734",
+          "bytes": 41416
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-280/C-280_3/C-280_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:13.498799+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "fea5f9165ce7cf63cf3f91f72cc9a94727da5d19b06c03ef7e93f8e527316d63",
+          "bytes": 10765
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 4,
+  "model_api_calls": 0,
+  "status": "downloaded",
+  "freeze_record": {
+    "commit": "9afcb41f8cf1789aa986c55b88052c159f239845",
+    "record_sha256": "a091ae4582dd18aa0ec4324d61fd212e6be8f0f8d5b1b17767b5203d3bd9fc85",
+    "committed_at_utc": "2026-12-02T19:20:17+00:00"
+  }
+}

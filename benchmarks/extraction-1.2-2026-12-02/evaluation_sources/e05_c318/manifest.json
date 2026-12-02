@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e05_c318",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "57ecebaa4d7e290b7b001733ab125f67978935648de95d01ba6dd693b08d0d97",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-318",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-318/C-318_1/C-318_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/first-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2023-03-08",
+        "title": "An Act to amend the Employment Insurance Act and the Canada Labour Code (adoptive and intended parents)",
+        "page_title": "Private Member's Bill C-318 (44-1) - First Reading - An Act to amend the Employment Insurance Act and the Canada Labour Code (adoptive and intended parents) - Parliament of Canada",
+        "document_id": "12273580",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T19:21:17.168598+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "df65291215158fdc1078b57720f2d07bde10b562a99bf9dade6ff9a55309a6cb",
+          "bytes": 109470
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-318/C-318_1/C-318_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T19:21:20.266724+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "7554d2a607976044adb9f1e9c4e0da39f2125206af1245477b3efbb31a1b46ba",
+          "bytes": 33627
+        }
+      ],
+      "network_requests": 2
+    },
+    "new": {
+      "status": "failed",
+      "origin": "bounded_official_https",
+      "error": "Official source request failed (HTTP 302); redirects and retries are disabled.",
+      "discovery": null,
+      "documents": [],
+      "network_requests": 1
+    }
+  },
+  "network_requests": 3,
+  "model_api_calls": 0,
+  "status": "incomplete",
+  "freeze_record": {
+    "commit": "9afcb41f8cf1789aa986c55b88052c159f239845",
+    "record_sha256": "a091ae4582dd18aa0ec4324d61fd212e6be8f0f8d5b1b17767b5203d3bd9fc85",
+    "committed_at_utc": "2026-12-02T19:20:17+00:00"
+  }
+}
