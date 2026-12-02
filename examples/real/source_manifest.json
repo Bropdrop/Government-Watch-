@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "example_kind": "historical official texts, selected clause scope",
+  "sources": {
+    "old": {
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/first-reading",
+      "retrieved_at_utc": "2026-12-02T15:12:29.907282+00:00",
+      "retrieval_method": "HTTPS GET using Python urllib.request.urlopen during development; observed HTTP 200 and text/html; charset=utf-8.",
+      "snapshot_file": "sources/c234-first-reading.html",
+      "snapshot_sha256": "e34daf162c86fcc4c1ff3754b189fac031f66460a3b5ab1231a24522a0712a14",
+      "snapshot_bytes": 28746,
+      "extracted_text_file": "sources/c234-first-reading-clause-1-1.txt",
+      "extracted_text_sha256": "f9d22476281fc5a8ec0bd412c34ff96fd49185810b746eb4813b7ed79599ab39",
+      "extracted_unicode_codepoints": 322,
+      "source_scope": "Clause 1(1), amendment instruction and proposed paragraph (b.1) only."
+    },
+    "new": {
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/third-reading",
+      "retrieved_at_utc": "2026-12-02T15:13:13.412418+00:00",
+      "retrieval_method": "HTTPS GET using Python urllib.request.urlopen during development; observed HTTP 200 and text/html; charset=utf-8.",
+      "snapshot_file": "sources/c234-third-reading.html",
+      "snapshot_sha256": "908e37d40803b60e8c913b70a3150e1e71a8e272bcf60b444fb56018e3f3c9f7",
+      "snapshot_bytes": 34835,
+      "extracted_text_file": "sources/c234-third-reading-clause-1-1.txt",
+      "extracted_text_sha256": "6b4373b15535e5e1b43ead717897c17b8e5113f421ea4b21c420ea217b0db094",
+      "extracted_unicode_codepoints": 326,
+      "source_scope": "Clause 1(1), amendment instruction and proposed paragraph (b.1) only."
+    }
+  },
+  "extraction_method": "examples/real/verify_sources.py: decode UTF-8 and HTML entities; select clause 1(1) instruction and paragraph (b.1) substantive elements; preserve element text characters; join with two LF characters and append one LF.",
+  "published_at_semantics": "Date printed in each official document header, not an HTTP timestamp.",
+  "metadata_crosscheck_url": "https://www.parl.ca/legisinfo/en/bill/44-1/c-234",
+  "review_provenance": {
+    "candidate_and_audit_authorship": "assistant-authored expected fixture results prepared during development",
+    "independent_human_review": false,
+    "live_model_api_called": false,
+    "intended_review_mode": "supplied_review",
+    "expected": {
+      "proposed": 1,
+      "approved": 1,
+      "rejected": 0
+    }
+  },
+  "limitations": [
+    "Only clause 1(1) is compared; other provisions and the underlying Act were not provided to the comparison.",
+    "The new source is the House-passed March 29, 2023 text, not a Senate-amended version.",
+    "No current-law, enactment, tax-liability, exemption-duration, or legal-effect determination is made.",
+    "Local hashes establish snapshot integrity and replay binding; they do not authenticate Parliament or prove semantic accuracy.",
+    "Assistant-authored fixture reviews are not an independent human or live model evaluation."
+  ]
+}

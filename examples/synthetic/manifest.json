@@ -1,0 +1,15 @@
+{
+  "fixture_type": "assistant-authored expected results",
+  "independent_human_review": false,
+  "live_model_api_called": false,
+  "intended_review_mode": "fixture_replay",
+  "expected": {
+    "proposed": 5,
+    "approved": 4,
+    "rejected": 1
+  },
+  "rejected_finding": "bad-negation-omitted",
+  "purpose": "Demonstrate exact evidence matching, semantic audit rejection of an omitted negation, and four distinct proposal wording changes. These scripts and expected reviews are not a model-accuracy evaluation.",
+  "source_authentication": "All bill text and dates are invented; example.invalid URLs are deliberately non-sources.",
+  "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26"
+}

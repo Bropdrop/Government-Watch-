@@ -1,0 +1,31 @@
+{
+  "findings": [
+    {
+      "finding_id": "c234-building-description",
+      "change_type": "rewording",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Revised paragraph specifies livestock or crop use in the building description",
+      "old_quote": "(b.‍1) property used for the purpose of providing heating or cooling to a building or similar structure, including those used for raising or housing livestock;",
+      "new_quote": "(b.‍1) property used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;",
+      "old_clause": "Clause 1(1), proposed paragraph (b.1)",
+      "new_clause": "Clause 1(1), proposed paragraph (b.1)",
+      "what_changed": "The revised paragraph replaces the formulation \"including those used for raising or housing livestock\" with \"used for raising or housing livestock or for growing crops\". It states the listed uses as part of the building description.",
+      "why_it_may_matter": "The revised wording ties the building description to livestock or crop use, which is relevant to the proposed machinery definition's stated scope.",
+      "context_quotes": [
+        {
+          "side": "old",
+          "quote": "1 (1) The definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):",
+          "role": "Identifies the proposed amendment to the eligible farming machinery definition"
+        },
+        {
+          "side": "new",
+          "quote": "1 (1) The definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):",
+          "role": "Identifies the same proposed definition amendment in the revised bill"
+        }
+      ]
+    }
+  ],
+  "coverage_complete": true,
+  "candidate_limit_reached": false
+}
