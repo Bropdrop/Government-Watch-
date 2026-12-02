@@ -40,3 +40,11 @@ jobs:
         run: government-watch benchmark benchmarks/pilot-2026-12-02 --out out/pilot-summary.json
       - name: Verify sealed evidence and replay the pilot offline
         run: python scripts/verify_benchmark_pilot.py --summary-json out/pilot-summary.json
+      - name: Replay frozen extraction coverage on every selected pair
+        run: python scripts/verify_extraction_benchmark.py
+      - name: Check retained development wording and structural ancestry
+        run: python benchmarks/extraction-2026-12-02/retention_review/check_development_retention.py --bundle-root benchmarks/extraction-2026-12-02/results --compare-baseline benchmarks/extraction-2026-12-02/retention_review/development-review.json
+      - name: Check sealed evaluation sources and successful source retention
+        run: python benchmarks/extraction-2026-12-02/retention_review/evaluation_verify_retention.py
+      - name: Reproduce structural collisions and their repaired distinctions
+        run: python benchmarks/extraction-2026-12-02/security_review/reproduce_structural_probes.py

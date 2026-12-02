@@ -1,0 +1,581 @@
+[[Government Watch XML: begin Bill]]
+
+[[Government Watch XML: begin Identification]]
+
+[[Government Watch XML: begin LongTitle]]
+
+An Act to establish a national framework for the prevention and treatment of cancers linked to firefighting
+
+[[Government Watch XML: end LongTitle]]
+
+[[Government Watch XML: end Identification]]
+
+[[Government Watch XML: begin Introduction]]
+
+[[Government Watch XML: begin Summary]]
+
+[[Government Watch XML: begin TitleText]]
+
+SUMMARY
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+This enactment provides for the development of a national framework designed to raise awareness of cancers linked to firefighting with the goal of improving access for firefighters to cancer prevention and treatment. 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+The enactment also designates the month of January, in each year, as “Firefighter Cancer Awareness Month”.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Summary]]
+
+[[Government Watch XML: begin Preamble]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Preamble
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas firefighters play a critical role in keeping Canadians and their communities safe;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas Canadians have a profound appreciation of and respect for the dedicated firefighters who put themselves in harm's way to provide an essential service;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas firefighters face numerous occupational hazards in performing their duties, including exposure to toxic chemicals;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas research has shown that exposure to some of these chemicals may lead to the development of various cancers;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas awareness and education are crucial to helping firefighters identify early signs of occupational cancers so that they can seek testing and treatment;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas federal and provincial collaboration and information sharing can facilitate the prevention and early detection of cancers linked to firefighting;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas establishing national standards on occupational cancers linked to firefighting could help provide greater consistency across Canada;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+And whereas the Government of Canada, through the Memorial Grant Program for First Responders, recognizes the service and sacrifice of first responders who have died as a result of their duties, including firefighters who succumb to cancers brought about by their employment, by providing a benefit to the beneficiaries of those first responders; 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Now, therefore, His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Preamble]]
+
+[[Government Watch XML: end Introduction]]
+
+[[Government Watch XML: begin Body]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Short Title
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Short title
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+This Act may be cited as the National Framework on Cancers Linked to Firefighting Act.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Interpretation
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Definitions
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+2
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The following definitions apply in this Act.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin Definition]]
+
+[[Government Watch XML: begin Text]]
+
+Indigenous governing body means a council, government or other entity that is authorized to act on behalf of an Indigenous group, community or people that holds rights recognized and affirmed by section 35 of the Constitution Act, 1982. (corps dirigeant autochtone)
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Definition]]
+
+[[Government Watch XML: begin Definition]]
+
+[[Government Watch XML: begin Text]]
+
+Minister means the Minister of Health. (ministre)
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Definition]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+National Framework for the Prevention and Treatment of Cancers Linked to Firefighting
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Development
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+3
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister must develop a national framework designed to raise awareness of cancers linked to firefighting with the goal of improving access for firefighters to cancer prevention and treatment.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Consultation
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+In developing the national framework, the Minister must consult with the representatives of the provincial and territorial governments responsible for health, with municipal governments, with Indigenous governing bodies, with health care professionals, with scientists and with stakeholders in the firefighting community. 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Content
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(3)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The national framework may include measures to
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(a)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+explain and support research on the link between firefighting and certain types of cancer;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(b)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+identify the training, education and guidance needs of health care and other professionals related to the prevention and treatment of cancers linked to firefighting and compile information relating to those needs;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(c)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+make recommendations respecting regular screenings for cancers linked to firefighting;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(d)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+promote research and improve data collection on the prevention and treatment of cancers linked to firefighting;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(e)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+promote information and knowledge sharing in relation to the prevention and treatment of cancers linked to firefighting; and
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(f)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+prepare a summary of existing standards that recognize cancers linked to firefighting as occupational diseases.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Reports to Parliament
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Tabling of framework
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+4
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Within one year after the day on which this Act comes into force, the Minister must prepare a report setting out the national framework for the prevention and treatment of cancers linked to firefighting and cause the report to be tabled before each House of Parliament on any of the first 15 days on which that House is sitting after the report is completed.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Publication
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister must publish the report on the website of the Department of Health within 10 days after the day on which the report is tabled in both Houses of Parliament.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Report
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+5
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Within five years after the day on which the report referred to in section 4 is tabled, the Minister must prepare a report on the effectiveness of the national framework and on the state of the prevention and treatment of cancers linked to firefighting.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Tabling of report
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister must cause the report to be tabled before each House of Parliament on any of the first 15 days on which that House is sitting after the report is completed.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Firefighter Cancer Awareness Month
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Designation
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+6
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Throughout Canada, in each year, the month of January is to be known as “Firefighter Cancer Awareness Month”.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end Body]]
+
+[[Government Watch XML: end Bill]]

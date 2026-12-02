@@ -1,0 +1,450 @@
+{
+  "schema_version": "1.0",
+  "observed_at_utc": "2026-12-02T18:22:13.220610+00:00",
+  "reviewer": "Assistant in a procedurally separate source-first review context; not independent human/legal review.",
+  "source_inventory_seal_commit": "b7458feb1639066bc7ff4d1ac1816686d1a16d36",
+  "access_declaration": "Only selection/protocol and raw evaluation sources/manifests were read before inventory sealing. Extraction output access followed root acknowledgement of the committed inventory seal. Production parser/acquisition code was not read or imported for this review.",
+  "checker_sha256": "930f70e1b3a3816ab6bdfaf2d6e95bd3d836e696afb1b6ea4afbe3ec18280c96",
+  "results": {
+    "source_inventory": {
+      "file": "retention_review/evaluation-source-inventory.json",
+      "sha256": "d099fff14dd12aced0123f34772d581cf48b9de32bd47323a3bc3a3fc7506d1a",
+      "bytes": 460499
+    },
+    "execution": {
+      "file": "execution.json",
+      "sha256": "d7b609c065878f0b5969d46a5bec22ac5c5560b3f9f2ef9966cd115546adcb33",
+      "bytes": 2577
+    },
+    "execution_commit": "076350824f9cc6f58cb03e4a677126856793330d",
+    "cases": [
+      {
+        "case_id": "e01_c226",
+        "bill_number": "C-226",
+        "acquisition_status": "downloaded",
+        "profile_1_1_status": "rejected",
+        "reason": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning",
+        "outcome": {
+          "file": "results/e01_c226/outcome.json",
+          "sha256": "0843e88954bcc889e9fc4720aebc8b816ce92a00e6c9d67b0a474502a2d7f872",
+          "bytes": 3920
+        },
+        "retention_pass": null,
+        "documents": [],
+        "not_reviewed_reason": "No accepted complete 1.1 bundle; extraction rejection/unavailability is not a source-retention pass."
+      },
+      {
+        "case_id": "e02_c228",
+        "bill_number": "C-228",
+        "acquisition_status": "downloaded",
+        "profile_1_1_status": "rejected",
+        "reason": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning",
+        "outcome": {
+          "file": "results/e02_c228/outcome.json",
+          "sha256": "c54cdc0bb3d96e4cc477f1b43430917b2aaa856df9860bd3d1e24926329c95f3",
+          "bytes": 3920
+        },
+        "retention_pass": null,
+        "documents": [],
+        "not_reviewed_reason": "No accepted complete 1.1 bundle; extraction rejection/unavailability is not a source-retention pass."
+      },
+      {
+        "case_id": "e03_c244",
+        "bill_number": "C-244",
+        "acquisition_status": "downloaded",
+        "profile_1_1_status": "available",
+        "reason": null,
+        "outcome": {
+          "file": "results/e03_c244/outcome.json",
+          "sha256": "f7eba2734a2a419b65d5de058ffa8dcf6f6b984e4978ab4e95612615fe912f94",
+          "bytes": 6997
+        },
+        "retention_pass": true,
+        "documents": [
+          {
+            "side": "old",
+            "retention_pass": true,
+            "source_xml_sha256": "3638e387b241a929afec4bb671acd79563b6361e2b0d7802ca60a668daf0d115",
+            "source_inventory_nodes": 83,
+            "extraction": {
+              "file": "results/e03_c244/1.1/bundle/extraction/old.json",
+              "sha256": "ed9779bc2a2ac77fe88e0acb3b6972f925ee73c31ccd45581870700c863de95a",
+              "bytes": 50059
+            },
+            "canonical_text": {
+              "file": "results/e03_c244/1.1/bundle/text/old.txt",
+              "sha256": "5335282a467f6437429c102f41bdbeafdd8f8cb316e6f55dca25d4f0579a4b53",
+              "bytes": 6801
+            },
+            "source_segments": 28,
+            "source_characters": 2427,
+            "generated_structure_segments": 107,
+            "rendered_block_nodes": 53,
+            "heading_levels": 1,
+            "source_text_slots": {
+              "retained": 48,
+              "metadata_omitted": 12,
+              "formatting_omitted": 0
+            },
+            "source_character_accounting": {
+              "retained": 2427,
+              "metadata_omitted": 123,
+              "formatting_omitted": 0
+            },
+            "omissions": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "elements": 1,
+                "decoded_characters": 5
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "elements": 7,
+                "decoded_characters": 29
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "elements": 1,
+                "decoded_characters": 0
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "elements": 1,
+                "decoded_characters": 69
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "elements": 6,
+                "decoded_characters": 6
+              },
+              {
+                "path": "/Bill/Identification[1]/BillSponsor[1]",
+                "elements": 2,
+                "decoded_characters": 8
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "elements": 1,
+                "decoded_characters": 6
+              }
+            ],
+            "checks": {
+              "exact_logical_wording": true,
+              "whole_source_coverage": true,
+              "no_duplicate_source_blocks": true,
+              "source_order": true,
+              "source_roles": true,
+              "complete_rendered_ancestry": true,
+              "heading_levels": true,
+              "generated_context_attribution": true,
+              "offsets_and_canonical_hash": true,
+              "manifest_and_outcome_bindings": true
+            }
+          },
+          {
+            "side": "new",
+            "retention_pass": true,
+            "source_xml_sha256": "e17568b4af609a1ccad95e155c8a44613f2427759b7a908171e2420eba3c889c",
+            "source_inventory_nodes": 82,
+            "extraction": {
+              "file": "results/e03_c244/1.1/bundle/extraction/new.json",
+              "sha256": "ddf1066c40070fb31959a5dfdcce9c16aa95d2f5515d4363f4fc451782b483c5",
+              "bytes": 47770
+            },
+            "canonical_text": {
+              "file": "results/e03_c244/1.1/bundle/text/new.txt",
+              "sha256": "2010b03fa2904086282a1f4236bbd201653521b3d59da3f8e6ba0e0e1aac41bc",
+              "bytes": 6404
+            },
+            "source_segments": 27,
+            "source_characters": 2172,
+            "generated_structure_segments": 103,
+            "rendered_block_nodes": 51,
+            "heading_levels": 1,
+            "source_text_slots": {
+              "retained": 43,
+              "metadata_omitted": 13,
+              "formatting_omitted": 0
+            },
+            "source_character_accounting": {
+              "retained": 2172,
+              "metadata_omitted": 152,
+              "formatting_omitted": 0
+            },
+            "omissions": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "elements": 1,
+                "decoded_characters": 5
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "elements": 7,
+                "decoded_characters": 59
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "elements": 1,
+                "decoded_characters": 0
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "elements": 1,
+                "decoded_characters": 69
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "elements": 6,
+                "decoded_characters": 7
+              },
+              {
+                "path": "/Bill/Identification[1]/Chapter[1]",
+                "elements": 5,
+                "decoded_characters": 6
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "elements": 1,
+                "decoded_characters": 6
+              }
+            ],
+            "checks": {
+              "exact_logical_wording": true,
+              "whole_source_coverage": true,
+              "no_duplicate_source_blocks": true,
+              "source_order": true,
+              "source_roles": true,
+              "complete_rendered_ancestry": true,
+              "heading_levels": true,
+              "generated_context_attribution": true,
+              "offsets_and_canonical_hash": true,
+              "manifest_and_outcome_bindings": true
+            }
+          }
+        ]
+      },
+      {
+        "case_id": "e04_c284",
+        "bill_number": "C-284",
+        "acquisition_status": "downloaded",
+        "profile_1_1_status": "available",
+        "reason": null,
+        "outcome": {
+          "file": "results/e04_c284/outcome.json",
+          "sha256": "00c6687fb132b1887b2e23e491c8c9cc8ed69dd6d5754a215dbf6e24f5e43dee",
+          "bytes": 6732
+        },
+        "retention_pass": true,
+        "documents": [
+          {
+            "side": "old",
+            "retention_pass": true,
+            "source_xml_sha256": "ea70b24d29058a35d008edfdfec7d3faaaf0a539ed66311cc91242a0ad3ef10d",
+            "source_inventory_nodes": 115,
+            "extraction": {
+              "file": "results/e04_c284/1.1/bundle/extraction/old.json",
+              "sha256": "596451d14f0e582b8b289a9bfd42cb3e64d35114adf14c994c7dc5e7c6c02a84",
+              "bytes": 81752
+            },
+            "canonical_text": {
+              "file": "results/e04_c284/1.1/bundle/text/old.txt",
+              "sha256": "fc5d58ab1eb0d47489519f3d6f80f747adf6f3a9166a70bb052ceb5f3059e9e9",
+              "bytes": 11873
+            },
+            "source_segments": 57,
+            "source_characters": 4094,
+            "generated_structure_segments": 190,
+            "rendered_block_nodes": 93,
+            "heading_levels": 4,
+            "source_text_slots": {
+              "retained": 63,
+              "metadata_omitted": 12,
+              "formatting_omitted": 0
+            },
+            "source_character_accounting": {
+              "retained": 4094,
+              "metadata_omitted": 89,
+              "formatting_omitted": 0
+            },
+            "omissions": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "elements": 1,
+                "decoded_characters": 5
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "elements": 7,
+                "decoded_characters": 29
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "elements": 1,
+                "decoded_characters": 0
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "elements": 1,
+                "decoded_characters": 34
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "elements": 6,
+                "decoded_characters": 7
+              },
+              {
+                "path": "/Bill/Identification[1]/BillSponsor[1]",
+                "elements": 2,
+                "decoded_characters": 8
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "elements": 1,
+                "decoded_characters": 6
+              }
+            ],
+            "checks": {
+              "exact_logical_wording": true,
+              "whole_source_coverage": true,
+              "no_duplicate_source_blocks": true,
+              "source_order": true,
+              "source_roles": true,
+              "complete_rendered_ancestry": true,
+              "heading_levels": true,
+              "generated_context_attribution": true,
+              "offsets_and_canonical_hash": true,
+              "manifest_and_outcome_bindings": true
+            }
+          },
+          {
+            "side": "new",
+            "retention_pass": true,
+            "source_xml_sha256": "69a8a644161f6f496fdd8a645765f5c1e59a360680b1116482143eccd948c1ce",
+            "source_inventory_nodes": 116,
+            "extraction": {
+              "file": "results/e04_c284/1.1/bundle/extraction/new.json",
+              "sha256": "9d65447989516d17a8d5c6de514fd2de58eabeaf109274b2827b12e36ceca4b6",
+              "bytes": 81917
+            },
+            "canonical_text": {
+              "file": "results/e04_c284/1.1/bundle/text/new.txt",
+              "sha256": "12f8357d6fd4d2986338e903b7d176db345733e69c416fe78631df3e3ca27025",
+              "bytes": 12206
+            },
+            "source_segments": 57,
+            "source_characters": 4427,
+            "generated_structure_segments": 190,
+            "rendered_block_nodes": 93,
+            "heading_levels": 4,
+            "source_text_slots": {
+              "retained": 69,
+              "metadata_omitted": 11,
+              "formatting_omitted": 0
+            },
+            "source_character_accounting": {
+              "retained": 4427,
+              "metadata_omitted": 105,
+              "formatting_omitted": 0
+            },
+            "omissions": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "elements": 1,
+                "decoded_characters": 5
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "elements": 7,
+                "decoded_characters": 52
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "elements": 1,
+                "decoded_characters": 0
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "elements": 1,
+                "decoded_characters": 34
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "elements": 6,
+                "decoded_characters": 8
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "elements": 1,
+                "decoded_characters": 6
+              }
+            ],
+            "checks": {
+              "exact_logical_wording": true,
+              "whole_source_coverage": true,
+              "no_duplicate_source_blocks": true,
+              "source_order": true,
+              "source_roles": true,
+              "complete_rendered_ancestry": true,
+              "heading_levels": true,
+              "generated_context_attribution": true,
+              "offsets_and_canonical_hash": true,
+              "manifest_and_outcome_bindings": true
+            }
+          }
+        ]
+      },
+      {
+        "case_id": "e05_c295",
+        "bill_number": "C-295",
+        "acquisition_status": "downloaded",
+        "profile_1_1_status": "rejected",
+        "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+        "outcome": {
+          "file": "results/e05_c295/outcome.json",
+          "sha256": "cdedc2ac3ff451a18cb7bc4c5fd69dfdedd07d60c264aad19fcc59cab5fabb4c",
+          "bytes": 3946
+        },
+        "retention_pass": null,
+        "documents": [],
+        "not_reviewed_reason": "No accepted complete 1.1 bundle; extraction rejection/unavailability is not a source-retention pass."
+      },
+      {
+        "case_id": "e06_c321",
+        "bill_number": "C-321",
+        "acquisition_status": "downloaded",
+        "profile_1_1_status": "rejected",
+        "reason": "Official HTML and XML bill titles disagree",
+        "outcome": {
+          "file": "results/e06_c321/outcome.json",
+          "sha256": "6f2aba94c79e58885d4fcf9bd73798d25e2f1a55a85e74081360656ffe9a2f69",
+          "bytes": 3836
+        },
+        "retention_pass": null,
+        "documents": [],
+        "not_reviewed_reason": "No accepted complete 1.1 bundle; extraction rejection/unavailability is not a source-retention pass."
+      }
+    ],
+    "totals": {
+      "selected_pairs": 6,
+      "inventoried_xml_documents": 12,
+      "available_pairs_reviewed": 2,
+      "rejected_or_unavailable_pairs_not_scored": 4,
+      "documents_reviewed": 4,
+      "source_segments": 169,
+      "source_characters": 13120,
+      "generated_structure_segments": 590,
+      "heading_levels": 10,
+      "concrete_retention_gaps_detected": 0
+    },
+    "model_api_calls": 0,
+    "network_calls": 0
+  },
+  "limitations": [
+    "Only the four successful evaluation XML outputs receive a retention judgment; four rejected pairs remain unscored for retention.",
+    "The small purposive source list is not representative and yields no semantic accuracy estimate.",
+    "Exact wording means logical XML character data; XML newline/entity decoding applies.",
+    "Generated block roles/ancestry and heading levels are checked; inline annotation identities and other XML attributes are not separately encoded in canonical text.",
+    "The positive-source review does not establish malicious-input resistance, complete legal effect, model interpretation, publisher authentication or verified retrieval times.",
+    "The source-first chronology is a recorded procedural declaration supported by a committed inventory, not authenticated reviewer identity."
+  ]
+}

@@ -19,6 +19,7 @@ parse_bill_xml(
     language: str,
     source_url: str,
     expected_version: str,
+    extraction_version: str = "1.1",
 ) -> dict
 ```
 
@@ -36,10 +37,39 @@ The return value contains:
   nested amendment instructions remain distinguishable. Offsets are Python
   Unicode code points, start inclusive and end exclusive.
 
+Source-text segments preserve exact logical XML wording. In profile **1.1**,
+separate structure segments also carry `generated: true`,
+`source_xml_path`, and `structure_role`. Their `kind` is `structure`; their
+`path` ends in a virtual `@structure[role]` location, not an actual XML attribute.
+Their offsets still refer to the canonical input text. These segments make the
+rendered block tree, source-block roles and heading levels visible to the
+analyst as well as to a human inspecting the extraction record. They do not
+claim to preserve page formatting or authenticate the source.
+
 The returned `document.completeness = "complete"` means that all substantive
 content in the supported XML structure was retained. It does not mean that the
 source contains the whole current statute, that referenced legislation has been
 retrieved, or that an outside entity authenticated the downloaded bytes.
+
+## Extraction profiles and historical reconstruction
+
+New parsing and acquisition default to **1.1**. The optional
+`acquire_pair(..., extraction_version="1.0")` API supports explicit historical
+reconstruction; unknown versions or invalid selector types are rejected before
+transport. The CLI uses the current default.
+
+Profile **1.0** retains the original allowlist, rendering, counts, conventions
+and omissions. Its original bundles and the December 2 analysis pilot reproduce
+without rewriting their bytes or reference records. It does not gain the newer
+grammar or structural markers. In particular, its flat text representation does
+not make every XML containment distinction visible to an analyst.
+
+`verify_bundle` selects the parser profile from each retained source's explicit
+extraction metadata. It then reconstructs and compares the entire extraction
+file, canonical text, metadata and pair. Missing or unsupported profiles fail;
+there is no fallback to a newer parser. A comparison bundle containing **mixed
+1.0/1.1 profiles is rejected**, even if its component files have consistent
+hashes. This prevents a convention upgrade from masquerading as a bill change.
 
 ## Observed publication versions
 
@@ -85,7 +115,8 @@ marginal notes, historical-note text, definitions, amendment instructions,
 quoted amendment fragments and nested amended sections.
 
 Each `LongTitle`, `TitleText`, `MarginalNote`, `Label` and `Text` block becomes
-one segment. Text inside inline elements such as `Keep`, `Emphasis`, `Ins`,
+one source-text segment, except the precisely documented empty preamble marker
+below. Text inside inline elements such as `Keep`, `Emphasis`, `Ins`,
 `DefinitionRef`, `DefinedTermEn`, `DefinedTermFr`, `XRefExternal`, `XRefInternal`
 and the observed inline `Language` element is concatenated in source order.
 No space is inserted at an inline-element boundary. For example,
@@ -100,12 +131,100 @@ Separate block strings are joined with **two LF characters**, followed by one
 final LF. This convention is explicit and versioned; it does not claim to
 reproduce page layout or raw XML byte positions.
 
+In profile 1.1, the same source strings are interleaved with stable, explicitly
+generated structure markers, for example:
+
+```text
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=3]]
+
+[[Government Watch XML: begin TitleText]]
+
+General Provisions
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: end AmendedText]]
+```
+
+This is a fragment of a complete representation. Every rendered non-inline
+element has begin/end markers: `Bill`, the rendered parts of `Identification`
+and `Introduction`, `Body`, substantive introduction containers, `Provision`,
+`Section`, `Subsection`, `SectionPiece`, `Definition`, `AmendedText`, `Paragraph`,
+`Subparagraph`, `Heading`, and the source-block leaves (`LongTitle`, `TitleText`,
+`MarginalNote`, `Label`, `Text`). Each heading also has its level marker. Text
+inside inline elements is still concatenated without inserting a boundary or
+changing any source character.
+
+This preserves parentage throughout the **rendered block tree**, not only in
+selected amendment containers. A subsection nested inside a section differs
+from a sibling subsection; a provision in a summary differs from the same words
+in a preamble; and operative `Text` differs from a `MarginalNote`. Those context
+changes alter analyzer-visible input even when every source word remains in the
+same order. Paths and sibling indexes stay in metadata and are not inserted
+into the visible markers, so sibling-index churn alone does not rewrite a marker.
+Publication metadata, navigation and the approved empty preamble placeholder
+remain explicitly omitted according to the documented rules.
+
+The exact prefix `[[Government Watch XML:` is reserved. A matching prefix in a
+logical source block causes rejection, including when XML entities, inline
+elements or comments split its spelling. The parser does not delete or repair
+such source text. Generated markers count against the same canonical size
+limit, and cannot be supplied as fake source markup to escape that limit.
+
+**Quotes are exact against the canonical comparison input.** Generated marker
+text is structural context, not parliamentary legislative wording. Every new
+1.1 pair's scope description and extraction convention make that distinction
+explicit. Source-text segments retain their original logical wording and XML
+paths for inspection; the raw XML is also retained in an acquisition bundle.
+
 Publication identity metadata is returned separately and its omitted paths are
 listed. The `TableOfProvisions` is a navigational outline; its omission is
 recorded, while the operative text is retained from `Body`. Structural XML
 indentation, comments and empty page-break markers are not legal wording.
 Comment/page-break counts remain visible. The C-29 fixture exercises the
 outline and page-break cases.
+
+## Observed profile 1.1 additions
+
+The three previously rejected pilot pairs became development cases for this
+extension: C-252 first/third publications, C-224 first/assent publications and
+C-281 first/third publications. Their old bytes remain those from the original
+failed attempts; later versions were separately acquired. This is post-tuning
+development coverage, not a fresh-case accuracy result. Exact sources are under
+[`benchmarks/extraction-2026-12-02/development_sources/`](../benchmarks/extraction-2026-12-02/development_sources/).
+
+| Observed structure | Explicit treatment |
+| --- | --- |
+| `Keep svc="1"` | Preserve inline text adjacency; no other `svc` value accepted. |
+| `Definition change="ins"` | Preserve the definition text; deletion/unknown change values remain rejected. |
+| `AmendedText/Heading level="3"` | Retain exact heading text and generated amendment-boundary/heading-level context. Level 3 is accepted only under `AmendedText`; all 1.1 headings require an explicit supported level. |
+| `AmendedText/Subsection` | Retain marginal note, label, text and contained provisions inside visible amendment boundaries. |
+| `Section type="transitional"` | Retain its original marginal note, label and operative wording; unknown section types remain rejected. |
+| `Paragraph/Subparagraph` | Retain all labels and text with visible parent/child boundaries. Paragraph order is `Label`, `Text`, then zero or more `Subparagraph` children; a subparagraph has its own `Label` and `Text`. |
+| `MarginalNote/DefinitionRef` | Preserve exact inline concatenation, including the referenced defined-term wording. |
+
+Two observed introduction layouts require narrow handling:
+
+- C-252 and C-224 put their enacting formula in the final `Preamble/Provision`,
+  rather than a separate `Enacts`. When `Enacts` is absent, profile 1.1 requires
+  that final provision to contain exactly a `Text` with one of the two observed
+  complete formulas beginning “Now, therefore, Her Majesty” or “Now, therefore,
+  His Majesty”. It also requires preceding populated preamble matter. Missing,
+  moved, contradictory or unrecognized formulas fail. This is a layout check,
+  not a determination that a proposal was enacted.
+- C-224 has a first heading-only `Preamble/Provision` containing exactly an
+  unadorned `MarginalNote` with text `Preamble` and a completely empty `Text`.
+  Only that empty text is omitted, with its exact path and reason in
+  `omitted_sections` and a count in `empty_preamble_markers`. The heading and all
+  following substantive provisions remain. Whitespace-only text, nested content,
+  altered marker shapes, an otherwise empty preamble and empty operative text
+  still fail.
 
 ## Supported boundary and rejection behavior
 
@@ -181,8 +300,14 @@ Run the focused checks without network access or model calls:
 PYTHONPATH=src python -m unittest discover -s tests -p 'test_parliament_xml.py' -v
 ```
 
-The tests verify substantive source retention, all six identity/stage cases,
+The tests verify substantive source retention, original identity/stage cases,
 exact canonical spans, inline adjacency, omissions, metadata mismatches,
 unsupported structures, unsafe XML, resource limits and sanitized errors.
+The profile 1.1 regressions separately cover all six development publications,
+legacy rejection/reconstruction, logical-wording conservation, heading and
+subsection reparenting, section/subsection ancestry, summary/preamble context,
+operative-text/marginal-note roles, complete marker ancestry/stacks, marker
+spoofing, nested subparagraphs, marker size bounds,
+profile type/version errors and internally rehashed mixed-profile bundles.
 They validate extraction behavior; they do not evaluate a model or legal
 interpretation accuracy.

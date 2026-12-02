@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "case_id": "r01_c252",
+  "split": "development_recovery",
+  "selection_sha256": "da051192756ab1098fb3adc2fed6cb0ba1bdb0501d94b5b98c382a35073f5829",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "retained_prior_attempt",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-252",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-252/C-252_1/C-252_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/third-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-02-09",
+        "title": "Child Health Protection Act",
+        "page_title": "Private Member's Bill C-252 (44-1) - First Reading - Child Health Protection Act - Parliament of Canada",
+        "document_id": "11559908",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T16:51:47.803802+00:00",
+          "http_status": 200,
+          "inherited_from": "benchmarks/pilot-2026-12-02/cases/h01_c252_first_third/attempt_sources/01.html",
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "e985806aee2292252559d9587f51fe904a3cedaef1a60c9f9e6e74490b224662",
+          "bytes": 43613
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-252/C-252_1/C-252_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T16:51:50.794387+00:00",
+          "http_status": 200,
+          "inherited_from": "benchmarks/pilot-2026-12-02/cases/h01_c252_first_third/attempt_sources/02.xml",
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "6bb12992cbbf517ca622c9efa4e1bdcbba90d595e2bf94263ff04c813c6396f1",
+          "bytes": 10386
+        }
+      ],
+      "network_requests": 0
+    },
+    "new": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-252",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-252/C-252_3/C-252_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/third-reading"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2023-10-25",
+        "title": "Child Health Protection Act",
+        "page_title": "Private Member's Bill C-252 (44-1) - Third Reading - Child Health Protection Act - Parliament of Canada",
+        "document_id": "12648195",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-252/third-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-02T17:52:21.503103+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.html",
+          "kind": "html",
+          "sha256": "efcb0e0565ada2b1faf2a2a7219e677a75acf78f391e8bfc83e4c5633e145302",
+          "bytes": 38341
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-252/C-252_3/C-252_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-02T17:52:25.270871+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/new.xml",
+          "kind": "xml",
+          "sha256": "4aec7b4d1f729afaceef26b8092d0e1fd2a885eae91b20814c1d12d07781e3a7",
+          "bytes": 9616
+        }
+      ],
+      "network_requests": 2
+    }
+  },
+  "network_requests": 2,
+  "model_api_calls": 0,
+  "status": "downloaded"
+}

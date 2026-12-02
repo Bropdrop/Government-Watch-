@@ -1,0 +1,574 @@
+{
+  "schema_version": "1.0",
+  "kind": "targeted_pre_freeze_xml_structure_review",
+  "reviewer_id": "xml_safety_review",
+  "reviewer_kind": "assistant",
+  "independent_human_review": false,
+  "live_network_calls": 0,
+  "model_api_calls": 0,
+  "prior_no_blocking_conclusion_superseded": true,
+  "before_code": {
+    "path": "benchmarks/extraction-2026-12-02/security_review/reviewed_before_parliament_xml.py",
+    "sha256": "08a3b9716a2a340fc3f0e126a2ccd076495caf31a9e615b71fda0d1827415300",
+    "state": "Intermediate proposed extraction1.1 patch before freeze; not a released qualification."
+  },
+  "after_code": {
+    "src/government_watch/parliament_xml.py": "d93362919415d092e5db389d2607ed3060a972b8a00d2933795dbe8f2c30651b",
+    "src/government_watch/acquisition.py": "a9054ba3266d10c5a46274eac189089f1eef5b08e24d0bea9ee35ffd8d5b3c98"
+  },
+  "reproducer_sha256": "8cc6fd31f4c2b016919ce9df766b4d128ea72dfdef0149049337eec50a59b946",
+  "cases": [
+    {
+      "id": "section_subsection_parentage",
+      "fixture": "tests/fixtures/parliament_xml/c234-first.xml",
+      "fixture_sha256": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-234",
+        "language": "en",
+        "expected_version": "first-reading",
+        "extraction_version": "1.1",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml"
+      },
+      "expected_before_collision": true,
+      "recipe": "Replace the first AmendedText contents with Section(Label=99, Text=Alpha duty., Subsection(Label=(1), Text=Beta duty.)); in the second variant place that Subsection as the Section's following sibling inside AmendedText. Serialize UTF-8 without an XML declaration.",
+      "meaning_boundary": "A subsection inside the amended section versus a sibling amendment fragment.",
+      "before": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "319eef54fc89114be913fe04c184dfec7aea78985287cb84063f01a93b47af0f",
+          "canonical_text_sha256": "1873b174d1260993f3b7447293531bcaa07ca73a949c9268f318a7ea5e093fef",
+          "source_text_sequence_sha256": "e1f74feafd4345bf654b44fb2680ddb43c9b2c57c8661ab5a426616d86d16ba3",
+          "source_text_segments": 22,
+          "generated_segments": 9,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "6dd61e124885f3242379150340459ea402e81e6db098b4a501b5c583d41afb8b",
+          "canonical_text_sha256": "1873b174d1260993f3b7447293531bcaa07ca73a949c9268f318a7ea5e093fef",
+          "source_text_sequence_sha256": "e1f74feafd4345bf654b44fb2680ddb43c9b2c57c8661ab5a426616d86d16ba3",
+          "source_text_segments": 22,
+          "generated_segments": 9,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        }
+      ],
+      "after": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "319eef54fc89114be913fe04c184dfec7aea78985287cb84063f01a93b47af0f",
+          "canonical_text_sha256": "843a22ba5b7ff4ea37a74dd4d48a920a554904b5a84c556ce15bd38d51ab1180",
+          "source_text_sequence_sha256": "e1f74feafd4345bf654b44fb2680ddb43c9b2c57c8661ab5a426616d86d16ba3",
+          "source_text_segments": 22,
+          "generated_segments": 91,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "6dd61e124885f3242379150340459ea402e81e6db098b4a501b5c583d41afb8b",
+          "canonical_text_sha256": "4eadb45157636b9929a8d6f7abd425729d53d06ac70c6c4ffc8f4e4446f8663a",
+          "source_text_sequence_sha256": "e1f74feafd4345bf654b44fb2680ddb43c9b2c57c8661ab5a426616d86d16ba3",
+          "source_text_segments": 22,
+          "generated_segments": 91,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        }
+      ],
+      "before_collision_observed": true,
+      "after_roles_distinguished": true,
+      "source_text_sequence_unchanged": true
+    },
+    {
+      "id": "text_marginal_note_role",
+      "fixture": "tests/fixtures/parliament_xml/c234-first.xml",
+      "fixture_sha256": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-234",
+        "language": "en",
+        "expected_version": "first-reading",
+        "extraction_version": "1.1",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml"
+      },
+      "expected_before_collision": true,
+      "recipe": "Replace the first AmendedText contents with Section(Label=99, Text=Alpha duty., MarginalNote=Beta duty.); swap only the Text and MarginalNote tag names in the second variant, preserving the strings and their order.",
+      "meaning_boundary": "Operative source Text and a marginal note must not become interchangeable because their strings occur in the same order.",
+      "before": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "2a542edeac00cfc350c42a262be0f12a01b5f5ef60c5c993f9954539fb6366cf",
+          "canonical_text_sha256": "6e48e7ce608005bdfd9ac70ec315cae96a81ff834ce220a40197e3a8fef79b7f",
+          "source_text_sequence_sha256": "e6d2e9a8d898795d3c01fbf377c7d93afc7873e45e68c175563970ae5d2f08df",
+          "source_text_segments": 21,
+          "generated_segments": 9,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "2d38dd27f573308adf82a1c0a49d07f05f8a2befc3269d26eb4d2591159c9c40",
+          "canonical_text_sha256": "6e48e7ce608005bdfd9ac70ec315cae96a81ff834ce220a40197e3a8fef79b7f",
+          "source_text_sequence_sha256": "e6d2e9a8d898795d3c01fbf377c7d93afc7873e45e68c175563970ae5d2f08df",
+          "source_text_segments": 21,
+          "generated_segments": 9,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        }
+      ],
+      "after": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "2a542edeac00cfc350c42a262be0f12a01b5f5ef60c5c993f9954539fb6366cf",
+          "canonical_text_sha256": "bdd5fc84422e05bfdeb3c0aa1d7d82b9e0fea112cae7d95a04dc81f57f8bf6bc",
+          "source_text_sequence_sha256": "e6d2e9a8d898795d3c01fbf377c7d93afc7873e45e68c175563970ae5d2f08df",
+          "source_text_segments": 21,
+          "generated_segments": 87,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "2d38dd27f573308adf82a1c0a49d07f05f8a2befc3269d26eb4d2591159c9c40",
+          "canonical_text_sha256": "af894d085e4a0aad5ee37cd4d42dda98f263abcf8fcec5eea1a9b2164b52d882",
+          "source_text_sequence_sha256": "e6d2e9a8d898795d3c01fbf377c7d93afc7873e45e68c175563970ae5d2f08df",
+          "source_text_segments": 21,
+          "generated_segments": 87,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        }
+      ],
+      "before_collision_observed": true,
+      "after_roles_distinguished": true,
+      "source_text_sequence_unchanged": true
+    },
+    {
+      "id": "summary_operative_placement",
+      "fixture": "tests/fixtures/parliament_xml/c234-first.xml",
+      "fixture_sha256": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-234",
+        "language": "en",
+        "expected_version": "first-reading",
+        "extraction_version": "1.1",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml"
+      },
+      "expected_before_collision": true,
+      "recipe": "Preserve the original Enacts as the first Introduction child. Put strings 99 and Alpha duty. into a following Summary/Provision(MarginalNote,Text), with Body/Section(Label=100,Text=Beta duty.); in the second variant remove that Summary and place Section(Label=99,Text=Alpha duty.) first in Body. Other source identity remains fixture data.",
+      "meaning_boundary": "Prefatory summary content versus an operative bill section, despite equal ordered source strings.",
+      "before": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "52180ca408b31bb22ed85d8a10a6f563e189cc7ee5927eeaaa6db6935d8632c3",
+          "canonical_text_sha256": "8fafd01ad3628dcd39de33162b4e7c96eabfe71477cd4837190926f6360960d6",
+          "source_text_sequence_sha256": "72aacd2bec719de6c18f9165ba46ecacafdb9a9edbb21f3e5818695ea9d33327",
+          "source_text_segments": 6,
+          "generated_segments": 0,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "4c894850b8cdb13e6200890e32de969c9732993563ebaa0c367cbd518d3eece0",
+          "canonical_text_sha256": "8fafd01ad3628dcd39de33162b4e7c96eabfe71477cd4837190926f6360960d6",
+          "source_text_sequence_sha256": "72aacd2bec719de6c18f9165ba46ecacafdb9a9edbb21f3e5818695ea9d33327",
+          "source_text_segments": 6,
+          "generated_segments": 0,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        }
+      ],
+      "after": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "52180ca408b31bb22ed85d8a10a6f563e189cc7ee5927eeaaa6db6935d8632c3",
+          "canonical_text_sha256": "3cc902afd83df76f913a4d22089c73868688f1b001217ca4d9d62f3496ca31d1",
+          "source_text_sequence_sha256": "72aacd2bec719de6c18f9165ba46ecacafdb9a9edbb21f3e5818695ea9d33327",
+          "source_text_segments": 6,
+          "generated_segments": 30,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "4c894850b8cdb13e6200890e32de969c9732993563ebaa0c367cbd518d3eece0",
+          "canonical_text_sha256": "f8ccce158bc17097a95b954c2db08c1b9061fb0b0a2686dc02d78bbf4e90c6cf",
+          "source_text_sequence_sha256": "72aacd2bec719de6c18f9165ba46ecacafdb9a9edbb21f3e5818695ea9d33327",
+          "source_text_segments": 6,
+          "generated_segments": 28,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        }
+      ],
+      "before_collision_observed": true,
+      "after_roles_distinguished": true,
+      "source_text_sequence_unchanged": true
+    },
+    {
+      "id": "amendment_heading_placement",
+      "fixture": "benchmarks/pilot-2026-12-02/cases/h01_c252_first_third/attempt_sources/02.xml",
+      "fixture_sha256": "6bb12992cbbf517ca622c9efa4e1bdcbba90d595e2bf94263ff04c813c6396f1",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-252",
+        "language": "en",
+        "expected_version": "first-reading",
+        "extraction_version": "1.1",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-252/C-252_1/C-252_E.xml"
+      },
+      "expected_before_collision": false,
+      "recipe": "Move the only Heading out of the first AmendedText in top-level Section label 3; remove the emptied AmendedText. For Heading, place it immediately after its former Section in Body and set level=1. For Subsection, append it directly to its former outer Section. Preserve all source strings and their order.",
+      "meaning_boundary": "Amended heading versus bill-body heading.",
+      "note": "Already distinguished by the archived limited-marker patch; retained here as a regression while broadening context.",
+      "before": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "76b389fe6eda04643f7eea1f0b185baa0aefa45fe474619237c7a1ea3559e44e",
+          "canonical_text_sha256": "54ffdf825fac0262d4fcb5e65e2d4cd4e7847bf87e2a607b892474e773f0dd73",
+          "source_text_sequence_sha256": "1639005d6d1ccac123403558d1b0098ee163c510538e3e29362d10278310b231",
+          "source_text_segments": 58,
+          "generated_segments": 15,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "c619ca103eee405db4dcd7fcb4e58050b8d4c87a401aa34f7541b63c2eb7fdea",
+          "canonical_text_sha256": "3fb05ea7f71e5164143c76a2412862a14e8929d55508dad10a7715fff234d7f6",
+          "source_text_sequence_sha256": "1639005d6d1ccac123403558d1b0098ee163c510538e3e29362d10278310b231",
+          "source_text_segments": 58,
+          "generated_segments": 13,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        }
+      ],
+      "after": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "76b389fe6eda04643f7eea1f0b185baa0aefa45fe474619237c7a1ea3559e44e",
+          "canonical_text_sha256": "ef0dfa410e0ce16dbd8e349211559b4d84e4e656afdabc4af1f8d4d79568f7e2",
+          "source_text_sequence_sha256": "1639005d6d1ccac123403558d1b0098ee163c510538e3e29362d10278310b231",
+          "source_text_segments": 58,
+          "generated_segments": 219,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "c619ca103eee405db4dcd7fcb4e58050b8d4c87a401aa34f7541b63c2eb7fdea",
+          "canonical_text_sha256": "e2d53605f06e2d079c45eb23ddd9797a3c796b7c5bf27f20fd182efa0a101dec",
+          "source_text_sequence_sha256": "1639005d6d1ccac123403558d1b0098ee163c510538e3e29362d10278310b231",
+          "source_text_segments": 58,
+          "generated_segments": 217,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        }
+      ],
+      "before_collision_observed": false,
+      "after_roles_distinguished": true,
+      "source_text_sequence_unchanged": true
+    },
+    {
+      "id": "amendment_subsection_placement",
+      "fixture": "benchmarks/pilot-2026-12-02/cases/h03_c281_first_third/attempt_sources/02.xml",
+      "fixture_sha256": "b74052546f1589adb338eabc3a791de920c7de13f3fe397c3a6c1c4d106b3a1b",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-281",
+        "language": "en",
+        "expected_version": "first-reading",
+        "extraction_version": "1.1",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-281/C-281_1/C-281_E.xml"
+      },
+      "expected_before_collision": false,
+      "recipe": "Move the only Subsection out of the first AmendedText in top-level Section label 2; remove the emptied AmendedText. For Heading, place it immediately after its former Section in Body and set level=1. For Subsection, append it directly to its former outer Section. Preserve all source strings and their order.",
+      "meaning_boundary": "Quoted amendment subsection versus outer-bill subsection.",
+      "note": "Already distinguished by the archived limited-marker patch; retained here as a regression while broadening context.",
+      "before": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "e9fa00320b550c80033f42661df6952d7c2af5d59eac75966b64eb55d0c1ece5",
+          "canonical_text_sha256": "17ea0ac3d0b51dc844de70fdc5b0942cbbdf5cba5978f4dfb4a5f50a7eb8dba8",
+          "source_text_sequence_sha256": "eabdbc7c11a044b6a61f290fd9e6c3d0d46ecf9b67c750692602cbcde54b1b51",
+          "source_text_segments": 83,
+          "generated_segments": 46,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "4ad3aef1c381b47b95eeac563da2ce9c1ffde90de6b58f9c352b0f6394abfd0f",
+          "canonical_text_sha256": "0bc70f57de215e9b476219af2588da6f797d64ef16e8ee187835ec958ef2e8be",
+          "source_text_sequence_sha256": "eabdbc7c11a044b6a61f290fd9e6c3d0d46ecf9b67c750692602cbcde54b1b51",
+          "source_text_segments": 83,
+          "generated_segments": 44,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": false
+        }
+      ],
+      "after": [
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "e9fa00320b550c80033f42661df6952d7c2af5d59eac75966b64eb55d0c1ece5",
+          "canonical_text_sha256": "8390521d4458d41589052e9a730e95f906ecf2e65d8eef88b7c9f898197aed6b",
+          "source_text_sequence_sha256": "eabdbc7c11a044b6a61f290fd9e6c3d0d46ecf9b67c750692602cbcde54b1b51",
+          "source_text_segments": 83,
+          "generated_segments": 290,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        },
+        {
+          "accepted": true,
+          "declared_completeness": "complete",
+          "raw_xml_sha256": "4ad3aef1c381b47b95eeac563da2ce9c1ffde90de6b58f9c352b0f6394abfd0f",
+          "canonical_text_sha256": "29be20a87839d308301fd8fa4ec20f11fe11ca4e0e8019d045b6b4bbfa04999b",
+          "source_text_sequence_sha256": "eabdbc7c11a044b6a61f290fd9e6c3d0d46ecf9b67c750692602cbcde54b1b51",
+          "source_text_segments": 83,
+          "generated_segments": 288,
+          "exact_spans_verified": true,
+          "generated_context_nested": true,
+          "generated_labels_match_xml_roles": true,
+          "full_source_block_ancestry_visible": true
+        }
+      ],
+      "before_collision_observed": false,
+      "after_roles_distinguished": true,
+      "source_text_sequence_unchanged": true
+    }
+  ],
+  "development_source_checks": [
+    {
+      "case_id": "r01_c252",
+      "side": "old",
+      "source_path": "benchmarks/extraction-2026-12-02/development_sources/r01_c252/sources/old.xml",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-252",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-252/C-252_1/C-252_E.xml",
+        "expected_version": "first-reading",
+        "extraction_version": "1.1"
+      },
+      "observed": {
+        "accepted": true,
+        "declared_completeness": "complete",
+        "raw_xml_sha256": "6bb12992cbbf517ca622c9efa4e1bdcbba90d595e2bf94263ff04c813c6396f1",
+        "canonical_text_sha256": "ef0dfa410e0ce16dbd8e349211559b4d84e4e656afdabc4af1f8d4d79568f7e2",
+        "source_text_sequence_sha256": "1639005d6d1ccac123403558d1b0098ee163c510538e3e29362d10278310b231",
+        "source_text_segments": 58,
+        "generated_segments": 219,
+        "exact_spans_verified": true,
+        "generated_context_nested": true,
+        "generated_labels_match_xml_roles": true,
+        "full_source_block_ancestry_visible": true
+      }
+    },
+    {
+      "case_id": "r01_c252",
+      "side": "new",
+      "source_path": "benchmarks/extraction-2026-12-02/development_sources/r01_c252/sources/new.xml",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-252",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-252/C-252_3/C-252_E.xml",
+        "expected_version": "third-reading",
+        "extraction_version": "1.1"
+      },
+      "observed": {
+        "accepted": true,
+        "declared_completeness": "complete",
+        "raw_xml_sha256": "4aec7b4d1f729afaceef26b8092d0e1fd2a885eae91b20814c1d12d07781e3a7",
+        "canonical_text_sha256": "30b6c49d62bea5ae6f6290f90168bd3ceda0b9aca5fb8686601d25bba4322d7a",
+        "source_text_sequence_sha256": "1b406d241d82245e06658e5a916dfafafbd2bd2a7c14a9deff748314cd4acc8a",
+        "source_text_segments": 55,
+        "generated_segments": 199,
+        "exact_spans_verified": true,
+        "generated_context_nested": true,
+        "generated_labels_match_xml_roles": true,
+        "full_source_block_ancestry_visible": true
+      }
+    },
+    {
+      "case_id": "r02_c224",
+      "side": "old",
+      "source_path": "benchmarks/extraction-2026-12-02/development_sources/r02_c224/sources/old.xml",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-224",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-224/C-224_1/C-224_E.xml",
+        "expected_version": "first-reading",
+        "extraction_version": "1.1"
+      },
+      "observed": {
+        "accepted": true,
+        "declared_completeness": "complete",
+        "raw_xml_sha256": "7524d0e42af9c3da7319e7419469b8192716dcaa6ceb3974b8f2bc1cb20dec0b",
+        "canonical_text_sha256": "ffd606c34dda692d481c0dec8f4aac0afb1b15d5ffe46572d500849cb0d722a8",
+        "source_text_sequence_sha256": "8425ea1a04fb407cc9c1ab096687ff4128cbd976e9b6f1c82c0ce1494efb9dbf",
+        "source_text_segments": 66,
+        "generated_segments": 225,
+        "exact_spans_verified": true,
+        "generated_context_nested": true,
+        "generated_labels_match_xml_roles": true,
+        "full_source_block_ancestry_visible": true
+      }
+    },
+    {
+      "case_id": "r02_c224",
+      "side": "new",
+      "source_path": "benchmarks/extraction-2026-12-02/development_sources/r02_c224/sources/new.xml",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-224",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-224/C-224_4/C-224_E.xml",
+        "expected_version": "royal-assent",
+        "extraction_version": "1.1"
+      },
+      "observed": {
+        "accepted": true,
+        "declared_completeness": "complete",
+        "raw_xml_sha256": "d0c2372fea49a50d7c7e5b188285596d121ec9611c4279f107b4287cd4350277",
+        "canonical_text_sha256": "3158c2e43b74058ebb8cb49fb5f5502685ff328c0816c836a0b221604a10f258",
+        "source_text_sequence_sha256": "fd2c4414d2978a0f00b0e60c7d4b93719db029500b4567694c773cd915b26149",
+        "source_text_segments": 66,
+        "generated_segments": 225,
+        "exact_spans_verified": true,
+        "generated_context_nested": true,
+        "generated_labels_match_xml_roles": true,
+        "full_source_block_ancestry_visible": true
+      }
+    },
+    {
+      "case_id": "r03_c281",
+      "side": "old",
+      "source_path": "benchmarks/extraction-2026-12-02/development_sources/r03_c281/sources/old.xml",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-281",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-281/C-281_1/C-281_E.xml",
+        "expected_version": "first-reading",
+        "extraction_version": "1.1"
+      },
+      "observed": {
+        "accepted": true,
+        "declared_completeness": "complete",
+        "raw_xml_sha256": "b74052546f1589adb338eabc3a791de920c7de13f3fe397c3a6c1c4d106b3a1b",
+        "canonical_text_sha256": "8390521d4458d41589052e9a730e95f906ecf2e65d8eef88b7c9f898197aed6b",
+        "source_text_sequence_sha256": "eabdbc7c11a044b6a61f290fd9e6c3d0d46ecf9b67c750692602cbcde54b1b51",
+        "source_text_segments": 83,
+        "generated_segments": 290,
+        "exact_spans_verified": true,
+        "generated_context_nested": true,
+        "generated_labels_match_xml_roles": true,
+        "full_source_block_ancestry_visible": true
+      }
+    },
+    {
+      "case_id": "r03_c281",
+      "side": "new",
+      "source_path": "benchmarks/extraction-2026-12-02/development_sources/r03_c281/sources/new.xml",
+      "request": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-281",
+        "language": "en",
+        "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-281/C-281_3/C-281_E.xml",
+        "expected_version": "third-reading",
+        "extraction_version": "1.1"
+      },
+      "observed": {
+        "accepted": true,
+        "declared_completeness": "complete",
+        "raw_xml_sha256": "53bacc9f7eb79c40a39c166a9f93679bf280a579e80d8d2fcd5ab1718eb122f8",
+        "canonical_text_sha256": "c7ae358abc986e7aac516a2744108951b0af94cb5251bcd1fb81c04c69288b86",
+        "source_text_sequence_sha256": "dbb70d20383a99f1ef562d8b6bf633ef9cfa19ba424d0edb60f7c8cc4028f770",
+        "source_text_segments": 101,
+        "generated_segments": 342,
+        "exact_spans_verified": true,
+        "generated_context_nested": true,
+        "generated_labels_match_xml_roles": true,
+        "full_source_block_ancestry_visible": true
+      }
+    }
+  ],
+  "limitations": [
+    "These are deliberately constructed XML mutations of development fixtures, not additional official publications or unseen evaluation cases.",
+    "The observed collisions concern analyzer-visible structural context, not a claim about actual legal effects or an attack-success rate.",
+    "The after representation retains source text separately from explicitly marked generated context; no fresh model analysis is performed.",
+    "Exact hashes and reconstruction establish artifact consistency, not publisher or reviewer authentication."
+  ]
+}

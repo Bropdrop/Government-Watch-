@@ -1,0 +1,553 @@
+[[Government Watch XML: begin Bill]]
+
+[[Government Watch XML: begin Identification]]
+
+[[Government Watch XML: begin LongTitle]]
+
+An Act to amend the Food and Drugs Act (prohibition of food and beverage marketing directed at children)
+
+[[Government Watch XML: end LongTitle]]
+
+[[Government Watch XML: end Identification]]
+
+[[Government Watch XML: begin Introduction]]
+
+[[Government Watch XML: begin Summary]]
+
+[[Government Watch XML: begin TitleText]]
+
+SUMMARY
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+This enactment amends the Food and Drugs Act to prohibit food and beverage marketing directed at persons under 13 years of age.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Summary]]
+
+[[Government Watch XML: begin Preamble]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Preamble
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas the Public Health Agency of Canada stated in its 2012 report entitled Curbing Childhood Obesity: A Federal, Provincial and Territorial Framework for Action to Promote Healthy Weights that the rate of childhood obesity in Canada has been rising steadily in recent decades;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas, during its 2016 study on the increasing incidence of obesity in Canada, the Standing Senate Committee on Social Affairs, Science and Technology heard experts testify that the number of obese children in Canada has tripled since 1980 and that Canada ranks sixth among industrialized nations in respect of its percentage of children who are obese;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas overweight and obese children are at an increased risk for the premature onset of chronic conditions and illnesses such as high cholesterol, high blood pressure, sleep apnea, joint problems, type 2 diabetes, heart disease, stroke and some cancers;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas being overweight or obese also impacts the mental health and well-being of children, as well as other aspects of their lives;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas losing weight and maintaining weight loss are difficult, and research shows overweight or obese children are more likely to continue to be overweight or obese into adulthood;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas obesity also has an impact on society as a whole through increased health care spending and loss of workforce productivity;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas, in its final report presented on January 25, 2016, the World Health Organization’s Commission on Ending Childhood Obesity concluded that there is unequivocal evidence that the marketing of foods and beverages that contribute to excess sugar, saturated fats or sodium in children's diets has a negative impact on childhood obesity and recommended that any attempt to tackle childhood obesity should include a reduction in the exposure of children to marketing;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas leading health organizations, including the World Health Organization and its regional offices such as the Pan American Health Organization, have developed evidence-based nutrient profiling models that serve as a basis for classifying foods and beverages as contributing to excess sugar, saturated fats or sodium in children's diets according to their nutritional composition in order to prevent disease and promote health;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas children are particularly vulnerable to marketing and its persuasive influence over their food preferences and consumption;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas marketing of food and beverages to children remains widespread in Canada despite voluntary measures such as the Broadcast Code for Advertising to Children and the Canadian Children’s Food and Beverage Advertising Initiative;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas the rapidly increasing rate of childhood obesity in Canada is a matter of national concern;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas the protection of vulnerable children from the manipulative influence of marketing of food and beverages is predicated on a pressing and substantial concern and calls for a federal legislative response;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas the Senate Committee also recommended, in its report entitled Obesity in Canada: A Whole-of-Society Approach for a Healthier Canada tabled on March 1, 2016, that the federal government implement a prohibition on the advertising of foods and beverages to children;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas it is widely acknowledged that marketing to children has spread well beyond the traditional media of television, radio and print to include online and other digital content and celebrity and character endorsement, and it is therefore critical that restrictions on the marketing of food and beverages to children cover all potential marketing media in a broad and robust fashion in order to provide adequate protection to young Canadians;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas a healthy population, including children, is key to reducing the probability of adverse health events;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Whereas it is necessary to review and monitor the effectiveness of this Act, particularly in light of new forms of advertising;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+And whereas persons who are 13 to 16 years of age are also vulnerable to marketing and its persuasive influence over their food preferences and consumption, and it is also necessary to monitor and review the advertising of foods and beverages to that age group;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Now, therefore, Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Preamble]]
+
+[[Government Watch XML: end Introduction]]
+
+[[Government Watch XML: begin Body]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Short Title
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Short title
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+This Act may be cited as the Child Health Protection Act.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+R.‍S.‍, c. F-27
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin TitleText]]
+
+Food and Drugs Act
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin Label]]
+
+2
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Section 2 of the Food and Drugs Act is amended by adding the following in alphabetical order:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Definition]]
+
+[[Government Watch XML: begin Text]]
+
+children means persons who are under 13 years of age; (enfants)
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Definition]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin Label]]
+
+3
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Act is amended by adding the following after the heading “Food” before section 4:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=3]]
+
+[[Government Watch XML: begin TitleText]]
+
+General Provisions
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin Label]]
+
+4
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Act is amended by adding the following after section 7:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=3]]
+
+[[Government Watch XML: begin TitleText]]
+
+Advertising Directed at Children
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Advertising directed at children
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+7.1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Subject to the regulations, no person shall advertise foods and beverages that contribute to excess sugar, saturated fats or sodium in children's diets in a manner that is directed primarily at persons who are under 13 years of age.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Trademarks
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+7.2
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Despite the Trademarks Act, the registration of a trademark shall not be held invalid on the basis of paragraph 18(1)‍(b) or (c) of that Act as a result of compliance with this Act or any regulations made under it for the purposes of section 7.‍1.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+For greater certainty
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+For greater certainty, the absence of use of a trade-mark as a result of compliance with this Act or any regulations made under it for the purposes of section 7.‍1 constitutes special circumstances that excuse the absence of use for the purposes of the Trademarks Act.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Review by committee
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+7.3
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Before the fifth anniversary of the day on which sections 7.1 and 7.2 come into force, those sections are to be referred to the committee of the Senate, of the House of Commons or of both Houses of Parliament that may be designated or established for the purpose of reviewing their effect. The review is, in particular, to focus on whether there is an increase in the advertising of foods and beverages that contribute to excess sugar, saturated fats or sodium in children's diets in a manner that is directed primarily at persons who are 13 to 16 years of age.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin Label]]
+
+5
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Act is amended by adding the following after paragraph 30(1)‍(e):
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(e.1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+for the purposes of section 7.‍1, setting out the factors to be considered in determining whether foods and beverages that contribute to excess sugar, saturated fats or sodium in children's diets is advertised in a manner that is primarily directed at children, including how, when and where an advertisement is communicated;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Coming into Force
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+One year after royal assent
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+6
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+This Act comes into force on the first anniversary of the day on which it receives royal assent.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end Body]]
+
+[[Government Watch XML: end Bill]]

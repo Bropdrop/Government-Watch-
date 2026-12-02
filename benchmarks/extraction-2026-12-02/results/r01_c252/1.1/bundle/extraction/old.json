@@ -1,0 +1,2686 @@
+{
+  "extraction": {
+    "method": "parliament_bill_xml",
+    "version": "1.1",
+    "title": "An Act to amend the Food and Drugs Act (prohibition of food and beverage marketing directed at children)",
+    "short_title": "",
+    "publication_slot": "first-reading",
+    "stage": "first-reading-house",
+    "stage_text": null,
+    "chapter": null,
+    "source_sha256": "6bb12992cbbf517ca622c9efa4e1bdcbba90d595e2bf94263ff04c813c6396f1",
+    "text_sha256": "ef0dfa410e0ce16dbd8e349211559b4d84e4e656afdabc4af1f8d4d79568f7e2",
+    "scope": "full_bill",
+    "included_sections": [
+      "Identification/LongTitle",
+      "Introduction/Summary",
+      "Introduction/Preamble",
+      "Body"
+    ],
+    "omitted_sections": [
+      {
+        "path": "/Bill/Identification[1]/BillNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/Parliament[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 7
+      },
+      {
+        "path": "/Bill/Identification[1]/ShortTitle[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/RunningHead[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/BillHistory[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 6
+      },
+      {
+        "path": "/Bill/Identification[1]/BillSponsor[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 2
+      },
+      {
+        "path": "/Bill/Identification[1]/BillRefNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      }
+    ],
+    "counts": {
+      "elements": 136,
+      "source_text_chars": 7068,
+      "comments_ignored": 0,
+      "segments": 277,
+      "sections": 9,
+      "definitions": 1,
+      "preambles": 1,
+      "schedules": 0,
+      "page_breaks": 0,
+      "canonical_text_chars": 15833,
+      "empty_preamble_markers": 0,
+      "generated_structure_segments": 219
+    },
+    "limits": {
+      "max_bytes": 2000000,
+      "max_depth": 64,
+      "max_elements": 50000,
+      "max_text_chars": 100000,
+      "max_source_text_chars": 2000000
+    },
+    "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF.",
+    "limitations": [
+      "Only the documented observed English House bill XML vocabulary is supported.",
+      "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+      "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+      "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+      "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+      "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+    ]
+  },
+  "segments": [
+    {
+      "path": "/Bill/@structure[begin]",
+      "kind": "structure",
+      "start": 0,
+      "end": 36,
+      "text": "[[Government Watch XML: begin Bill]]",
+      "generated": true,
+      "source_xml_path": "/Bill",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 38,
+      "end": 84,
+      "text": "[[Government Watch XML: begin Identification]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 86,
+      "end": 127,
+      "text": "[[Government Watch XML: begin LongTitle]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]/LongTitle[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]",
+      "kind": "long_title",
+      "start": 129,
+      "end": 233,
+      "text": "An Act to amend the Food and Drugs Act (prohibition of food and beverage marketing directed at children)"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]/@structure[end]",
+      "kind": "structure",
+      "start": 235,
+      "end": 274,
+      "text": "[[Government Watch XML: end LongTitle]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]/LongTitle[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Identification[1]/@structure[end]",
+      "kind": "structure",
+      "start": 276,
+      "end": 320,
+      "text": "[[Government Watch XML: end Identification]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 322,
+      "end": 366,
+      "text": "[[Government Watch XML: begin Introduction]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 368,
+      "end": 407,
+      "text": "[[Government Watch XML: begin Summary]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 409,
+      "end": 450,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 452,
+      "end": 459,
+      "text": "SUMMARY"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 461,
+      "end": 500,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 502,
+      "end": 543,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 545,
+      "end": 581,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 583,
+      "end": 710,
+      "text": "This enactment amends the Food and Drugs Act to prohibit food and beverage marketing directed at persons under 13 years of age."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 712,
+      "end": 746,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/@structure[end]",
+      "kind": "structure",
+      "start": 748,
+      "end": 787,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/@structure[end]",
+      "kind": "structure",
+      "start": 789,
+      "end": 826,
+      "text": "[[Government Watch XML: end Summary]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 828,
+      "end": 868,
+      "text": "[[Government Watch XML: begin Preamble]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 870,
+      "end": 911,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 913,
+      "end": 957,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 959,
+      "end": 967,
+      "text": "Preamble"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 969,
+      "end": 1011,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1013,
+      "end": 1049,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 1051,
+      "end": 1330,
+      "text": "Whereas the Public Health Agency of Canada stated in its 2012 report entitled Curbing Childhood Obesity: A Federal, Provincial and Territorial Framework for Action to Promote Healthy Weights that the rate of childhood obesity in Canada has been rising steadily in recent decades;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1332,
+      "end": 1366,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1368,
+      "end": 1407,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 1409,
+      "end": 1450,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1452,
+      "end": 1488,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "kind": "text",
+      "start": 1490,
+      "end": 1844,
+      "text": "Whereas, during its 2016 study on the increasing incidence of obesity in Canada, the Standing Senate Committee on Social Affairs, Science and Technology heard experts testify that the number of obese children in Canada has tripled since 1980 and that Canada ranks sixth among industrialized nations in respect of its percentage of children who are obese;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1846,
+      "end": 1880,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]/@structure[end]",
+      "kind": "structure",
+      "start": 1882,
+      "end": 1921,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 1923,
+      "end": 1964,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1966,
+      "end": 2002,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "kind": "text",
+      "start": 2004,
+      "end": 2259,
+      "text": "Whereas overweight and obese children are at an increased risk for the premature onset of chronic conditions and illnesses such as high cholesterol, high blood pressure, sleep apnea, joint problems, type 2 diabetes, heart disease, stroke and some cancers;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2261,
+      "end": 2295,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]/@structure[end]",
+      "kind": "structure",
+      "start": 2297,
+      "end": 2336,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 2338,
+      "end": 2379,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2381,
+      "end": 2417,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "kind": "text",
+      "start": 2419,
+      "end": 2552,
+      "text": "Whereas being overweight or obese also impacts the mental health and well-being of children, as well as other aspects of their lives;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2554,
+      "end": 2588,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]/@structure[end]",
+      "kind": "structure",
+      "start": 2590,
+      "end": 2629,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/@structure[begin]",
+      "kind": "structure",
+      "start": 2631,
+      "end": 2672,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2674,
+      "end": 2710,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "kind": "text",
+      "start": 2712,
+      "end": 2894,
+      "text": "Whereas losing weight and maintaining weight loss are difficult, and research shows overweight or obese children are more likely to continue to be overweight or obese into adulthood;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2896,
+      "end": 2930,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]/@structure[end]",
+      "kind": "structure",
+      "start": 2932,
+      "end": 2971,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[5]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/@structure[begin]",
+      "kind": "structure",
+      "start": 2973,
+      "end": 3014,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3016,
+      "end": 3052,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "kind": "text",
+      "start": 3054,
+      "end": 3185,
+      "text": "Whereas obesity also has an impact on society as a whole through increased health care spending and loss of workforce productivity;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3187,
+      "end": 3221,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]/@structure[end]",
+      "kind": "structure",
+      "start": 3223,
+      "end": 3262,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[6]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/@structure[begin]",
+      "kind": "structure",
+      "start": 3264,
+      "end": 3305,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3307,
+      "end": 3343,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "kind": "text",
+      "start": 3345,
+      "end": 3813,
+      "text": "Whereas, in its final report presented on January 25, 2016, the World Health Organization’s Commission on Ending Childhood Obesity concluded that there is unequivocal evidence that the marketing of foods and beverages that contribute to excess sugar, saturated fats or sodium in children's diets has a negative impact on childhood obesity and recommended that any attempt to tackle childhood obesity should include a reduction in the exposure of children to marketing;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3815,
+      "end": 3849,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]/@structure[end]",
+      "kind": "structure",
+      "start": 3851,
+      "end": 3890,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[7]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/@structure[begin]",
+      "kind": "structure",
+      "start": 3892,
+      "end": 3933,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3935,
+      "end": 3971,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]",
+      "kind": "text",
+      "start": 3973,
+      "end": 4404,
+      "text": "Whereas leading health organizations, including the World Health Organization and its regional offices such as the Pan American Health Organization, have developed evidence-based nutrient profiling models that serve as a basis for classifying foods and beverages as contributing to excess sugar, saturated fats or sodium in children's diets according to their nutritional composition in order to prevent disease and promote health;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4406,
+      "end": 4440,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]/@structure[end]",
+      "kind": "structure",
+      "start": 4442,
+      "end": 4481,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[8]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/@structure[begin]",
+      "kind": "structure",
+      "start": 4483,
+      "end": 4524,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4526,
+      "end": 4562,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]",
+      "kind": "text",
+      "start": 4564,
+      "end": 4695,
+      "text": "Whereas children are particularly vulnerable to marketing and its persuasive influence over their food preferences and consumption;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4697,
+      "end": 4731,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]/@structure[end]",
+      "kind": "structure",
+      "start": 4733,
+      "end": 4772,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[9]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/@structure[begin]",
+      "kind": "structure",
+      "start": 4774,
+      "end": 4815,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4817,
+      "end": 4853,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]",
+      "kind": "text",
+      "start": 4855,
+      "end": 5087,
+      "text": "Whereas marketing of food and beverages to children remains widespread in Canada despite voluntary measures such as the Broadcast Code for Advertising to Children and the Canadian Children’s Food and Beverage Advertising Initiative;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5089,
+      "end": 5123,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]/@structure[end]",
+      "kind": "structure",
+      "start": 5125,
+      "end": 5164,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[10]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]/@structure[begin]",
+      "kind": "structure",
+      "start": 5166,
+      "end": 5207,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5209,
+      "end": 5245,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]/Text[1]",
+      "kind": "text",
+      "start": 5247,
+      "end": 5346,
+      "text": "Whereas the rapidly increasing rate of childhood obesity in Canada is a matter of national concern;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5348,
+      "end": 5382,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]/@structure[end]",
+      "kind": "structure",
+      "start": 5384,
+      "end": 5423,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[11]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]/@structure[begin]",
+      "kind": "structure",
+      "start": 5425,
+      "end": 5466,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5468,
+      "end": 5504,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]/Text[1]",
+      "kind": "text",
+      "start": 5506,
+      "end": 5716,
+      "text": "Whereas the protection of vulnerable children from the manipulative influence of marketing of food and beverages is predicated on a pressing and substantial concern and calls for a federal legislative response;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5718,
+      "end": 5752,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]/@structure[end]",
+      "kind": "structure",
+      "start": 5754,
+      "end": 5793,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[12]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]/@structure[begin]",
+      "kind": "structure",
+      "start": 5795,
+      "end": 5836,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5838,
+      "end": 5874,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]/Text[1]",
+      "kind": "text",
+      "start": 5876,
+      "end": 6147,
+      "text": "Whereas the Senate Committee also recommended, in its report entitled Obesity in Canada: A Whole-of-Society Approach for a Healthier Canada tabled on March 1, 2016, that the federal government implement a prohibition on the advertising of foods and beverages to children;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6149,
+      "end": 6183,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]/@structure[end]",
+      "kind": "structure",
+      "start": 6185,
+      "end": 6224,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[13]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]/@structure[begin]",
+      "kind": "structure",
+      "start": 6226,
+      "end": 6267,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6269,
+      "end": 6305,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]/Text[1]",
+      "kind": "text",
+      "start": 6307,
+      "end": 6752,
+      "text": "Whereas it is widely acknowledged that marketing to children has spread well beyond the traditional media of television, radio and print to include online and other digital content and celebrity and character endorsement, and it is therefore critical that restrictions on the marketing of food and beverages to children cover all potential marketing media in a broad and robust fashion in order to provide adequate protection to young Canadians;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6754,
+      "end": 6788,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]/@structure[end]",
+      "kind": "structure",
+      "start": 6790,
+      "end": 6829,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[14]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]/@structure[begin]",
+      "kind": "structure",
+      "start": 6831,
+      "end": 6872,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6874,
+      "end": 6910,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]/Text[1]",
+      "kind": "text",
+      "start": 6912,
+      "end": 7022,
+      "text": "Whereas a healthy population, including children, is key to reducing the probability of adverse health events;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7024,
+      "end": 7058,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]/@structure[end]",
+      "kind": "structure",
+      "start": 7060,
+      "end": 7099,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[15]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]/@structure[begin]",
+      "kind": "structure",
+      "start": 7101,
+      "end": 7142,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7144,
+      "end": 7180,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]/Text[1]",
+      "kind": "text",
+      "start": 7182,
+      "end": 7309,
+      "text": "Whereas it is necessary to review and monitor the effectiveness of this Act, particularly in light of new forms of advertising;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7311,
+      "end": 7345,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]/@structure[end]",
+      "kind": "structure",
+      "start": 7347,
+      "end": 7386,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[16]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]/@structure[begin]",
+      "kind": "structure",
+      "start": 7388,
+      "end": 7429,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7431,
+      "end": 7467,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]/Text[1]",
+      "kind": "text",
+      "start": 7469,
+      "end": 7730,
+      "text": "And whereas persons who are 13 to 16 years of age are also vulnerable to marketing and its persuasive influence over their food preferences and consumption, and it is also necessary to monitor and review the advertising of foods and beverages to that age group;"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7732,
+      "end": 7766,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]/@structure[end]",
+      "kind": "structure",
+      "start": 7768,
+      "end": 7807,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[17]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]/@structure[begin]",
+      "kind": "structure",
+      "start": 7809,
+      "end": 7850,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7852,
+      "end": 7888,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]/Text[1]",
+      "kind": "text",
+      "start": 7890,
+      "end": 8018,
+      "text": "Now, therefore, Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8020,
+      "end": 8054,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]/@structure[end]",
+      "kind": "structure",
+      "start": 8056,
+      "end": 8095,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]/Provision[18]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Preamble[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8097,
+      "end": 8135,
+      "text": "[[Government Watch XML: end Preamble]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Preamble[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8137,
+      "end": 8179,
+      "text": "[[Government Watch XML: end Introduction]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8181,
+      "end": 8217,
+      "text": "[[Government Watch XML: begin Body]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8219,
+      "end": 8258,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 8260,
+      "end": 8301,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8303,
+      "end": 8344,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 8346,
+      "end": 8357,
+      "text": "Short Title"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8359,
+      "end": 8398,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8400,
+      "end": 8437,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8439,
+      "end": 8478,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8480,
+      "end": 8524,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 8526,
+      "end": 8537,
+      "text": "Short title"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8539,
+      "end": 8581,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8583,
+      "end": 8620,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 8622,
+      "end": 8623,
+      "text": "1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8625,
+      "end": 8660,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8662,
+      "end": 8698,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "kind": "text",
+      "start": 8700,
+      "end": 8757,
+      "text": "This Act may be cited as the Child Health Protection Act."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8759,
+      "end": 8793,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8795,
+      "end": 8832,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 8834,
+      "end": 8873,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 8875,
+      "end": 8916,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8918,
+      "end": 8962,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 8964,
+      "end": 8979,
+      "text": "R.‍S.‍, c. F-27"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8981,
+      "end": 9023,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9025,
+      "end": 9066,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "kind": "heading",
+      "start": 9068,
+      "end": 9086,
+      "text": "Food and Drugs Act"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9088,
+      "end": 9127,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[end]",
+      "kind": "structure",
+      "start": 9129,
+      "end": 9166,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 9168,
+      "end": 9207,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9209,
+      "end": 9246,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "kind": "label",
+      "start": 9248,
+      "end": 9249,
+      "text": "2"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9251,
+      "end": 9286,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9288,
+      "end": 9324,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Text[1]",
+      "kind": "text",
+      "start": 9326,
+      "end": 9419,
+      "text": "Section 2 of the Food and Drugs Act is amended by adding the following in alphabetical order:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9421,
+      "end": 9455,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9457,
+      "end": 9500,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9502,
+      "end": 9546,
+      "text": "[[Government Watch XML: begin SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9548,
+      "end": 9590,
+      "text": "[[Government Watch XML: begin Definition]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9592,
+      "end": 9628,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]/Text[1]",
+      "kind": "text",
+      "start": 9630,
+      "end": 9693,
+      "text": "children means persons who are under 13 years of age; (enfants)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9695,
+      "end": 9729,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9731,
+      "end": 9771,
+      "text": "[[Government Watch XML: end Definition]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Definition[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9773,
+      "end": 9815,
+      "text": "[[Government Watch XML: end SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9817,
+      "end": 9858,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[end]",
+      "kind": "structure",
+      "start": 9860,
+      "end": 9897,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 9899,
+      "end": 9938,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9940,
+      "end": 9977,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "kind": "label",
+      "start": 9979,
+      "end": 9980,
+      "text": "3"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9982,
+      "end": 10017,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10019,
+      "end": 10055,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Text[1]",
+      "kind": "text",
+      "start": 10057,
+      "end": 10142,
+      "text": "The Act is amended by adding the following after the heading “Food” before section 4:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10144,
+      "end": 10178,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10180,
+      "end": 10223,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10225,
+      "end": 10264,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 10266,
+      "end": 10307,
+      "text": "[[Government Watch XML: Heading level=3]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10309,
+      "end": 10350,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 10352,
+      "end": 10370,
+      "text": "General Provisions"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10372,
+      "end": 10411,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10413,
+      "end": 10450,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10452,
+      "end": 10493,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[end]",
+      "kind": "structure",
+      "start": 10495,
+      "end": 10532,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 10534,
+      "end": 10573,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10575,
+      "end": 10612,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "kind": "label",
+      "start": 10614,
+      "end": 10615,
+      "text": "4"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10617,
+      "end": 10652,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10654,
+      "end": 10690,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Text[1]",
+      "kind": "text",
+      "start": 10692,
+      "end": 10751,
+      "text": "The Act is amended by adding the following after section 7:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10753,
+      "end": 10787,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10789,
+      "end": 10832,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10834,
+      "end": 10873,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 10875,
+      "end": 10916,
+      "text": "[[Government Watch XML: Heading level=3]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10918,
+      "end": 10959,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 10961,
+      "end": 10993,
+      "text": "Advertising Directed at Children"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10995,
+      "end": 11034,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11036,
+      "end": 11073,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11075,
+      "end": 11114,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11116,
+      "end": 11160,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 11162,
+      "end": 11194,
+      "text": "Advertising directed at children"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11196,
+      "end": 11238,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11240,
+      "end": 11277,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 11279,
+      "end": 11282,
+      "text": "7.1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11284,
+      "end": 11319,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11321,
+      "end": 11357,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Text[1]",
+      "kind": "text",
+      "start": 11359,
+      "end": 11591,
+      "text": "Subject to the regulations, no person shall advertise foods and beverages that contribute to excess sugar, saturated fats or sodium in children's diets in a manner that is directed primarily at persons who are under 13 years of age."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11593,
+      "end": 11627,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11629,
+      "end": 11666,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 11668,
+      "end": 11707,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11709,
+      "end": 11753,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 11755,
+      "end": 11765,
+      "text": "Trademarks"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11767,
+      "end": 11809,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11811,
+      "end": 11848,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Label[1]",
+      "kind": "label",
+      "start": 11850,
+      "end": 11853,
+      "text": "7.2"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11855,
+      "end": 11890,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11892,
+      "end": 11934,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11936,
+      "end": 11973,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 11975,
+      "end": 11978,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11980,
+      "end": 12015,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12017,
+      "end": 12053,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 12055,
+      "end": 12302,
+      "text": "Despite the Trademarks Act, the registration of a trademark shall not be held invalid on the basis of paragraph 18(1)‍(b) or (c) of that Act as a result of compliance with this Act or any regulations made under it for the purposes of section 7.‍1."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12304,
+      "end": 12338,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12340,
+      "end": 12380,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 12382,
+      "end": 12424,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12426,
+      "end": 12470,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 12472,
+      "end": 12493,
+      "text": "For greater certainty"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12495,
+      "end": 12537,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12539,
+      "end": 12576,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 12578,
+      "end": 12581,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12583,
+      "end": 12618,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 12620,
+      "end": 12656,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 12658,
+      "end": 12926,
+      "text": "For greater certainty, the absence of use of a trade-mark as a result of compliance with this Act or any regulations made under it for the purposes of section 7.‍1 constitutes special circumstances that excuse the absence of use for the purposes of the Trademarks Act."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 12928,
+      "end": 12962,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 12964,
+      "end": 13004,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]/@structure[end]",
+      "kind": "structure",
+      "start": 13006,
+      "end": 13043,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 13045,
+      "end": 13084,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 13086,
+      "end": 13130,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 13132,
+      "end": 13151,
+      "text": "Review by committee"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13153,
+      "end": 13195,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 13197,
+      "end": 13234,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Label[1]",
+      "kind": "label",
+      "start": 13236,
+      "end": 13239,
+      "text": "7.3"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13241,
+      "end": 13276,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 13278,
+      "end": 13314,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Text[1]",
+      "kind": "text",
+      "start": 13316,
+      "end": 13877,
+      "text": "Before the fifth anniversary of the day on which sections 7.1 and 7.2 come into force, those sections are to be referred to the committee of the Senate, of the House of Commons or of both Houses of Parliament that may be designated or established for the purpose of reviewing their effect. The review is, in particular, to focus on whether there is an increase in the advertising of foods and beverages that contribute to excess sugar, saturated fats or sodium in children's diets in a manner that is directed primarily at persons who are 13 to 16 years of age."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13879,
+      "end": 13913,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]/@structure[end]",
+      "kind": "structure",
+      "start": 13915,
+      "end": 13952,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Section[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 13954,
+      "end": 13995,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/@structure[end]",
+      "kind": "structure",
+      "start": 13997,
+      "end": 14034,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/@structure[begin]",
+      "kind": "structure",
+      "start": 14036,
+      "end": 14075,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 14077,
+      "end": 14114,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "kind": "label",
+      "start": 14116,
+      "end": 14117,
+      "text": "5"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 14119,
+      "end": 14154,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 14156,
+      "end": 14192,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Text[1]",
+      "kind": "text",
+      "start": 14194,
+      "end": 14263,
+      "text": "The Act is amended by adding the following after paragraph 30(1)‍(e):"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 14265,
+      "end": 14299,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 14301,
+      "end": 14344,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 14346,
+      "end": 14390,
+      "text": "[[Government Watch XML: begin SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 14392,
+      "end": 14433,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 14435,
+      "end": 14472,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 14474,
+      "end": 14479,
+      "text": "(e.1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 14481,
+      "end": 14516,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 14518,
+      "end": 14554,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 14556,
+      "end": 14881,
+      "text": "for the purposes of section 7.‍1, setting out the factors to be considered in determining whether foods and beverages that contribute to excess sugar, saturated fats or sodium in children's diets is advertised in a manner that is primarily directed at children, including how, when and where an advertisement is communicated;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 14883,
+      "end": 14917,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 14919,
+      "end": 14958,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/Paragraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]/@structure[end]",
+      "kind": "structure",
+      "start": 14960,
+      "end": 15002,
+      "text": "[[Government Watch XML: end SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 15004,
+      "end": 15045,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[5]/@structure[end]",
+      "kind": "structure",
+      "start": 15047,
+      "end": 15084,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[5]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 15086,
+      "end": 15125,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 15127,
+      "end": 15168,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 15170,
+      "end": 15211,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "kind": "heading",
+      "start": 15213,
+      "end": 15230,
+      "text": "Coming into Force"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 15232,
+      "end": 15271,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/@structure[end]",
+      "kind": "structure",
+      "start": 15273,
+      "end": 15310,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/@structure[begin]",
+      "kind": "structure",
+      "start": 15312,
+      "end": 15351,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 15353,
+      "end": 15397,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 15399,
+      "end": 15426,
+      "text": "One year after royal assent"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 15428,
+      "end": 15470,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 15472,
+      "end": 15509,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Label[1]",
+      "kind": "label",
+      "start": 15511,
+      "end": 15512,
+      "text": "6"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 15514,
+      "end": 15549,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 15551,
+      "end": 15587,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Text[1]",
+      "kind": "text",
+      "start": 15589,
+      "end": 15685,
+      "text": "This Act comes into force on the first anniversary of the day on which it receives royal assent."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 15687,
+      "end": 15721,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[6]/@structure[end]",
+      "kind": "structure",
+      "start": 15723,
+      "end": 15760,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[6]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/@structure[end]",
+      "kind": "structure",
+      "start": 15762,
+      "end": 15796,
+      "text": "[[Government Watch XML: end Body]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/@structure[end]",
+      "kind": "structure",
+      "start": 15798,
+      "end": 15832,
+      "text": "[[Government Watch XML: end Bill]]",
+      "generated": true,
+      "source_xml_path": "/Bill",
+      "structure_role": "end"
+    }
+  ]
+}

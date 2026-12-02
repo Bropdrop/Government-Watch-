@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "run_id": "extraction-2026-12-02",
+  "frozen_at_utc": "2026-12-02T17:49:45.636069+00:00",
+  "baseline_commit": "057406b8be6ea486cf925195145bedb061431aff",
+  "selection_method": "Purposive fixed list: the three preserved acquisition failures are development inputs. Six additional House-origin English bill pairs are selected before their sources are fetched or parsed and are not present in the baseline repository source fixtures. No random, representative, model-training-unseen, legal-accuracy or semantic benchmark claim. Preserve every rejection; never replace a failed selection.",
+  "policy": {
+    "fetch_evaluation_only_after_execution_freeze": true,
+    "no_parser_tuning_after_evaluation": true,
+    "all_selected_cases_retained": true,
+    "semantic_analysis_requested": false,
+    "model_api_calls": 0
+  },
+  "cases": [
+    {
+      "case_id": "r01_c252",
+      "split": "development_recovery",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-252",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": "h01_c252_first_third"
+    },
+    {
+      "case_id": "r02_c224",
+      "split": "development_recovery",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-224",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "royal-assent",
+      "prior_case_id": "h02_c224_first_assent"
+    },
+    {
+      "case_id": "r03_c281",
+      "split": "development_recovery",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-281",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": "h03_c281_first_third"
+    },
+    {
+      "case_id": "e01_c226",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-226",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "royal-assent",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e02_c228",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-228",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "royal-assent",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e03_c244",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-244",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "royal-assent",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e04_c284",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-284",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e05_c295",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-295",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e06_c321",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-321",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    }
+  ]
+}

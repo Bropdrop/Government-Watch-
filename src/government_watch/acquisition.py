@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import shutil
 import stat
 import tempfile
@@ -15,7 +16,7 @@ from typing import Any
 from . import __version__
 from .contracts import ContractError, canonical_hash, load_json_text, read_json, text_hash, validate_pair
 from .parliament_http import OfficialClient, build_document_url, discover_document
-from .parliament_xml import parse_bill_xml
+from .parliament_xml import EXTRACTION_VERSION, SUPPORTED_EXTRACTION_VERSIONS, parse_bill_xml
 
 
 MAX_SOURCE_BYTES = 8_000_000
@@ -45,6 +46,39 @@ def _normalized(value: str) -> str:
     return " ".join(value.split()).casefold()
 
 
+def _cited_short_title(parsed: dict[str, Any]) -> str | None:
+    """Read only the observed top-level short-title clause, not an amendment.
+
+    Some official page titles use the cited short title even when XML's
+    Identification/ShortTitle is empty. A general text search could accidentally
+    match the title of a different Act inside quoted amendment text. Require the
+    first body heading and first direct section's exact source paths instead.
+    """
+    segments = [segment for segment in parsed["segments"] if not segment.get("generated", False)]
+    base = "/Bill/Body[1]"
+    section = base + "/Section[1]"
+
+    def unique(path: str, kind: str) -> tuple[int, str] | None:
+        matches = [(index, segment["text"]) for index, segment in enumerate(segments)
+                   if segment["path"] == path and segment["kind"] == kind]
+        return matches[0] if len(matches) == 1 else None
+
+    heading = unique(base + "/Heading[1]/TitleText[1]", "heading")
+    marginal = unique(section + "/MarginalNote[1]", "marginal_note")
+    label = unique(section + "/Label[1]", "label")
+    direct = [segment for segment in segments
+              if re.fullmatch(re.escape(section) + r"/Text\[[0-9]+\]", segment["path"])]
+    if (heading is None or marginal is None or label is None or len(direct) != 1
+            or heading[0] >= marginal[0] or marginal[0] >= label[0]
+            or " ".join(heading[1].split()) != "Short Title"
+            or " ".join(marginal[1].split()) != "Short title"
+            or label[1] != "1" or direct[0]["kind"] != "text"):
+        return None
+    text = " ".join(direct[0]["text"].split())
+    match = re.fullmatch(r"This Act may be cited as the (.{1,1000} Act)\.", text)
+    return match[1] if match is not None else None
+
+
 def _crosscheck(discovery: dict[str, Any], parsed: dict[str, Any], identity: dict[str, Any]) -> None:
     document = parsed["document"]
     if any(discovery[key] != identity[key] or document[key] != identity[key]
@@ -54,21 +88,40 @@ def _crosscheck(discovery: dict[str, Any], parsed: dict[str, Any], identity: dic
         raise ContractError("Official HTML and XML publication dates disagree")
     if _normalized(discovery["version_label"]) != _normalized(document["version_label"]):
         raise ContractError("Official HTML and XML publication stages disagree")
-    if " ".join(discovery["title"].split()) != " ".join(parsed["extraction"]["title"].split()):
-        raise ContractError("Official HTML and XML bill titles disagree")
+    page_title = " ".join(discovery["title"].split())
+    extraction = parsed["extraction"]
+    if page_title != " ".join(extraction["title"].split()):
+        # Profile 1.0 preserves its original long-title-only behavior. The 1.1
+        # alternative is grounded in an explicitly cited top-level title, never
+        # inferred from a URL, arbitrary matching sentence or unchecked metadata.
+        cited = _cited_short_title(parsed) if extraction["version"] == "1.1" else None
+        metadata_short = " ".join((extraction["short_title"] or "").split())
+        if cited is None or page_title != cited or (metadata_short and metadata_short != cited):
+            raise ContractError("Official HTML and XML bill titles disagree")
 
 
 def _pair(identity: dict[str, Any], versions: dict[str, str], parsed: dict[str, Any]) -> dict[str, Any]:
     identifier = (f"ca-{identity['parliament']}-{identity['session']}-"
                   f"{identity['bill_number'].lower()}-{identity['language']}-"
                   f"{versions['old']}-to-{versions['new']}")
+    profiles = {parsed[side]["extraction"]["version"] for side in ("old", "new")}
+    if len(profiles) != 1:
+        raise ContractError("Comparison publications must use the same extraction profile")
+    description = (
+        "Supported official XML publication: title, substantive introduction and complete "
+        "legislative body; duplicate table of provisions and publication metadata are "
+        "documented separately in the extraction record."
+    )
+    if profiles == {"1.1"}:
+        description += (
+            " Canonical text includes explicitly labeled Government Watch XML structure markers "
+            "for the rendered block tree, source-block roles and heading levels. These are parser-generated context, "
+            "not legislative words; the remaining source-text segments preserve logical XML wording exactly."
+        )
     pair = {
         "schema_version": "1.0", "comparison_id": identifier,
         "jurisdiction": "CA-federal", "comparison_type": "bill_versions", "origin": "supplied",
-        "scope": {"kind": "full_bill", "description":
-                  "Supported official XML publication: title, substantive introduction and complete "
-                  "legislative body; duplicate table of provisions and publication metadata are "
-                  "documented separately in the extraction record."},
+        "scope": {"kind": "full_bill", "description": description},
         "old": parsed["old"]["document"], "new": parsed["new"]["document"],
     }
     validate_pair(pair)
@@ -116,11 +169,14 @@ def list_versions(*, parliament: int, session: int, bill_number: str,
 
 def acquire_pair(*, parliament: int, session: int, bill_number: str,
                  old_version: str, new_version: str, out: str | Path,
-                 language: str = "en", client: Any = None) -> dict[str, Any]:
+                 language: str = "en", client: Any = None,
+                 extraction_version: str = EXTRACTION_VERSION) -> dict[str, Any]:
     """Fetch, bind and reconstruct two official sources before publishing a new bundle."""
     output = Path(out)
     if output.exists() or output.is_symlink():
         raise ContractError("Acquisition output must be a new directory")
+    if not isinstance(extraction_version, str) or extraction_version not in SUPPORTED_EXTRACTION_VERSIONS:
+        raise ContractError("Unsupported acquisition extraction profile version")
     if language != "en":
         raise ContractError("Official XML acquisition currently supports English only")
     if old_version == new_version:
@@ -143,7 +199,8 @@ def acquire_pair(*, parliament: int, session: int, bill_number: str,
             raise ContractError("Requested later publication is not advertised by the official page")
         xml = transport.fetch(discovery["xml_url"], kind="xml")
         parsed[side] = parse_bill_xml(
-            xml.raw, **identity, source_url=discovery["xml_url"], expected_version=versions[side])
+            xml.raw, **identity, source_url=discovery["xml_url"], expected_version=versions[side],
+            extraction_version=extraction_version)
         _crosscheck(discovery, parsed[side], identity)
         text = parsed[side]["document"]["text"].encode("utf-8")
         extraction = _json_bytes({"extraction": parsed[side]["extraction"],
@@ -264,6 +321,16 @@ def verify_bundle(directory: str | Path) -> dict[str, Any]:
     identity = manifest["identity"]
     _keys(identity, {"parliament", "session", "bill_number", "language"}, "acquisition identity")
     _keys(manifest["sources"], {"old", "new"}, "acquisition sources")
+    profiles = {}
+    for side in ("old", "new"):
+        source = manifest["sources"][side]
+        metadata = source.get("extraction_metadata") if isinstance(source, dict) else None
+        version = metadata.get("version") if isinstance(metadata, dict) else None
+        if not isinstance(version, str) or version not in SUPPORTED_EXTRACTION_VERSIONS:
+            raise ContractError("Unsupported retained extraction profile version")
+        profiles[side] = version
+    if profiles["old"] != profiles["new"]:
+        raise ContractError("Comparison publications must use the same extraction profile")
     validate_pair(pair)
     if manifest["pair_sha256"] != canonical_hash(pair):
         raise ContractError("Acquisition pair hash differs from manifest")
@@ -282,7 +349,12 @@ def verify_bundle(directory: str | Path) -> dict[str, Any]:
         _verify_transport_record(source["html"], f"sources/{side}.html", html, url)
         xml = _read_bound(root, f"sources/{side}.xml")
         _verify_transport_record(source["xml"], f"sources/{side}.xml", xml, discovery["xml_url"])
-        parsed[side] = parse_bill_xml(xml, **identity, source_url=discovery["xml_url"], expected_version=versions[side])
+        # Reconstruct historical bundles with their explicit extraction profile.
+        # Unknown/missing versions fail in the parser; no fallback can silently
+        # reinterpret retained evidence using the current profile.
+        parsed[side] = parse_bill_xml(
+            xml, **identity, source_url=discovery["xml_url"], expected_version=versions[side],
+            extraction_version=profiles[side])
         _crosscheck(discovery, parsed[side], identity)
         expected_text = parsed[side]["document"]["text"]
         _keys(source["text"], {"file", "sha256", "unicode_codepoints"}, "extracted-text record")

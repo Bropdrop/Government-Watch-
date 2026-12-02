@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "bundle_type": "parliament_bill_versions",
+  "tool_version": "0.4.0a1",
+  "created_at_utc": "2026-12-02T18:17:15.980689+00:00",
+  "identity": {
+    "parliament": 44,
+    "session": 1,
+    "bill_number": "C-224",
+    "language": "en"
+  },
+  "pair_sha256": "994e744d1d6655d81fff3db1cbcda399583d29d177e578b1be78d8b4beb14d86",
+  "sources": {
+    "old": {
+      "requested_version": "first-reading",
+      "html": {
+        "file": "sources/old.html",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-224/first-reading",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-12-02T16:51:55.194826+00:00",
+        "sha256": "63eebaf11c54d0b04b7650904d0a797a71f5388bb896472008435e176bcb1513",
+        "status": 200,
+        "bytes": 40865
+      },
+      "xml": {
+        "file": "sources/old.xml",
+        "url": "https://www.parl.ca/Content/Bills/441/Private/C-224/C-224_1/C-224_E.xml",
+        "content_type": "text/xml",
+        "retrieved_at_utc": "2026-12-02T16:51:57.978265+00:00",
+        "sha256": "7524d0e42af9c3da7319e7419469b8192716dcaa6ceb3974b8f2bc1cb20dec0b",
+        "status": 200,
+        "bytes": 8102
+      },
+      "text": {
+        "file": "text/old.txt",
+        "sha256": "ffd606c34dda692d481c0dec8f4aac0afb1b15d5ffe46572d500849cb0d722a8",
+        "unicode_codepoints": 14043
+      },
+      "extraction": {
+        "file": "extraction/old.json",
+        "sha256": "310723a3f0b5d7a4c4c00108fba8754b75a0ab30feed437cfb858527d93ef045"
+      },
+      "extraction_metadata": {
+        "method": "parliament_bill_xml",
+        "version": "1.1",
+        "title": "An Act to establish a national framework for the prevention and treatment of cancers linked to firefighting",
+        "short_title": "National Framework on Cancers Linked to Firefighting Act",
+        "publication_slot": "first-reading",
+        "stage": "first-reading-house",
+        "stage_text": null,
+        "chapter": null,
+        "source_sha256": "7524d0e42af9c3da7319e7419469b8192716dcaa6ceb3974b8f2bc1cb20dec0b",
+        "text_sha256": "ffd606c34dda692d481c0dec8f4aac0afb1b15d5ffe46572d500849cb0d722a8",
+        "scope": "full_bill",
+        "included_sections": [
+          "Identification/LongTitle",
+          "Introduction/Summary",
+          "Introduction/Preamble",
+          "Body"
+        ],
+        "omitted_sections": [
+          {
+            "path": "/Bill/Identification[1]/BillNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/Parliament[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 7
+          },
+          {
+            "path": "/Bill/Identification[1]/ShortTitle[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/RunningHead[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/BillHistory[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 6
+          },
+          {
+            "path": "/Bill/Identification[1]/BillSponsor[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 2
+          },
+          {
+            "path": "/Bill/Identification[1]/BillRefNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+            "reason": "empty heading-only preamble Text marker; its marginal heading and following substantive provisions are retained",
+            "element_count": 1
+          }
+        ],
+        "counts": {
+          "elements": 138,
+          "source_text_chars": 5038,
+          "comments_ignored": 0,
+          "segments": 291,
+          "sections": 6,
+          "definitions": 2,
+          "preambles": 1,
+          "schedules": 0,
+          "page_breaks": 0,
+          "canonical_text_chars": 14043,
+          "empty_preamble_markers": 1,
+          "generated_structure_segments": 225
+        },
+        "limits": {
+          "max_bytes": 2000000,
+          "max_depth": 64,
+          "max_elements": 50000,
+          "max_text_chars": 100000,
+          "max_source_text_chars": 2000000
+        },
+        "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF.",
+        "limitations": [
+          "Only the documented observed English House bill XML vocabulary is supported.",
+          "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+          "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+          "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+          "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+          "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+        ]
+      }
+    },
+    "new": {
+      "requested_version": "royal-assent",
+      "html": {
+        "file": "sources/new.html",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-224/royal-assent",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-12-02T17:52:21.546516+00:00",
+        "sha256": "05750365fca6cf84f0a6c22c291cf7ed17c7930b750b0c5d3d0de4f9a11f883e",
+        "status": 200,
+        "bytes": 38730
+      },
+      "xml": {
+        "file": "sources/new.xml",
+        "url": "https://www.parl.ca/Content/Bills/441/Private/C-224/C-224_4/C-224_E.xml",
+        "content_type": "text/xml",
+        "retrieved_at_utc": "2026-12-02T17:52:25.277883+00:00",
+        "sha256": "d0c2372fea49a50d7c7e5b188285596d121ec9611c4279f107b4287cd4350277",
+        "status": 200,
+        "bytes": 8295
+      },
+      "text": {
+        "file": "text/new.txt",
+        "sha256": "3158c2e43b74058ebb8cb49fb5f5502685ff328c0816c836a0b221604a10f258",
+        "unicode_codepoints": 14155
+      },
+      "extraction": {
+        "file": "extraction/new.json",
+        "sha256": "228bff25a2d545ef677e12cf707f5866e91bce7b228445d8b40bea14738757f6"
+      },
+      "extraction_metadata": {
+        "method": "parliament_bill_xml",
+        "version": "1.1",
+        "title": "An Act to establish a national framework for the prevention and treatment of cancers linked to firefighting",
+        "short_title": "National Framework on Cancers Linked to Firefighting Act",
+        "publication_slot": "royal-assent",
+        "stage": "assented-to",
+        "stage_text": null,
+        "chapter": {
+          "year": 2023,
+          "number": 20
+        },
+        "source_sha256": "d0c2372fea49a50d7c7e5b188285596d121ec9611c4279f107b4287cd4350277",
+        "text_sha256": "3158c2e43b74058ebb8cb49fb5f5502685ff328c0816c836a0b221604a10f258",
+        "scope": "full_bill",
+        "included_sections": [
+          "Identification/LongTitle",
+          "Introduction/Summary",
+          "Introduction/Preamble",
+          "Body"
+        ],
+        "omitted_sections": [
+          {
+            "path": "/Bill/Identification[1]/BillNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/Parliament[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 7
+          },
+          {
+            "path": "/Bill/Identification[1]/ShortTitle[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/RunningHead[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/BillHistory[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 6
+          },
+          {
+            "path": "/Bill/Identification[1]/Chapter[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 5
+          },
+          {
+            "path": "/Bill/Identification[1]/BillRefNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+            "reason": "empty heading-only preamble Text marker; its marginal heading and following substantive provisions are retained",
+            "element_count": 1
+          }
+        ],
+        "counts": {
+          "elements": 141,
+          "source_text_chars": 5167,
+          "comments_ignored": 0,
+          "segments": 291,
+          "sections": 6,
+          "definitions": 2,
+          "preambles": 1,
+          "schedules": 0,
+          "page_breaks": 0,
+          "canonical_text_chars": 14155,
+          "empty_preamble_markers": 1,
+          "generated_structure_segments": 225
+        },
+        "limits": {
+          "max_bytes": 2000000,
+          "max_depth": 64,
+          "max_elements": 50000,
+          "max_text_chars": 100000,
+          "max_source_text_chars": 2000000
+        },
+        "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF.",
+        "limitations": [
+          "Only the documented observed English House bill XML vocabulary is supported.",
+          "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+          "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+          "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+          "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+          "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Offline reconstruction checks saved bytes, metadata and extraction consistency; it does not authenticate a publisher signature or the recorded retrieval time.",
+    "Publication stages describe these documents, not current law or commencement.",
+    "The extractor supports a bounded, documented XML vocabulary and rejects unsupported structures.",
+    "No semantic analysis, independent review or model accuracy measurement occurs during acquisition."
+  ]
+}

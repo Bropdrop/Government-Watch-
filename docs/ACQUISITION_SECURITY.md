@@ -119,6 +119,28 @@ encoding declarations and control characters. The dedicated XML extraction
 layer must still validate the complete XML structure, identity, actual stage,
 date, and supported content before making a comparison input.
 
+### Long titles and cited short titles
+
+The acquisition layer also checks HTML/XML title consistency. Extraction
+profile 1.0 retains its original requirement that the page's title match the
+XML long title after whitespace normalization.
+
+Profile 1.1 first applies that same match. If it differs, the only alternative
+is a source-backed short title: the first top-level body heading must read
+`Short Title`; its first section must have marginal note `Short title`, label
+`1`, and exactly one direct text block matching the observed sentence
+`This Act may be cited as the ... Act.` The page title must equal that cited
+title. A nonempty XML Identification/ShortTitle must also agree when this
+fallback is used. The existing long-title match path is unchanged.
+
+This handles the retained C-252, C-224 and C-281 development publications,
+including C-252's empty XML ShortTitle placeholder, without dropping the title
+check. A matching sentence in a quoted amendment, another section, duplicated
+text, or a generated structural segment cannot establish the short title.
+Bill identity, dates, stages, explicit export links and all source/hash checks
+remain required. The test inputs and official URLs are retained under
+`benchmarks/extraction-2026-12-02/development_sources/`.
+
 ## Evidence and remaining limits
 
 `FetchResult` records the canonical URL, unchanged source bytes, content type,

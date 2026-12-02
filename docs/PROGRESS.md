@@ -35,8 +35,29 @@ Five concrete adversarial weaknesses were fixed and preserved as before/after
 observations. Twenty code-defense cases pass; two trust boundaries remain
 explicit. Two fresh auditors rejected misleading exact quotes, including a
 forged system override, and two source/metadata injection controls retained the
-real changes. There are now 204 local tests. This remains a developer alpha,
-without production model API or independent human qualification.
+real changes. That milestone passed 204 local tests.
+
+Milestone 4, version **0.4.0a1**, recovers the three earlier acquisition failures
+using explicit XML profile 1.1. It retains exact source wording and separately
+generated context for the complete rendered block tree. Three structural
+collisions found in an intermediate patch were fixed before freezing execution;
+five targeted comparisons and the archived intermediate parser preserve the
+evidence. The independent assistant development review checked all six XML
+snapshots, 429 source segments and 1,500 generated segments without detecting
+a retention gap within the documented scope.
+
+The six additional bill pairs were selected before retrieval and fetched only
+after code freeze. **Two of six reconstruct: C-244 and C-284.** C-226 and C-228
+reject unsupported attributes, C-295 rejects an unsupported parent-child shape,
+and C-321 fails the HTML/XML title cross-check. The frozen code and all failures
+remain unchanged. Profile 1.0 reconstructs none of these nine selected pairs;
+profile 1.1 reconstructs all three development pairs plus the two additional
+pairs. The splits remain separate in the [extraction results](../benchmarks/extraction-2026-12-02/RESULTS.md).
+The additional source-first review inventoried all twelve XML snapshots before
+reading outputs and found no retention gap in the four successful outputs;
+the four rejected pairs remain unscored for retention.
+There are now **231 local tests**. This remains a developer alpha with limited
+source coverage, without production model API or independent human qualification.
 
 ## Preservation
 
@@ -50,13 +71,21 @@ without production model API or independent human qualification.
 | `13c7b1ac7bac5af68c02dc16df23d4caa5f7742d` | Merged official acquisition/evaluation milestone and benchmark baseline. |
 | `1d2078f01a452e9ec8d632cadd439fb95990468f` | Frozen pilot inputs/references and initial adversarial hardening. |
 | `9be78c0f70b0f65a0a979370b1cd7b77578431d2` | Frozen execution code before fresh pilot generation. |
+| `057406b8be6ea486cf925195145bedb061431aff` | Merged analysis benchmark/security milestone; extraction follow-up baseline. |
+| `5b4c024ecf45f5ac0da122a6c4e16cf1dd18c6a7` | Fixed three development and six additional extraction selections. |
+| `076350824f9cc6f58cb03e4a677126856793330d` | Profile 1.1 production code and extraction scripts frozen before additional source retrieval. |
+| `870113c09e89240febd0aa34973f126e6f399f07` | Execution freeze and development source-retention review recorded before evaluation. |
 
 Later documentation/report checkpoints are recorded in Git history.
 
 ## Next
 
-1. Broaden the XML grammar to address the three retained acquisition failures,
-   then evaluate fresh selected sources instead of replacing the failed pilot cases.
+1. Use the four retained additional-pair failures as the next development inputs.
+   The [read-only diagnosis](../benchmarks/extraction-2026-12-02/failure_diagnosis.md)
+   identifies bounded presentation/inline forms, nested amendment clauses,
+   continued definitions and publication-specific title matching. Add explicit
+   retention, ancestry and ambiguity fixtures; freeze a new execution before
+   retrieving a new evaluation list. Preserve this milestone's 2/6 result unchanged.
 2. Independent human reference annotations and a production-model run with an
    explicit model and bounded budget. No model API requests or credits were used
    during this build; assistant-mediated results are labeled separately.

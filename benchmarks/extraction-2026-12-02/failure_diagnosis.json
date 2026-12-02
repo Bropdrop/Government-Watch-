@@ -1,0 +1,1145 @@
+{
+  "schema_version": "1.0",
+  "kind": "read_only_post_evaluation_failure_diagnosis",
+  "recorded_at_utc": "2026-12-02T18:22:26.734822+00:00",
+  "execution_commit": "076350824f9cc6f58cb03e4a677126856793330d",
+  "summary": {
+    "path": "summary.json",
+    "sha256": "ee73a5a1e1782df05d91e80ccf3df3a6c0ebc7a4885cd70c1138c44b1e54bc35",
+    "bytes": 57907
+  },
+  "frozen_execution": {
+    "path": "execution.json",
+    "sha256": "d7b609c065878f0b5969d46a5bec22ac5c5560b3f9f2ef9966cd115546adcb33",
+    "bytes": 2577
+  },
+  "purpose": "Explain four retained profile1.1 rejections after evaluation. No production change, rerun, rescore, replacement case or claimed recovery.",
+  "method": "Read retained XML/HTML and inventories against frozen1.1 vocabulary; record source paths and hashes. Additional unsupported vocabulary is observed beyond the first guard, without assuming that vocabulary support alone would yield a valid extraction.",
+  "model_api_calls": 0,
+  "network_calls": 0,
+  "cases": [
+    {
+      "case_id": "e01_c226",
+      "recorded_profile": "1.1",
+      "recorded_status": "rejected",
+      "recorded_reason": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning",
+      "recorded_replay_requests": [
+        {
+          "kind": "html",
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/first-reading"
+        },
+        {
+          "kind": "xml",
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-226/C-226_1/C-226_E.xml"
+        }
+      ],
+      "outcome": {
+        "path": "results/e01_c226/outcome.json",
+        "sha256": "0843e88954bcc889e9fc4720aebc8b816ce92a00e6c9d67b0a474502a2d7f872",
+        "bytes": 3920
+      },
+      "source_manifest": {
+        "path": "evaluation_sources/e01_c226/manifest.json",
+        "sha256": "ee134efe5228c82cd2cb0ace6dff108ae01c468a88fdb847398c1889dba96899",
+        "bytes": 5489
+      },
+      "versions": {
+        "old": {
+          "xml": {
+            "path": "evaluation_sources/e01_c226/sources/old.xml",
+            "sha256": "26bf07b48dfc7ebb2ecd2959549846af3685fadd32151519cfdeeb2fb659c79c",
+            "bytes": 7324
+          },
+          "html": {
+            "path": "evaluation_sources/e01_c226/sources/old.html",
+            "sha256": "83e8a11cab6327c592404be4f8d3a3e3184d17d17363452003b60242692e08bd",
+            "bytes": 38172
+          },
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-226/C-226_1/C-226_E.xml",
+          "published_at": "2022-02-02",
+          "discovered_display_title": "National Strategy Respecting Environmental Racism and Environmental Justice Act",
+          "xml_titles": {
+            "LongTitle": {
+              "path": "/Bill/Identification[1]/LongTitle[1]",
+              "logical_text": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice"
+            },
+            "ShortTitle": {
+              "path": "/Bill/Identification[1]/ShortTitle[1]",
+              "logical_text": ""
+            },
+            "RunningHead": {
+              "path": "/Bill/Identification[1]/RunningHead[1]",
+              "logical_text": "National Strategy Respecting Environmental Racism and Environmental Justice Act"
+            }
+          },
+          "html_embedded_publication_titles": [],
+          "unsupported_vocabulary_observations": [
+            {
+              "kind": "unsupported_attribute",
+              "element": "Provision",
+              "attribute": "pointsize",
+              "value": "10",
+              "occurrences": [
+                {
+                  "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+                  "child_tags": [
+                    "Text"
+                  ],
+                  "logical_text_prefix": "Whereas a disproportionate number of people who live in environmentally hazardous areas are members of an Indigenous, racialized or other marginalized community;",
+                  "prefix_truncated": false
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "MarginalNote",
+              "child": "Emphasis",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/MarginalNote[1]/Emphasis[1]"
+                }
+              ]
+            }
+          ]
+        },
+        "new": {
+          "xml": {
+            "path": "evaluation_sources/e01_c226/sources/new.xml",
+            "sha256": "cdd16c3b711a127088aab3823dd7e9d4a89d2ab45b895785f53a241896625b2b",
+            "bytes": 7415
+          },
+          "html": {
+            "path": "evaluation_sources/e01_c226/sources/new.html",
+            "sha256": "7c8aa44d68e41dd9e313708416ca8df421aac5b36a6a5008203d39c1f4efddd9",
+            "bytes": 36907
+          },
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-226/royal-assent",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-226/C-226_4/C-226_E.xml",
+          "published_at": "2024-06-20",
+          "discovered_display_title": "National Strategy Respecting Environmental Racism and Environmental Justice Act",
+          "xml_titles": {
+            "LongTitle": {
+              "path": "/Bill/Identification[1]/LongTitle[1]",
+              "logical_text": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice"
+            },
+            "ShortTitle": {
+              "path": "/Bill/Identification[1]/ShortTitle[1]",
+              "logical_text": ""
+            },
+            "RunningHead": {
+              "path": "/Bill/Identification[1]/RunningHead[1]",
+              "logical_text": "National Strategy Respecting Environmental Racism and Environmental Justice Act"
+            }
+          },
+          "html_embedded_publication_titles": [
+            {
+              "tag": "div",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-cover-mem",
+              "text": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice"
+            },
+            {
+              "tag": "p",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-body",
+              "text": "An Act respecting the development of a national strategy to assess, prevent and address environmental racism and to advance environmental justice"
+            }
+          ],
+          "unsupported_vocabulary_observations": [
+            {
+              "kind": "unsupported_attribute",
+              "element": "Provision",
+              "attribute": "pointsize",
+              "value": "10",
+              "occurrences": [
+                {
+                  "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+                  "child_tags": [
+                    "Text"
+                  ],
+                  "logical_text_prefix": "Whereas a disproportionate number of people who live in environmentally hazardous areas are members of an Indigenous, racialized or other marginalized community;",
+                  "prefix_truncated": false
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "MarginalNote",
+              "child": "Emphasis",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/MarginalNote[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/MarginalNote[1]/Emphasis[1]"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "first_rejection_explained_by": {
+        "side": "old",
+        "path": "/Bill/Introduction[1]/Preamble[1]/Provision[2]",
+        "attribute": "pointsize",
+        "value": "10"
+      },
+      "inferred_next_requirements": [
+        "Assess whether the observed pointsize=10 is presentation-only and define bounded allowed behavior; do not accept arbitrary styling attributes.",
+        "Preserve inline Emphasis under MarginalNote with exact logical text and the existing source-role distinction.",
+        "Test source retention, attribute/value variants and malicious inline structures in a separately versioned follow-up; these cases are now development evidence."
+      ],
+      "uncertainty": "The snapshots show a pointsize attribute and italic Minister wording; this inspection does not establish all publisher meanings or safe values for pointsize."
+    },
+    {
+      "case_id": "e02_c228",
+      "recorded_profile": "1.1",
+      "recorded_status": "rejected",
+      "recorded_reason": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning",
+      "recorded_replay_requests": [
+        {
+          "kind": "html",
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/first-reading"
+        },
+        {
+          "kind": "xml",
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-228/C-228_1/C-228_E.xml"
+        }
+      ],
+      "outcome": {
+        "path": "results/e02_c228/outcome.json",
+        "sha256": "c54cdc0bb3d96e4cc477f1b43430917b2aaa856df9860bd3d1e24926329c95f3",
+        "bytes": 3920
+      },
+      "source_manifest": {
+        "path": "evaluation_sources/e02_c228/manifest.json",
+        "sha256": "6c204c82c5ce55ee4dd7b95a247039ac46ed1560e621ac3934de75d942fa3a0e",
+        "bytes": 5643
+      },
+      "versions": {
+        "old": {
+          "xml": {
+            "path": "evaluation_sources/e02_c228/sources/old.xml",
+            "sha256": "671e5f9f7dddfebc4df07b9306eb3a5115f741e64dd6a829f7fcd5b4132fc19e",
+            "bytes": 15136
+          },
+          "html": {
+            "path": "evaluation_sources/e02_c228/sources/old.html",
+            "sha256": "922b1d52096a2f2bfbeced5fac1c3096024a5304c7204a16655d83fd81a90174",
+            "bytes": 59740
+          },
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-228/C-228_1/C-228_E.xml",
+          "published_at": "2022-02-03",
+          "discovered_display_title": "Pension Protection Act",
+          "xml_titles": {
+            "LongTitle": {
+              "path": "/Bill/Identification[1]/LongTitle[1]",
+              "logical_text": "An Act to amend the Bankruptcy and Insolvency Act, the Companies' Creditors Arrangement Act and the Pension Benefits Standards Act, 1985"
+            },
+            "ShortTitle": {
+              "path": "/Bill/Identification[1]/ShortTitle[1]",
+              "logical_text": ""
+            },
+            "RunningHead": {
+              "path": "/Bill/Identification[1]/RunningHead[1]",
+              "logical_text": "An Act to amend the Bankruptcy and Insolvency Act, the Companies' Creditors Arrangement Act and the Pension Benefits Standards Act, 1985"
+            }
+          },
+          "html_embedded_publication_titles": [],
+          "unsupported_vocabulary_observations": [
+            {
+              "kind": "unsupported_attribute",
+              "element": "AmendedText",
+              "attribute": "change",
+              "value": "ins",
+              "occurrences": [
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]",
+                  "child_tags": [
+                    "SectionPiece"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that were required to be paid by the employer to the fund referred to in sections 81.5 and",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]",
+                  "child_tags": [
+                    "SectionPiece"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would have been required to be paid by the employer to the fund referred to in sectio",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]",
+                  "child_tags": [
+                    "SectionPiece"
+                  ],
+                  "logical_text_prefix": "(i.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that were required to be paid by the employer to the fund referred to in this section and ",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]",
+                  "child_tags": [
+                    "SectionPiece"
+                  ],
+                  "logical_text_prefix": "(i.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would have been required to be paid by the employer to the fund referred to in this s",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]",
+                  "child_tags": [
+                    "SectionPiece"
+                  ],
+                  "logical_text_prefix": "(i.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would be required to be paid by the employer to the fund referred to in section 81.5 ",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]",
+                  "child_tags": [
+                    "SectionPiece"
+                  ],
+                  "logical_text_prefix": "(i.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would have been required to be paid by the employer to the fund referred to in sectio",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]",
+                  "child_tags": [
+                    "SectionPiece"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that were required to be paid by the employer to the fund referred to in sections 81.5 and",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]",
+                  "child_tags": [
+                    "SectionPiece"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would have been required to be paid by the employer to the fund referred to in sectio",
+                  "prefix_truncated": true
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "SectionPiece",
+              "child": "Clause",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[2]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_element",
+              "element": "Clause",
+              "attributes": {},
+              "occurrences": [
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[1]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that were required to be paid by the employer to the fund referred to in sections 81.5 and",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[2]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.2)any amount required to liquidate any other unfunded liability or solvency deficiency of the fund as determined at the time of the filing of the notice of intention or of the proposal, if no notice of intention was filed,",
+                  "prefix_truncated": false
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would have been required to be paid by the employer to the fund referred to in sectio",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[2]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.2)any amount required to liquidate any other unfunded liability or solvency deficiency of the fund as determined at the time of the filing of the notice of intention or of the proposal, if no notice of intention was filed,",
+                  "prefix_truncated": false
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[1]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that were required to be paid by the employer to the fund referred to in sections 81.5 and",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[2]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.2)any amount required to liquidate any other unfunded liability or solvency deficiency of the fund as determined on the day on which proceedings commence under this Act,",
+                  "prefix_truncated": false
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would have been required to be paid by the employer to the fund referred to in sectio",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[2]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.2)any amount required to liquidate any other unfunded liability or solvency deficiency of the fund as determined on the day on which proceedings commence under this Act,",
+                  "prefix_truncated": false
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "XRefExternal",
+              "child": "Keep",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]/Text[1]/XRefExternal[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]/Text[1]/XRefExternal[1]/Keep[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]/Text[1]/XRefExternal[2]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]/Text[1]/XRefExternal[2]/Keep[1]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "SectionPiece",
+              "child": "Subparagraph",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[2]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "Label",
+              "child": "Ins",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[8]/AmendedText[1]/Section[1]/Subsection[1]/Label[1]",
+                  "child_path": "/Bill/Body[1]/Section[8]/AmendedText[1]/Section[1]/Subsection[1]/Label[1]/Ins[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[8]/AmendedText[1]/Section[1]/Subsection[2]/Label[1]",
+                  "child_path": "/Bill/Body[1]/Section[8]/AmendedText[1]/Section[1]/Subsection[2]/Label[1]/Ins[1]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_attribute",
+              "element": "Heading",
+              "attribute": "type",
+              "value": "transitional",
+              "occurrences": [
+                {
+                  "path": "/Bill/Body[1]/Heading[5]",
+                  "child_tags": [
+                    "TitleText"
+                  ],
+                  "logical_text_prefix": "Transitional Provisions\n",
+                  "prefix_truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        "new": {
+          "xml": {
+            "path": "evaluation_sources/e02_c228/sources/new.xml",
+            "sha256": "353fa92f19e7bcef4fc7f4537a6f228842582a962f0d9db9b993e59278562f89",
+            "bytes": 12857
+          },
+          "html": {
+            "path": "evaluation_sources/e02_c228/sources/new.html",
+            "sha256": "a1c66c2d86982f25b3f6b63175b461b7a1e296df387db2ecf9cc4f5d5af79427",
+            "bytes": 48443
+          },
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-228/royal-assent",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-228/C-228_4/C-228_E.xml",
+          "published_at": "2023-04-27",
+          "discovered_display_title": "Pension Protection Act",
+          "xml_titles": {
+            "LongTitle": {
+              "path": "/Bill/Identification[1]/LongTitle[1]",
+              "logical_text": "An Act to amend the Bankruptcy and Insolvency Act, the Companies' Creditors Arrangement Act and the Pension Benefits Standards Act, 1985"
+            },
+            "ShortTitle": {
+              "path": "/Bill/Identification[1]/ShortTitle[1]",
+              "logical_text": ""
+            },
+            "RunningHead": {
+              "path": "/Bill/Identification[1]/RunningHead[1]",
+              "logical_text": "An Act to amend the Bankruptcy and Insolvency Act, the Companies' Creditors Arrangement Act and the Pension Benefits Standards Act, 1985"
+            }
+          },
+          "html_embedded_publication_titles": [
+            {
+              "tag": "div",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-cover-mem",
+              "text": "An Act to amend the Bankruptcy and Insolvency Act, the Companies’ Creditors Arrangement Act and the Pension Benefits Standards Act, 1985"
+            },
+            {
+              "tag": "p",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-body",
+              "text": "An Act to amend the Bankruptcy and Insolvency Act, the Companies’ Creditors Arrangement Act and the Pension Benefits Standards Act, 1985"
+            }
+          ],
+          "unsupported_vocabulary_observations": [
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "SectionPiece",
+              "child": "Clause",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[2]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_element",
+              "element": "Clause",
+              "attributes": {},
+              "occurrences": [
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[1]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that were required to be paid by the employer to the fund referred to in sections 81.5 and",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[2]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.2)any amount required to liquidate any other unfunded liability or solvency deficiency of the fund as determined at the time of the filing of the notice of intention or of the proposal, if no notice of intention was filed,",
+                  "prefix_truncated": false
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would have been required to be paid by the employer to the fund referred to in sectio",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[2]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.2)any amount required to liquidate any other unfunded liability or solvency deficiency of the fund as determined at the time of the filing of the notice of intention or of the proposal, if no notice of intention was filed,",
+                  "prefix_truncated": false
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[1]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that were required to be paid by the employer to the fund referred to in sections 81.5 and",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Clause[2]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.2)any amount required to liquidate any other unfunded liability or solvency deficiency of the fund as determined on the day on which proceedings commence under this Act,",
+                  "prefix_truncated": false
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.1)an amount equal to the sum of all special payments, determined in accordance with section 9 of the Pension Benefits Standards Regulations, 1985, that would have been required to be paid by the employer to the fund referred to in sectio",
+                  "prefix_truncated": true
+                },
+                {
+                  "path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[2]",
+                  "child_tags": [
+                    "Label",
+                    "Text"
+                  ],
+                  "logical_text_prefix": "(A.2)any amount required to liquidate any other unfunded liability or solvency deficiency of the fund as determined on the day on which proceedings commence under this Act,",
+                  "prefix_truncated": false
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "XRefExternal",
+              "child": "Keep",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]/Text[1]/XRefExternal[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]/Text[1]/XRefExternal[1]/Keep[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]/Text[1]/XRefExternal[2]",
+                  "child_path": "/Bill/Body[1]/Section[5]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Clause[1]/Text[1]/XRefExternal[2]/Keep[1]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "SectionPiece",
+              "child": "Subparagraph",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[3]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[3]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[4]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[4]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[2]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_attribute",
+              "element": "Heading",
+              "attribute": "type",
+              "value": "transitional",
+              "occurrences": [
+                {
+                  "path": "/Bill/Body[1]/Heading[5]",
+                  "child_tags": [
+                    "TitleText"
+                  ],
+                  "logical_text_prefix": "Transitional Provisions\n",
+                  "prefix_truncated": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "first_rejection_explained_by": {
+        "side": "old",
+        "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]",
+        "attribute": "change",
+        "value": "ins"
+      },
+      "inferred_next_requirements": [
+        "Specify and validate Clause(Label,Text) as a structural role, including its SectionPiece parentage, rather than dropping or flattening an unknown element.",
+        "Support only observed insertion markup on AmendedText and Label with exact text preservation; deletion or unknown operations must remain explicit/rejected.",
+        "Evaluate SectionPiece/Subparagraph, XRefExternal/Keep and Heading type=transitional as distinct observed additions with ancestry, attribute and resource regression checks.",
+        "Fixing the first unsupported attribute alone is insufficient; both snapshots contain additional currently unsupported structures."
+      ],
+      "uncertainty": "This is a vocabulary inventory, not an interpretation of pension priority, amounts or legal effect. No claim is made that the listed additions exhaust all validation work after the first gate."
+    },
+    {
+      "case_id": "e05_c295",
+      "recorded_profile": "1.1",
+      "recorded_status": "rejected",
+      "recorded_reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+      "recorded_replay_requests": [
+        {
+          "kind": "html",
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading"
+        },
+        {
+          "kind": "xml",
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_1/C-295_E.xml"
+        }
+      ],
+      "outcome": {
+        "path": "results/e05_c295/outcome.json",
+        "sha256": "cdedc2ac3ff451a18cb7bc4c5fd69dfdedd07d60c264aad19fcc59cab5fabb4c",
+        "bytes": 3946
+      },
+      "source_manifest": {
+        "path": "evaluation_sources/e05_c295/manifest.json",
+        "sha256": "7d1c166cd8951354d7e3d74f554d43379264a7d7616ad4601f22b5f1e01d8397",
+        "bytes": 5451
+      },
+      "versions": {
+        "old": {
+          "xml": {
+            "path": "evaluation_sources/e05_c295/sources/old.xml",
+            "sha256": "c321851f0f2c304d04a5904419c6c774925b6322f9dc9c8a2742039f33371cb1",
+            "bytes": 8088
+          },
+          "html": {
+            "path": "evaluation_sources/e05_c295/sources/old.html",
+            "sha256": "942f22cf5ba639e8c2533f9c46399ba65eeed55c8eb61ea0f1e38db29d56fe6e",
+            "bytes": 39777
+          },
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_1/C-295_E.xml",
+          "published_at": "2022-06-20",
+          "discovered_display_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+          "xml_titles": {
+            "LongTitle": {
+              "path": "/Bill/Identification[1]/LongTitle[1]",
+              "logical_text": "An Act to amend the Criminal Code (neglect of vulnerable adults)"
+            },
+            "ShortTitle": {
+              "path": "/Bill/Identification[1]/ShortTitle[1]",
+              "logical_text": ""
+            },
+            "RunningHead": {
+              "path": "/Bill/Identification[1]/RunningHead[1]",
+              "logical_text": "An Act to amend the Criminal Code (neglect of vulnerable adults)"
+            }
+          },
+          "html_embedded_publication_titles": [
+            {
+              "tag": "div",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-cover-mem",
+              "text": "An Act to amend the Criminal Code (neglect of vulnerable adults)"
+            },
+            {
+              "tag": "p",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-body",
+              "text": "An Act to amend the Criminal Code (neglect of vulnerable adults)"
+            }
+          ],
+          "unsupported_vocabulary_observations": [
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "SectionPiece",
+              "child": "ContinuedDefinition",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/ContinuedDefinition[1]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "Definition",
+              "child": "Paragraph",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[1]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[1]/Paragraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[1]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[1]/Paragraph[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]/Paragraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]/Paragraph[2]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]/Paragraph[3]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]/Paragraph[4]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]/Paragraph[5]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[2]/Paragraph[6]"
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_element",
+              "element": "ContinuedDefinition",
+              "attributes": {
+                "change": "ins"
+              },
+              "occurrences": [
+                {
+                  "path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/ContinuedDefinition[1]",
+                  "child_tags": [
+                    "Text"
+                  ],
+                  "logical_text_prefix": "It does not include a person who is employed on a casual basis. (gérant)",
+                  "prefix_truncated": false
+                }
+              ]
+            },
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "Keep",
+              "child": "Ins",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]/Keep[1]",
+                  "child_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]/Keep[1]/Ins[1]"
+                }
+              ]
+            }
+          ]
+        },
+        "new": {
+          "xml": {
+            "path": "evaluation_sources/e05_c295/sources/new.xml",
+            "sha256": "b2f68a161da0bda01c0ae4124783dc27aaa0043eb754cb97ab2317725141110c",
+            "bytes": 7786
+          },
+          "html": {
+            "path": "evaluation_sources/e05_c295/sources/new.html",
+            "sha256": "e135f1fb5b9ce3a1c1d4cd67ab94578298e2f93920ad7bfeaec54d9b8b964cff",
+            "bytes": 36765
+          },
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-295/third-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-295/C-295_3/C-295_E.xml",
+          "published_at": "2023-12-06",
+          "discovered_display_title": "An Act to amend the Criminal Code (neglect of vulnerable adults)",
+          "xml_titles": {
+            "LongTitle": {
+              "path": "/Bill/Identification[1]/LongTitle[1]",
+              "logical_text": "An Act to amend the Criminal Code (neglect of vulnerable adults)"
+            },
+            "ShortTitle": {
+              "path": "/Bill/Identification[1]/ShortTitle[1]",
+              "logical_text": ""
+            },
+            "RunningHead": {
+              "path": "/Bill/Identification[1]/RunningHead[1]",
+              "logical_text": "An Act to amend the Criminal Code (neglect of vulnerable adults)"
+            }
+          },
+          "html_embedded_publication_titles": [
+            {
+              "tag": "div",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-cover-mem",
+              "text": "An Act to amend the Criminal Code (neglect of vulnerable adults)"
+            },
+            {
+              "tag": "p",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-body",
+              "text": "An Act to amend the Criminal Code (neglect of vulnerable adults)"
+            }
+          ],
+          "unsupported_vocabulary_observations": [
+            {
+              "kind": "unsupported_parent_child",
+              "parent": "Definition",
+              "child": "Paragraph",
+              "occurrences": [
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[1]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[1]/Paragraph[1]"
+                },
+                {
+                  "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[1]",
+                  "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/Definition[1]/Paragraph[2]"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "first_rejection_explained_by": {
+        "side": "old",
+        "parent_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]",
+        "child": "ContinuedDefinition",
+        "child_path": "/Bill/Body[1]/Section[1]/AmendedText[1]/SectionPiece[1]/ContinuedDefinition[1]"
+      },
+      "inferred_next_requirements": [
+        "Design explicit representation and validation for Definition containing Paragraph children.",
+        "Preserve ContinuedDefinition and validate its association with the preceding defined term; do not omit its exclusion sentence or render it as unrelated prose.",
+        "Evaluate bounded Keep/Ins inline nesting without changing logical adjacency or weakening unsupported-markup rejection.",
+        "Retain this original failed result and use new cases for any later evaluation after these shapes inform development."
+      ],
+      "uncertainty": "The old ContinuedDefinition follows the manager definition and contains an exclusion plus the French term gérant. Its correct structural association needs explicit future validation; no present-day legal conclusion is inferred."
+    },
+    {
+      "case_id": "e06_c321",
+      "recorded_profile": "1.1",
+      "recorded_status": "rejected",
+      "recorded_reason": "Official HTML and XML bill titles disagree",
+      "recorded_replay_requests": [
+        {
+          "kind": "html",
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/first-reading"
+        },
+        {
+          "kind": "xml",
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-321/C-321_1/C-321_E.xml"
+        }
+      ],
+      "outcome": {
+        "path": "results/e06_c321/outcome.json",
+        "sha256": "6f2aba94c79e58885d4fcf9bd73798d25e2f1a55a85e74081360656ffe9a2f69",
+        "bytes": 3836
+      },
+      "source_manifest": {
+        "path": "evaluation_sources/e06_c321/manifest.json",
+        "sha256": "63a56d22d0651d6c4267a9c34e01a6812b8e7e2cbce002701046d7ec1e1b9b11",
+        "bytes": 5631
+      },
+      "versions": {
+        "old": {
+          "xml": {
+            "path": "evaluation_sources/e06_c321/sources/old.xml",
+            "sha256": "fe38348ca0c07ee538744cad1367c34b024c0ad4458b8f1b794dd458b6d4eec7",
+            "bytes": 3130
+          },
+          "html": {
+            "path": "evaluation_sources/e06_c321/sources/old.html",
+            "sha256": "25bf5ebd313fc0c1f25f9b7daa4092df1ddf531ec4562f6f71c56e96ffdd5148",
+            "bytes": 26623
+          },
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-321/C-321_1/C-321_E.xml",
+          "published_at": "2023-03-09",
+          "discovered_display_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+          "xml_titles": {
+            "LongTitle": {
+              "path": "/Bill/Identification[1]/LongTitle[1]",
+              "logical_text": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)"
+            },
+            "ShortTitle": {
+              "path": "/Bill/Identification[1]/ShortTitle[1]",
+              "logical_text": ""
+            },
+            "RunningHead": {
+              "path": "/Bill/Identification[1]/RunningHead[1]",
+              "logical_text": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)"
+            }
+          },
+          "html_embedded_publication_titles": [
+            {
+              "tag": "div",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-cover-mem",
+              "text": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)"
+            },
+            {
+              "tag": "p",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-body",
+              "text": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)"
+            }
+          ],
+          "unsupported_vocabulary_observations": []
+        },
+        "new": {
+          "xml": {
+            "path": "evaluation_sources/e06_c321/sources/new.xml",
+            "sha256": "4e049b75a1f2763d74beb52fa2cece046a0ae8d3392bcfe13b573c17e3fa7c78",
+            "bytes": 3160
+          },
+          "html": {
+            "path": "evaluation_sources/e06_c321/sources/new.html",
+            "sha256": "d59ee67f7bae50ae91a0ce2d28472d15fed6554554efe7c1d7aa9a20893d65fc",
+            "bytes": 26590
+          },
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-321/third-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-321/C-321_3/C-321_E.xml",
+          "published_at": "2024-02-28",
+          "discovered_display_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+          "xml_titles": {
+            "LongTitle": {
+              "path": "/Bill/Identification[1]/LongTitle[1]",
+              "logical_text": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)"
+            },
+            "ShortTitle": {
+              "path": "/Bill/Identification[1]/ShortTitle[1]",
+              "logical_text": ""
+            },
+            "RunningHead": {
+              "path": "/Bill/Identification[1]/RunningHead[1]",
+              "logical_text": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)"
+            }
+          },
+          "html_embedded_publication_titles": [
+            {
+              "tag": "div",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-cover-mem",
+              "text": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)"
+            },
+            {
+              "tag": "p",
+              "attribute": "ext:n",
+              "value": "en-LongTitle-body",
+              "text": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)"
+            }
+          ],
+          "unsupported_vocabulary_observations": []
+        }
+      },
+      "first_rejection_explained_by": {
+        "side": "old",
+        "boundary": "HTML display-title/XML LongTitle cross-check",
+        "html_display_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+        "xml_long_title": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)"
+      },
+      "inferred_next_requirements": [
+        "Distinguish the general page/display title from the title embedded in the selected publication; the old cover/body title agrees with old XML while the general page title uses the later wording.",
+        "Design a bounded parser and consistency rule for explicit English publication-title nodes, retaining both title layers and rejecting conflicting/ambiguous publication titles.",
+        "Keep bill/session/language/stage/date/export-link checks; do not bypass title validation or accept approximate title matches."
+      ],
+      "uncertainty": "The retained bytes demonstrate different title layers. A site-wide explanation such as retroactive page-title updating is plausible but not established by these two snapshots alone. The current rejection is legitimate under the frozen strict rule."
+    }
+  ],
+  "result_preservation": {
+    "post_freeze_available_pairs": 2,
+    "post_freeze_selected_pairs": 6,
+    "original_result_unchanged": true
+  },
+  "limitations": [
+    "This is post-evaluation diagnosis. These four cases cannot be treated as unseen evaluation inputs after their structures inform a later implementation.",
+    "No schema specification, external legal material or network source was consulted.",
+    "All source excerpts are logical XML text prefixes or extracted HTML node text; generated XML serialization is not presented as original raw bytes.",
+    "The source and record hashes bind retained evidence; they do not authenticate a publisher or reviewer."
+  ]
+}

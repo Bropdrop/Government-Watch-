@@ -20,7 +20,8 @@ from .contracts import ContractError
 
 
 METHOD = "parliament_bill_xml"
-EXTRACTION_VERSION = "1.0"
+EXTRACTION_VERSION = "1.1"
+SUPPORTED_EXTRACTION_VERSIONS = frozenset({"1.0", "1.1"})
 MAX_BYTES = 2_000_000
 MAX_DEPTH = 64
 MAX_ELEMENTS = 50_000
@@ -132,6 +133,31 @@ ATTRIBUTES = {
     "TableOfProvisions": {"label-column-width": {"2.5"}},
     "XRefExternal": {"reference-type": {"act"}},
 }
+
+# Version 1.0 remains an immutable extraction profile for retained bundles.
+# The later profile adds only structures observed in the development sources;
+# it does not treat arbitrary XML as interchangeable text containers.
+CHILDREN_1_1 = {name: set(children) for name, children in CHILDREN.items()}
+CHILDREN_1_1["AmendedText"].update({"Heading", "Subsection"})
+CHILDREN_1_1["Paragraph"].add("Subparagraph")
+CHILDREN_1_1["Subparagraph"] = {"Label", "Text"}
+CHILDREN_1_1["MarginalNote"].add("DefinitionRef")
+ATTRIBUTES_1_1 = {
+    name: {key: None if values is None else set(values) for key, values in attrs.items()}
+    for name, attrs in ATTRIBUTES.items()
+}
+ATTRIBUTES_1_1["Keep"] = {"svc": {"1"}}
+ATTRIBUTES_1_1["Definition"] = {"change": {"ins"}}
+ATTRIBUTES_1_1["Heading"]["level"].add("3")
+ATTRIBUTES_1_1["Section"]["type"].add("transitional")
+
+EMBEDDED_ENACTING_FORMULAS = frozenset({
+    "Now, therefore, Her Majesty, by and with the advice and consent of the Senate "
+    "and House of Commons of Canada, enacts as follows:",
+    "Now, therefore, His Majesty, by and with the advice and consent of the Senate "
+    "and House of Commons of Canada, enacts as follows:",
+})
+STRUCTURE_MARKER_PREFIX = "[[Government Watch XML:"
 
 TEXT_BEARING = {
     "AnnualStatuteNumber", "BillNumber", "BillRefNumber", "BillSponsor",
@@ -272,13 +298,61 @@ def _validate_stage_prose(stage: str, stage_text: str | None, published: date) -
         _fail("committee-reprint stage prose is unsupported or inconsistent with its date")
 
 
-def _validate_structure(root: Element) -> None:
+def _empty_preamble_markers(root: Element) -> set[int]:
+    """Recognize an observed heading-only preamble provision, not empty content.
+
+    The exact empty Text carries no characters. Its adjacent marginal heading
+    and following populated preamble remain rendered. No empty operative Text,
+    whitespace-only block, or nested content is authorized by this exception.
+    """
+    introduction = _one(root, "Introduction")
+    preamble = _optional(introduction, "Preamble")
+    if preamble is None or len(preamble) < 2:
+        return set()
+    first = preamble[0]
+    if first.tag != "Provision" or first.attrib or [n.tag for n in first] != ["MarginalNote", "Text"]:
+        return set()
+    note, text = first
+    if (note.attrib or len(note) or _text(note) != "Preamble"
+            or text.attrib or len(text) or text.text not in (None, "")):
+        return set()
+    # A formula alone is not the substantive preamble that the marker heads.
+    following = [n.find("Text") for n in list(preamble)[1:]]
+    if not any(n is not None and _text(n).strip()
+               and _text(n) not in EMBEDDED_ENACTING_FORMULAS for n in following):
+        return set()
+    return {id(text)}
+
+
+def _validate_enacting_layout(introduction: Element, extraction_version: str) -> None:
+    enacts = _optional(introduction, "Enacts")
+    if extraction_version == "1.0" or enacts is not None:
+        _one(introduction, "Enacts")
+        return
+    preamble = _optional(introduction, "Preamble")
+    if preamble is None or len(preamble) < 2:
+        _fail("enacting formula is missing from the supported introduction layout")
+    final = preamble[-1]
+    if (final.tag != "Provision" or [child.tag for child in final] != ["Text"]
+            or _text(final[0]) not in EMBEDDED_ENACTING_FORMULAS):
+        _fail("enacting formula is missing from the supported introduction layout")
+    earlier = [n.find("Text") for n in list(preamble)[:-1]]
+    if not any(n is not None and _text(n).strip()
+               and _text(n) not in EMBEDDED_ENACTING_FORMULAS for n in earlier):
+        _fail("embedded enacting formula requires a populated preceding preamble")
+
+
+def _validate_structure(root: Element, extraction_version: str) -> set[int]:
     if root.tag != "Bill" or [child.tag for child in root] != ["Identification", "Introduction", "Body"]:
         _fail("unsupported root or top-level structure")
+    children = CHILDREN if extraction_version == "1.0" else CHILDREN_1_1
+    allowed_attributes = ATTRIBUTES if extraction_version == "1.0" else ATTRIBUTES_1_1
+    empty_markers = set() if extraction_version == "1.0" else _empty_preamble_markers(root)
+    parents = {id(child): node for node in root.iter() for child in node}
     for node in root.iter():
-        if node.tag not in CHILDREN:
+        if node.tag not in children:
             _fail("unsupported element; extraction stopped to avoid losing content")
-        attributes = ATTRIBUTES.get(node.tag, {})
+        attributes = allowed_attributes.get(node.tag, {})
         for key, value in node.attrib.items():
             if key not in attributes:
                 _fail("unsupported attribute; extraction stopped to avoid losing meaning")
@@ -289,8 +363,20 @@ def _validate_structure(root: Element) -> None:
                 r"[0-9]{4}-[0-9]{1,2}-[0-9]{1,2}(?: [0-9]{2}:[0-9]{2}:[0-9]{2})?", value
             )):
                 _fail("unsupported metadata date-time format")
-        if any(child.tag not in CHILDREN[node.tag] for child in node):
+        if any(child.tag not in children[node.tag] for child in node):
             _fail("unsupported parent-child structure; extraction stopped to avoid losing content")
+        if extraction_version == "1.1":
+            if node.tag == "Heading" and "level" not in node.attrib:
+                _fail("heading level is required by this extraction profile")
+            if node.tag in BLOCK_LEAVES and STRUCTURE_MARKER_PREFIX in _text(node):
+                _fail("source text collides with reserved structural context markers")
+            if node.tag in {"Paragraph", "Subparagraph"}:
+                tags = [child.tag for child in node]
+                if tags[:2] != ["Label", "Text"] or any(tag != "Subparagraph" for tag in tags[2:]):
+                    _fail("unsupported paragraph label, text, or subparagraph order")
+        if (node.tag == "Heading" and node.attrib.get("level") == "3"
+                and parents[id(node)].tag != "AmendedText"):
+            _fail("unsupported heading level in this parent structure")
         if node.tag not in TEXT_BEARING:
             if node.text and node.text.strip():
                 _fail("unstructured text cannot be silently omitted")
@@ -298,24 +384,26 @@ def _validate_structure(root: Element) -> None:
                 _fail("unstructured text cannot be silently omitted")
         if node.tag == "PageBreak" and (node.text or len(node)):
             _fail("page-break markers must not contain content")
-        if node.tag in {"Text", "TitleText", "MarginalNote", "LongTitle"} and not _text(node).strip():
+        if (node.tag in {"Text", "TitleText", "MarginalNote", "LongTitle"}
+                and not _text(node).strip() and id(node) not in empty_markers):
             _fail("empty substantive text block")
-        if node.tag in {"Section", "Subsection", "Paragraph"}:
+        if node.tag in {"Section", "Subsection", "Paragraph", "Subparagraph"}:
             _one(node, "Label")
             if not _text(_one(node, "Label")).strip() or not any(n.tag == "Text" for n in node.iter()):
                 _fail("empty or unlabelled provision")
-        if node.tag in {"Definition", "Paragraph", "Provision"}:
+        if node.tag in {"Definition", "Paragraph", "Subparagraph", "Provision"}:
             _one(node, "Text")
         if node.tag == "Heading":
             _one(node, "TitleText")
         if node.tag in {"AmendedText", "SectionPiece", "Preamble", "Enacts", "Summary", "Recommendation"} and not len(node):
             _fail("empty substantive container")
     introduction = _one(root, "Introduction")
-    _one(introduction, "Enacts")
+    _validate_enacting_layout(introduction, extraction_version)
     for tag in CHILDREN["Introduction"]:
         _optional(introduction, tag)
     if not any(child.tag == "Section" for child in _one(root, "Body")):
         _fail("no substantive bill sections found")
+    return empty_markers
 
 
 def _validate_source_url(source_url: str, parliament: int, session: int, bill_number: str) -> None:
@@ -341,14 +429,19 @@ def _validate_source_url(source_url: str, parliament: int, session: int, bill_nu
 def parse_bill_xml(
     raw: bytes, *, parliament: int, session: int, bill_number: str,
     language: str, source_url: str, expected_version: str,
+    extraction_version: str = EXTRACTION_VERSION,
 ) -> dict[str, Any]:
     """Parse an observed English House bill format or raise a sanitized error.
 
     Returned offsets are Python Unicode code points. Each segment preserves its
-    logical XML text exactly; the canonical text joins segments with two LF
-    characters and adds a final LF. XML's standard entity and line-ending
-    processing occurs before those strings are recorded.
+    logical XML source text exactly, or is explicitly labeled generated structure
+    in profile 1.1. The canonical text joins segments with two LF characters and
+    adds a final LF. XML's standard entity and line-ending processing occurs
+    before source strings are recorded. Profile 1.0 remains available for exact
+    historical reconstruction; mixed profiles must not form a comparison pair.
     """
+    if not isinstance(extraction_version, str) or extraction_version not in SUPPORTED_EXTRACTION_VERSIONS:
+        _fail("unsupported extraction profile version")
     if language != "en":
         _fail("only observed English bill XML is supported")
     if not isinstance(expected_version, str) or expected_version not in STAGES:
@@ -359,7 +452,7 @@ def parse_bill_xml(
         _fail("invalid requested bill identity")
     _validate_source_url(source_url, parliament, session, bill_number)
     root, parse_counts = _safe_tree(raw)
-    _validate_structure(root)
+    empty_markers = _validate_structure(root, extraction_version)
     if root.attrib.get(XML_LANG) != language or root.attrib.get("bill-origin") != "commons":
         _fail("document language or chamber does not match the supported request")
     if root.attrib.get("bill-type") not in {"private-public", "govt-public"}:
@@ -419,34 +512,65 @@ def parse_bill_xml(
     segments: list[dict[str, Any]] = []
     offset = 0
 
-    def append(node: Element) -> None:
+    def append_value(value: str, path: str, kind: str, **extra: Any) -> None:
         nonlocal offset
-        value = _text(node)
         if not value:
             _fail("empty rendered block")
         if segments:
             offset += 2
         if offset + len(value) + 1 > MAX_TEXT_CHARS:
             _fail("canonical text exceeds the supported comparison size")
-        segments.append({"path": paths[id(node)], "kind": BLOCK_LEAVES[node.tag],
-                         "start": offset, "end": offset + len(value), "text": value})
+        segments.append({"path": path, "kind": kind,
+                         "start": offset, "end": offset + len(value), "text": value, **extra})
         offset += len(value)
 
-    def render(node: Element) -> None:
-        if node.tag in BLOCK_LEAVES:
-            append(node)
-            return
-        for child in node:
-            render(child)
+    def structure(node: Element, role: str) -> None:
+        label = (f"Heading level={node.attrib['level']}" if role == "heading_level"
+                 else f"{role} {node.tag}")
+        append_value(
+            f"{STRUCTURE_MARKER_PREFIX} {label}]]",
+            f"{paths[id(node)]}/@structure[{role}]", "structure",
+            generated=True, source_xml_path=paths[id(node)], structure_role=role,
+        )
 
+    def render(node: Element) -> None:
+        if id(node) in empty_markers:
+            return
+        # The complete rendered block tree must be visible to the analyst.
+        # Merely marking selected new containers permits unmarked parentage or
+        # source-block-role changes to collapse to identical input text.
+        if extraction_version == "1.1":
+            structure(node, "begin")
+            if node.tag == "Heading":
+                structure(node, "heading_level")
+        if node.tag in BLOCK_LEAVES:
+            append_value(_text(node), paths[id(node)], BLOCK_LEAVES[node.tag])
+        else:
+            for child in node:
+                render(child)
+        if extraction_version == "1.1":
+            structure(node, "end")
+
+    if extraction_version == "1.1":
+        structure(root, "begin")
+        structure(identity, "begin")
     render(_one(identity, "LongTitle"))
+    if extraction_version == "1.1":
+        structure(identity, "end")
     included = ["Identification/LongTitle"]
     omitted = [
         {"path": paths[id(child)], "reason": "publication metadata, represented separately from substantive text",
          "element_count": sum(1 for _ in child.iter())}
         for child in identity if child.tag != "LongTitle"
     ]
+    omitted.extend({
+        "path": paths[id(node)],
+        "reason": "empty heading-only preamble Text marker; its marginal heading and following substantive provisions are retained",
+        "element_count": 1,
+    } for node in root.iter() if id(node) in empty_markers)
     introduction = _one(root, "Introduction")
+    if extraction_version == "1.1":
+        structure(introduction, "begin")
     for child in introduction:
         if child.tag == "TableOfProvisions":
             omitted.append({"path": paths[id(child)],
@@ -455,9 +579,13 @@ def parse_bill_xml(
         else:
             included.append("Introduction/" + child.tag)
             render(child)
+    if extraction_version == "1.1":
+        structure(introduction, "end")
     body = _one(root, "Body")
     included.append("Body")
     render(body)
+    if extraction_version == "1.1":
+        structure(root, "end")
     text = "\n\n".join(segment["text"] for segment in segments) + "\n"
     if len(text) > MAX_TEXT_CHARS:
         _fail("canonical text exceeds the supported comparison size")
@@ -468,6 +596,9 @@ def parse_bill_xml(
         "schedules": 0, "page_breaks": sum(n.tag == "PageBreak" for n in root.iter()),
         "canonical_text_chars": len(text),
     }
+    if extraction_version == "1.1":
+        counts["empty_preamble_markers"] = len(empty_markers)
+        counts["generated_structure_segments"] = sum(s["kind"] == "structure" for s in segments)
     return {
         "document": {
             "parliament": parliament, "session": session, "bill_number": bill_number,
@@ -476,7 +607,7 @@ def parse_bill_xml(
             "text": text, "completeness": "complete",
         },
         "extraction": {
-            "method": METHOD, "version": EXTRACTION_VERSION, "title": title,
+            "method": METHOD, "version": extraction_version, "title": title,
             "short_title": short_title, "publication_slot": expected_version,
             "stage": expected_stage, "stage_text": stage_text, "chapter": chapter,
             "source_sha256": _sha256(raw), "text_sha256": _sha256(text.encode("utf-8")),
@@ -485,7 +616,11 @@ def parse_bill_xml(
             "limits": {"max_bytes": MAX_BYTES, "max_depth": MAX_DEPTH,
                        "max_elements": MAX_ELEMENTS, "max_text_chars": MAX_TEXT_CHARS,
                        "max_source_text_chars": MAX_SOURCE_TEXT_CHARS},
-            "text_convention": "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF.",
+            "text_convention": (
+                "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF."
+                if extraction_version == "1.0" else
+                "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF."
+            ),
             "limitations": [
                 "Only the documented observed English House bill XML vocabulary is supported.",
                 "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
