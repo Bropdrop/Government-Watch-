@@ -19,7 +19,7 @@ parse_bill_xml(
     language: str,
     source_url: str,
     expected_version: str,
-    extraction_version: str = "1.1",
+    extraction_version: str = "1.2",
 ) -> dict
 ```
 
@@ -37,14 +37,17 @@ The return value contains:
   nested amendment instructions remain distinguishable. Offsets are Python
   Unicode code points, start inclusive and end exclusive.
 
-Source-text segments preserve exact logical XML wording. In profile **1.1**,
+Source-text segments preserve exact logical XML wording. In profiles **1.1/1.2**,
 separate structure segments also carry `generated: true`,
 `source_xml_path`, and `structure_role`. Their `kind` is `structure`; their
 `path` ends in a virtual `@structure[role]` location, not an actual XML attribute.
 Their offsets still refer to the canonical input text. These segments make the
 rendered block tree, source-block roles and heading levels visible to the
 analyst as well as to a human inspecting the extraction record. They do not
-claim to preserve page formatting or authenticate the source.
+claim to preserve page formatting or authenticate the source. Profile 1.2 also
+uses a `definition_continuation` structure role for the supported continued
+definition layout. Its `continues_xml_path` names the associated preceding
+`Definition`; the source path still names the actual `ContinuedDefinition`.
 
 The returned `document.completeness = "complete"` means that all substantive
 content in the supported XML structure was retained. It does not mean that the
@@ -53,10 +56,15 @@ retrieved, or that an outside entity authenticated the downloaded bytes.
 
 ## Extraction profiles and historical reconstruction
 
-New parsing and acquisition default to **1.1**. The optional
-`acquire_pair(..., extraction_version="1.0")` API supports explicit historical
+New parsing and acquisition default to **1.2**. The optional
+`acquire_pair(..., extraction_version="1.0")` or `"1.1"` API supports explicit historical
 reconstruction; unknown versions or invalid selector types are rejected before
 transport. The CLI uses the current default.
+
+Profiles **1.0 and 1.1** retain their original allowlists, rendering, counts,
+conventions and rejection behavior. In particular, the ten saved 1.1 document
+extractions from the preceding coverage benchmark remain exact. The newer
+grammar, continuation relation and additional 1.2 counts are not backported.
 
 Profile **1.0** retains the original allowlist, rendering, counts, conventions
 and omissions. Its original bundles and the December 2 analysis pilot reproduce
@@ -68,7 +76,7 @@ not make every XML containment distinction visible to an analyst.
 extraction metadata. It then reconstructs and compares the entire extraction
 file, canonical text, metadata and pair. Missing or unsupported profiles fail;
 there is no fallback to a newer parser. A comparison bundle containing **mixed
-1.0/1.1 profiles is rejected**, even if its component files have consistent
+1.0/1.1/1.2 profiles is rejected**, even if its component files have consistent
 hashes. This prevents a convention upgrade from masquerading as a bill change.
 
 ## Observed publication versions
@@ -131,7 +139,7 @@ Separate block strings are joined with **two LF characters**, followed by one
 final LF. This convention is explicit and versioned; it does not claim to
 reproduce page layout or raw XML byte positions.
 
-In profile 1.1, the same source strings are interleaved with stable, explicitly
+In profiles 1.1 and 1.2, the same source strings are interleaved with stable, explicitly
 generated structure markers, for example:
 
 ```text
@@ -179,7 +187,7 @@ limit, and cannot be supplied as fake source markup to escape that limit.
 
 **Quotes are exact against the canonical comparison input.** Generated marker
 text is structural context, not parliamentary legislative wording. Every new
-1.1 pair's scope description and extraction convention make that distinction
+1.1/1.2 pair's scope description and extraction convention make that distinction
 explicit. Source-text segments retain their original logical wording and XML
 paths for inspection; the raw XML is also retained in an acquisition bundle.
 
@@ -225,6 +233,84 @@ Two observed introduction layouts require narrow handling:
   following substantive provisions remain. Whitespace-only text, nested content,
   altered marker shapes, an otherwise empty preamble and empty operative text
   still fail.
+
+## Observed profile 1.2 additions
+
+The four retained rejections from the preceding evaluation are development
+inputs for this extension: C-226 first/assent, C-228 first/assent, C-295
+first/third and C-321 first/third publications. Their exact source bytes and
+original rejection records remain under
+[`benchmarks/extraction-2026-12-02/evaluation_sources/`](../benchmarks/extraction-2026-12-02/evaluation_sources/).
+Using them to extend the grammar does not revise that benchmark's result.
+C-321's separate publication-title issue belongs to acquisition; its XML
+requires no additional grammar.
+
+| Observed form | Profile 1.2 treatment |
+| --- | --- |
+| `Provision pointsize="10"` | Accept only this value, only directly within a preamble. Preserve the complete wording; do not encode the font-size attribute as legislative meaning. |
+| `MarginalNote/Emphasis` | Preserve exact inline adjacency with the existing bounded emphasis styles. |
+| `AmendedText change="ins"` | Retain all amendment content and block context. Other change values, including deletion, fail. |
+| `SectionPiece/Clause` | Require exactly `Label`, then `Text`, with a nonempty label. Render visible `Clause` boundaries. |
+| `SectionPiece/Subparagraph` | Preserve its own label, text and visible role, distinct from a `Clause` with the same wording. |
+| `Definition/Paragraph` | Require one initial `Text`, followed only by zero or more complete paragraphs. Preserve paragraph ancestry within the definition. |
+| `XRefExternal/Keep`, `Label/Ins`, `Keep/Ins` | Concatenate exact inline source characters without inserted spaces. Existing attribute and resource limits continue to apply. |
+| `Heading type="transitional"` | Accept only a level-1 heading directly under `Body`. Preserve its title and heading-level context; other types/placements fail. |
+| `SectionPiece/ContinuedDefinition` | Apply the explicit adjacency, defined-term and continuation rules below. |
+
+Every 1.2 `SectionPiece` must contain one supported block family: a sequence
+of paragraphs, subparagraphs, clauses, or definitions with their immediately
+following supported continuations. Mixed fragment families fail. This prevents
+newly allowed blocks from being accepted in an unreviewed relationship merely
+because each tag is individually known.
+
+### Continued definitions
+
+The first C-295 publication contains two definitions in one amendment fragment.
+The second names `manager`, contains paragraphs, and is immediately followed
+by a `ContinuedDefinition` containing the limiting sentence and a French
+defined-term node. Dropping that continuation would lose the statement
+“It does not include a person who is employed on a casual basis.”
+
+Profile 1.2 accepts a continuation only when:
+
+- It consists of exactly one `Text` and directly follows a `Definition` within
+  the same `SectionPiece`.
+- The preceding definition starts with its unique `Text`, includes paragraphs,
+  and has exactly one nonempty, direct English defined-term node in that initial
+  text. It has no French defined-term node yet.
+- The continuation has exactly one nonempty, direct French defined-term node
+  and no English defined-term node. Its insertion annotation agrees with the
+  preceding definition.
+- The associated English term is unique among the fragment's definitions
+  after whitespace folding and case folding. This normalization is used only
+  to reject ambiguous associations; it never rewrites source wording.
+
+Orphan, repeated, separated, misordered or ambiguous continuations fail. These
+are source-shape and adjacency checks, not translation or legal-meaning
+verification. The parser does not determine whether the two language terms
+are equivalent.
+
+Sibling English-term counts are indexed once per amendment fragment. Each
+continuation then uses a count lookup, avoiding a repeated scan of all sibling
+definitions before the canonical-size limit can reject an oversized rendering.
+
+The actual sibling structure remains visible. Within the continuation's
+generated begin/end markers, the parser inserts:
+
+```text
+[[Government Watch XML: continues preceding Definition]]
+```
+
+This segment has `structure_role="definition_continuation"`, references the
+continuation's own `source_xml_path`, and records the immediately preceding
+definition in `continues_xml_path`. The target path is metadata, not invented
+source wording. The continuation's original `Text`, including its negation
+and French term, remains a separate exact source segment. The marker uses the
+existing reserved prefix, is subject to the canonical size bound, and cannot
+be injected by splitting that prefix across the newly supported inline forms.
+
+Profile 1.2 adds `clauses` and `continued_definitions` counts. Historical
+profiles retain their original count dictionaries and text conventions.
 
 ## Supported boundary and rejection behavior
 
@@ -297,7 +383,7 @@ licence does not purport to relicense third-party parliamentary publications.
 Run the focused checks without network access or model calls:
 
 ```sh
-PYTHONPATH=src python -m unittest discover -s tests -p 'test_parliament_xml.py' -v
+PYTHONPATH=src python -m unittest discover -s tests -p 'test_parliament_xml*.py' -v
 ```
 
 The tests verify substantive source retention, original identity/stage cases,
@@ -311,3 +397,13 @@ spoofing, nested subparagraphs, marker size bounds,
 profile type/version errors and internally rehashed mixed-profile bundles.
 They validate extraction behavior; they do not evaluate a model or legal
 interpretation accuracy.
+
+Profile 1.2 regressions cover all eight development XMLs, exact reconstruction
+of all ten retained 1.1 document outputs, unchanged first legacy rejections,
+continued-definition association and exact negation retention, clause role
+distinctions, label/text ordering, mixed fragments, inline adjacency, bounded
+attributes and parent placement, deletion rejection and encoded/split marker
+forgery through the new continuation/inline branches. A deterministic operation
+count also checks that large bounded definition fragments do not cause pairwise
+sibling-term scans before the canonical-size rejection; it uses no timing
+threshold.

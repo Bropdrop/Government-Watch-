@@ -17,6 +17,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: ${{ matrix.python-version }}
@@ -40,8 +41,8 @@ jobs:
         run: government-watch benchmark benchmarks/pilot-2026-12-02 --out out/pilot-summary.json
       - name: Verify sealed evidence and replay the pilot offline
         run: python scripts/verify_benchmark_pilot.py --summary-json out/pilot-summary.json
-      - name: Replay frozen extraction coverage on every selected pair
-        run: python scripts/verify_extraction_benchmark.py
+      - name: Replay historical extraction with its pinned code and check legacy compatibility
+        run: python scripts/verify_historical_extraction.py
       - name: Check retained development wording and structural ancestry
         run: python benchmarks/extraction-2026-12-02/retention_review/check_development_retention.py --bundle-root benchmarks/extraction-2026-12-02/results --compare-baseline benchmarks/extraction-2026-12-02/retention_review/development-review.json
       - name: Check sealed evaluation sources and successful source retention

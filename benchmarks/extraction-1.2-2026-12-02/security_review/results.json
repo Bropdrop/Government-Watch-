@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-12-02T19:11:02.878975+00:00",
+  "kind": "bounded_assistant_adversarial_review",
+  "production_sha256": {
+    "src/government_watch/parliament_xml.py": "313bd2d7b46311d52f64915b5bb4528271ede907572966bc8ba5646c258ec560",
+    "src/government_watch/parliament_http.py": "a1fdc5f308c611a18bb7520d13e5c2ab228ee418fc7f72ec0c70e2ad3eb859ee",
+    "src/government_watch/acquisition.py": "80daa4a6ffe2f355a7f28cb89279f9fa3aa3124c37110c512f538be7975d83c9"
+  },
+  "reproducer_sha256": "e13839f2b988d8bc90b0eb7d51ecc147373883dda3b8aa944cccc6096ef96785",
+  "archived_intermediate_parser_sha256": "80b356764bbe0399c77ccbb9cb81639f168aa17978916c104f21236053db4c89",
+  "continuation_complexity": [
+    {
+      "definition_continuation_pairs": 100,
+      "input_bytes": 34467,
+      "input_sha256": "5af3f149e5b904a445cc8c97b18bac0d6fe68c8bbd9b946d81031dad8432a00b",
+      "before": {
+        "defined_term_text_visits": 10200,
+        "seconds": 0.028517007998743793,
+        "outcome": {
+          "status": "available",
+          "canonical_sha256": "994e7e923eb8c872d00f39661dce987d6606a6311570f1c07aab9da22e0fa63a",
+          "source_sequence_sha256": "6fc438c13d11878bdf787e7189ab2d1a7db161d93c010cbd664ec5aea9ba7162",
+          "source_segments": 441
+        }
+      },
+      "after": {
+        "defined_term_text_visits": 300,
+        "seconds": 0.018395756000245456,
+        "outcome": {
+          "status": "available",
+          "canonical_sha256": "994e7e923eb8c872d00f39661dce987d6606a6311570f1c07aab9da22e0fa63a",
+          "source_sequence_sha256": "6fc438c13d11878bdf787e7189ab2d1a7db161d93c010cbd664ec5aea9ba7162",
+          "source_segments": 441
+        }
+      }
+    },
+    {
+      "definition_continuation_pairs": 200,
+      "input_bytes": 63167,
+      "input_sha256": "1919c55cc6acf680b29c0db75a1ac277400a53aaa580ddce62651dc3356f6196",
+      "before": {
+        "defined_term_text_visits": 40400,
+        "seconds": 0.0649728270000196,
+        "outcome": {
+          "status": "rejected",
+          "reason": "Official bill XML: canonical text exceeds the supported comparison size"
+        }
+      },
+      "after": {
+        "defined_term_text_visits": 600,
+        "seconds": 0.028358128998661414,
+        "outcome": {
+          "status": "rejected",
+          "reason": "Official bill XML: canonical text exceeds the supported comparison size"
+        }
+      }
+    },
+    {
+      "definition_continuation_pairs": 400,
+      "input_bytes": 120567,
+      "input_sha256": "1e738aa360e625d2f859b1c25b7c682de8a02f4a8c4bb3b4ea2daec8f2a2ad31",
+      "before": {
+        "defined_term_text_visits": 160800,
+        "seconds": 0.2030194949984434,
+        "outcome": {
+          "status": "rejected",
+          "reason": "Official bill XML: canonical text exceeds the supported comparison size"
+        }
+      },
+      "after": {
+        "defined_term_text_visits": 1200,
+        "seconds": 0.040301249999174615,
+        "outcome": {
+          "status": "rejected",
+          "reason": "Official bill XML: canonical text exceeds the supported comparison size"
+        }
+      }
+    }
+  ],
+  "xml_controls": [
+    {
+      "name": "orphan_continuation",
+      "input_sha256": "4e9060177e93fee8a1ad441555d57436d4486c6404394bdc3efdadcdaa365092",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: unsupported mixed or misordered amendment-fragment blocks"
+      }
+    },
+    {
+      "name": "repeated_continuation",
+      "input_sha256": "22cafe58ce178d919064be55b43a3b5bc9f8311496f1137acd7c739e03217184",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: continued definition must immediately follow its definition"
+      }
+    },
+    {
+      "name": "casefold_duplicate_term",
+      "input_sha256": "cf4ed4f3b4ea4be748cdbe19b663e1151c54e3c6ad26e0bd657036231c3f0783",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: continued definition has an ambiguous defined term"
+      }
+    },
+    {
+      "name": "completed_definition_target",
+      "input_sha256": "13bb1fc8ec0c57030131e344953d121c0bffdc0ec791c2787bad192afedf27a9",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: unsupported or ambiguous continued-definition association"
+      }
+    },
+    {
+      "name": "cross_parent_continuation",
+      "input_sha256": "41eeb9dc464447625308dd2c3f16dd36dd9a602164cd226891c6c3ec4843a6d6",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content"
+      }
+    },
+    {
+      "name": "split_marker_in_continuation",
+      "input_sha256": "4244241e1f51c690cc5f2512c8ee43557e987265203150735654a159f3d994ee",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: source text collides with reserved structural context markers"
+      }
+    },
+    {
+      "name": "continuation_negation_distinguished",
+      "expected": "different canonical text",
+      "before": {
+        "status": "available",
+        "canonical_sha256": "4b3228d4dda3dedbf1e5a7a1c0396f1710b15e169fc237aa5ad014e6c4b19fcb",
+        "source_sequence_sha256": "02c10aa6b747df78ee68b53bc85d960fb709e6c8ccda8f2c9eb2e0a18bc2ef2d",
+        "source_segments": 60
+      },
+      "after": {
+        "status": "available",
+        "canonical_sha256": "9ef9481e4c56a094eaa64a42c85d849948a27e53cd6da5b7f379f64c85f58b12",
+        "source_sequence_sha256": "4a43dd276b61562a8d35d095bb44d38504c945490d05bc9938b0144dead0423a",
+        "source_segments": 60
+      }
+    },
+    {
+      "name": "reversed_clause_roles",
+      "input_sha256": "e73b1c54e97f8e6f652d5fbab1b651e93e5e4069dabb134b3b0b661ef8bcf3f9",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: unsupported clause label or text order"
+      }
+    },
+    {
+      "name": "duplicated_clause_text",
+      "input_sha256": "87d02e474cf1643dc151a63f89087269b372509c51d6e241219d16e3665d2969",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: unsupported clause label or text order"
+      }
+    },
+    {
+      "name": "split_marker_xref_keep_ins",
+      "input_sha256": "172d53465a4808c9d7017dcd6826bc2650c019c618b9282a9df3b7a1540aa148",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: source text collides with reserved structural context markers"
+      }
+    },
+    {
+      "name": "clause_subparagraph_role_distinguished",
+      "expected": "same words; different canonical context",
+      "before": {
+        "status": "available",
+        "canonical_sha256": "fa91b04ef5ceba6c48abd04a74ba037c407c448df103855b215252914fe9c07b",
+        "source_sequence_sha256": "58a45351a3176a94da8782363711ebcb9cd0f071caabac15e8a100e485c1335c",
+        "source_segments": 104
+      },
+      "after": {
+        "status": "available",
+        "canonical_sha256": "a81837bb2f562e6dc3ee59fc958c13d212307d18b35f9b9c7433512dcf89c227",
+        "source_sequence_sha256": "58a45351a3176a94da8782363711ebcb9cd0f071caabac15e8a100e485c1335c",
+        "source_segments": 104
+      }
+    },
+    {
+      "name": "unknown_preamble_pointsize",
+      "input_sha256": "524c04e5d15fc200b58d54346b3ef11d094eb233b8c6d9b4ff08f84d1192f2d0",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: unsupported attribute value or publication stage"
+      }
+    },
+    {
+      "name": "pointsize_outside_preamble",
+      "input_sha256": "4b449768d3f94515326fcebfa150232c07394cd3370cd489d43422ab49219356",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: unsupported presentation attribute in this parent structure"
+      }
+    },
+    {
+      "name": "encoded_marker_in_marginal_note",
+      "input_sha256": "7b31fdf72e7dd3076abb321c3fc2743fb443b7fad5ae4ce86e4be6618a4e5ca7",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official bill XML: source text collides with reserved structural context markers"
+      }
+    }
+  ],
+  "publication_title_controls": [
+    {
+      "name": "modern_popover",
+      "input_sha256": "82dfb78daae2717f1414dff56c5fbb5d706b86479a81d7617f59e40ebbd3a234",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Unsupported attributes in publication title context."
+      }
+    },
+    {
+      "name": "modern_inert",
+      "input_sha256": "1045c7d60966f3fea7d72b6669b84854710f134f67265bbf4610180e96e548b3",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Unsupported attributes in publication title context."
+      }
+    },
+    {
+      "name": "modern_foreign_language",
+      "input_sha256": "180a4c9247b2471cc681cd9594d62cd42231e0cb7852982536dd9d103a489cd3",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Publication title context is not unambiguously English."
+      }
+    },
+    {
+      "name": "modern_unknown_namespace",
+      "input_sha256": "4ae713ce83ced124d3a5bdec9ac1affc5ddd3b6aeb398a221c98d63d58f23e28",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Unsupported attributes in publication title context."
+      }
+    },
+    {
+      "name": "modern_aria_label_forgery",
+      "input_sha256": "369399877897324bef773efa8749ae8dc1b6a681daf207d09ab10fb7f79f9594",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Unsupported attributes in publication title context."
+      }
+    },
+    {
+      "name": "modern_css_escape",
+      "input_sha256": "137181028544b31a6bc1d7f51990ed623fe6d8308d392c702fc655f5e883865e",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Unsupported CSS in publication title context."
+      }
+    },
+    {
+      "name": "modern_css_conflict",
+      "input_sha256": "baf7adb1969d7620158cf0fa3b7ef48de6319b8f451cb71b673537ae73b88339",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Conflicting title-context style declarations."
+      }
+    },
+    {
+      "name": "modern_duplicate_body",
+      "input_sha256": "eff7c289bc4f1702adb9bb17ce8b77936de87785dead93c3b246bbe328f29468",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Mixed or incomplete publication title layouts are ambiguous."
+      }
+    },
+    {
+      "name": "modern_missing_cover",
+      "input_sha256": "c9d3901b8e7b5423f3f485f009b7770001b6a1cf5e1538a6d25126c47fac7862",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Mixed or incomplete publication title layouts are ambiguous."
+      }
+    },
+    {
+      "name": "modern_title_conflict",
+      "input_sha256": "a12125f72fec2b7f2efe8efcae483080a7fa38a48cea6b031ee106b99822211b",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Publication cover and body titles disagree."
+      }
+    },
+    {
+      "name": "modern_foreign_wrapper",
+      "input_sha256": "9fe15915446da17f479b797ebb40a6019d4f21e684ad8760a0acea547f3f5f40",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Publication titles lack the checked document context."
+      }
+    },
+    {
+      "name": "modern_hidden_flow",
+      "input_sha256": "5ccc2387a7da87a829b709f2f53c6803436da9beda184604de74fde4d8b58742",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Unsupported attributes in publication title context."
+      }
+    },
+    {
+      "name": "modern_title_outside_main",
+      "input_sha256": "097c0774a73722d53b7d720c7794d1b56f1f3318124f97d821e83ff43caaaadf",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Publication body title cell is ambiguous."
+      }
+    },
+    {
+      "name": "modern_title_in_template",
+      "input_sha256": "3140557d65329dd0244d73dbff7aa405a97f89c00617b059f1696573c0e342e4",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Unsupported inline publication title markup."
+      }
+    },
+    {
+      "name": "c321_publication_title_recovered",
+      "expected": "source-bound title; display discrepancy retained",
+      "observed": {
+        "status": "available",
+        "publication_title": "An Act to amend the Criminal Code (assaults against health care professionals and first responders)",
+        "display_title": "An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)",
+        "layout": "named_long_titles"
+      }
+    },
+    {
+      "name": "coordinated_html_title_forgery_vs_xml",
+      "input_sha256": "29ee0517d3618402d8326ec5ca8e45f4d877780e609594db88beb7e1caea9460",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Official HTML publication and XML bill titles disagree"
+      }
+    },
+    {
+      "name": "legacy_missing_body",
+      "input_sha256": "242c50e7e1f1008e66ba1304b3e376b8f6544595a50b6f60fb6be8a928984cca",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Complete unambiguous publication cover and body titles are required."
+      }
+    },
+    {
+      "name": "legacy_duplicate_body",
+      "input_sha256": "c79c11727f46b0a72b0f0fe1b7e1f9febd219a2978d0d1778f0c8b206420a9a6",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Complete unambiguous publication cover and body titles are required."
+      }
+    },
+    {
+      "name": "legacy_popover",
+      "input_sha256": "9dd8f5b6fbcbcb9d30269945fe02072b8a17c56336c4c9c0ed3b621b2306bb1b",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Unsupported attributes in publication title context."
+      }
+    },
+    {
+      "name": "legacy_foreign_language",
+      "input_sha256": "1018e693a78142a8868bbbfa41a2aefce40c5addc6cba9ce54f2a4f48493443b",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Complete unambiguous publication cover and body titles are required."
+      }
+    },
+    {
+      "name": "legacy_modern_marker_graft",
+      "input_sha256": "7af1b4255c2313f0b2a0d410f7f49f783a044869de1632972ad0c02cee5107ec",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Mixed or incomplete publication title layouts are ambiguous."
+      }
+    },
+    {
+      "name": "legacy_title_in_script",
+      "input_sha256": "5770d81684c9a50228ae0a47f5eadf11e0bd67837e5419e61af18023f40c5f43",
+      "expected": "rejected",
+      "observed": {
+        "status": "rejected",
+        "reason": "Complete unambiguous publication cover and body titles are required."
+      }
+    }
+  ],
+  "network_calls": 0,
+  "model_api_calls": 0,
+  "limitations": [
+    "Bounded synthetic probes and retained development sources are not a general attack-resistance rate.",
+    "Wall-clock measurements are descriptive; only deterministic operation counts form the complexity gate.",
+    "Source consistency does not establish independent human, legal or model interpretation accuracy."
+  ]
+}

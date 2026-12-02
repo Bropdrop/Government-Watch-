@@ -141,6 +141,76 @@ Bill identity, dates, stages, explicit export links and all source/hash checks
 remain required. The test inputs and official URLs are retained under
 `benchmarks/extraction-2026-12-02/development_sources/`.
 
+### Profile 1.2: selected publication titles
+
+The retained C-321 first-reading page has two title layers. Its general display
+title uses the later wording, while the embedded publication's cover and body
+titles agree with its old XML long title. Profile 1.2 therefore checks the
+selected publication's own titles. The general display title remains recorded;
+it cannot substitute for missing publication-title evidence.
+
+The HTML adapter keeps its original result shape by default:
+`discover_document(raw, url)` uses discovery profile `1.0`. Acquisition profile
+1.2 explicitly requests `discovery_profile="1.2"`; profiles 1.0 and 1.1 continue
+using the original discovery and title rules. Unknown discovery profiles fail.
+The ordinary network client still validates the original identity/export gates
+before authorizing XML retrieval. The additional publication-title checks occur
+before acquisition accepts that XML as a comparison source.
+
+The added reader requires balanced lexical HTML, at most 200,000 elements,
+depth 64, bounded attributes and titles of at most 4,000 decoded characters.
+It does not perform browser error recovery. Both title copies must occur in the
+single English publication content region, inside its direct extension-namespace
+wrapper and alongside the checked document header. Duplicate or mismatched
+publication regions, namespace wrappers or title markers are rejected.
+
+Two observed layouts are supported:
+
+| Layout | Cover title | Body title |
+| --- | --- | --- |
+| Named long titles | Exactly one `div` with `ext:n="en-LongTitle-cover-mem"` and class `LongTitleMainHeading`, within the bill-label container and its heading in the third table row. | Exactly one `p` with `ext:n="en-LongTitle-body"` in the fourth row of a separate title table. |
+| Legacy title tables | Exactly one English `div` with empty `ext:n` and the observed centered `0.95rem`/`2pc` title style, in the fourth table row. | Exactly one English `div` with empty `ext:n` and the observed justified `0.80rem`/`1pc` title style, in the fourth row of a separate table. |
+
+Each title table has the observed `colgroup` and `tbody` structure and one
+explicit English cell in the selected row. The preceding body row supplies its
+bill/chapter label; the cover label comes from the corresponding observed label
+container or preceding legacy row. Both labels must agree. Pre-assent labels
+must equal the requested bill number; assent chapter labels must also equal the
+XML chapter number. The cover must precede the body. Legacy and named layouts
+cannot be mixed, and a missing or partial named layout cannot fall back to a
+display-title comparison.
+
+The candidate elements, their ancestors and inline spans use explicit tag,
+attribute, class and conservative style allowlists. Unknown attributes,
+foreign-language or namespace context, event handlers, hidden/active markup,
+unsupported styles and malformed nesting fail. Script, style, template,
+foreign-content and other unsupported title descendants cannot supply text.
+Supported inline spans concatenate without inserting or dropping characters.
+These checks concern bounded static source markup. External CSS and scripts
+are never fetched or executed; this is not a claim to reproduce or authenticate
+the browser's rendered appearance.
+
+Cover/body agreement and the XML long-title comparison collapse whitespace and
+map only the observed typographic right apostrophe `U+2019` to ASCII apostrophe.
+The C-228 HTML uses `Companies’ Creditors`, while its XML uses
+`Companies' Creditors`. This narrowly declared metadata comparison preserves
+both original strings. It does not change canonical legislative wording or use
+case folding, Unicode compatibility normalization, other punctuation mappings,
+confusable matching or approximate text similarity.
+
+Profile 1.2 bundles add a per-source `discovery` record containing the display
+title, publication title, discovery profile, layout, original decoded cover/body
+strings, their lexical HTML paths, label paths and comparison convention.
+Offline verification recomputes the full record from the retained HTML and
+compares it exactly. Tampered or missing records fail even when source byte
+hashes have been updated. Historical profile 1.0/1.1 bundle records keep their
+original shape and reconstruct under their explicit conventions.
+
+The development HTML/XML and original source hashes are retained under
+`benchmarks/extraction-1.2-2026-12-02/development_sources/`. These title checks
+establish consistency within the supported templates, not publisher signatures
+or independent legal interpretation.
+
 ## Evidence and remaining limits
 
 `FetchResult` records the canonical URL, unchanged source bytes, content type,
