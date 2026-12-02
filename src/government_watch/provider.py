@@ -64,7 +64,10 @@ def _positive_int(name: str, value: Any) -> int:
 
 
 def _json(value: Any) -> str:
+    from .contracts import validate_json_tree
+
     try:
+        validate_json_tree(value)
         return json.dumps(value, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
     except (TypeError, ValueError, OverflowError):
         raise ProviderError("Review input must contain serializable, finite JSON values.") from None
