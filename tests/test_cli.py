@@ -19,6 +19,40 @@ class CliTests(unittest.TestCase):
             code = main(arguments)
         return code, out.getvalue(), err.getvalue()
 
+    def test_evaluation_template_stays_unscored_and_preserves_report(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            code, _, stderr = self.call(["demo", "--out", str(folder / "demo")])
+            self.assertEqual(code, 0, stderr)
+            report_path = folder / "demo/report.json"
+            original = report_path.read_bytes()
+            code, _, stderr = self.call(["evaluation-template", str(report_path), "--out", str(report_path)])
+            self.assertEqual(code, 2)
+            self.assertIn("overwrite", stderr)
+            self.assertEqual(report_path.read_bytes(), original)
+            annotation = folder / "annotations.json"
+            code, _, stderr = self.call(["evaluation-template", str(report_path), "--out", str(annotation)])
+            self.assertEqual(code, 0, stderr)
+            code, _, stderr = self.call(["evaluate", str(report_path), "--annotations", str(annotation),
+                                        "--out", str(folder / "evaluation")])
+            self.assertEqual(code, 2, stderr)
+            result = read_json(folder / "evaluation/evaluation.json")
+            self.assertEqual(result["status"], "unscored")
+            self.assertIsNone(result["metrics"]["finding_precision"]["value"])
+            self.assertIsNone(result["metrics"]["expected_change_recall"]["value"])
+
+    def test_file_output_cannot_overwrite_supplied_pair(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "pair.json"
+            raw = (ROOT / "examples/synthetic/pair.json").read_bytes()
+            path.write_bytes(raw)
+            for args in (["diff", str(path), "--out", str(path)],
+                         ["prepare", str(path), "--out", tmp]):
+                code, _, stderr = self.call(args)
+                self.assertEqual(code, 2, stderr)
+                self.assertIn("overwrite", stderr)
+                self.assertEqual(path.read_bytes(), raw)
+
     def test_demo_generates_bound_report_and_replay_transcript(self):
         with tempfile.TemporaryDirectory() as tmp:
             code, stdout, stderr = self.call(["demo", "--out", tmp])

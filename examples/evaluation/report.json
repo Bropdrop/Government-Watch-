@@ -1,0 +1,678 @@
+{
+  "schema_version": "1.0",
+  "tool_version": "0.1.0a1",
+  "comparison_id": "synthetic-covered-provider-demo",
+  "analysis_status": "complete",
+  "outcome": "findings",
+  "review_mode": "fixture_replay",
+  "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26",
+  "source_hashes": {
+    "old": "9dbe99a46708f13f73710d463df61f10aedf19e4f075844953cfa81aae0111f5",
+    "new": "b331a472955964d59c25344218a49a82443cfa8f897f304d8edab97d94cfb9c4"
+  },
+  "pair": {
+    "schema_version": "1.0",
+    "comparison_id": "synthetic-covered-provider-demo",
+    "jurisdiction": "CA-federal",
+    "comparison_type": "bill_versions",
+    "origin": "synthetic",
+    "scope": {
+      "kind": "full_bill",
+      "description": "Complete invented five-clause demonstration. No real bill, government policy, or current law is represented."
+    },
+    "old": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-999",
+      "language": "en",
+      "version_label": "Synthetic draft A",
+      "published_at": "2024-01-01",
+      "source_url": "https://example.invalid/synthetic/bill/draft-a",
+      "text": "SYNTHETIC BILL — NOT A REAL BILL\n1. In this Act, \"covered provider\" means a provider with more than 100,000 active users.\n2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.\n3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $5,000.\n4. This Act comes into force on assent.\n5. Nothing in this Act permits disclosure of personal information.\n",
+      "completeness": "complete"
+    },
+    "new": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-999",
+      "language": "en",
+      "version_label": "Synthetic draft B",
+      "published_at": "2024-02-01",
+      "source_url": "https://example.invalid/synthetic/bill/draft-b",
+      "text": "SYNTHETIC BILL — NOT A REAL BILL\n1. In this Act, \"covered provider\" means a provider with more than 10,000 active users.\n2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.\n3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $50,000.\n4. This Act comes into force on a date fixed by order of the Governor in Council.\n5. No requirement in this Act authorizes disclosure of personal information.\n",
+      "completeness": "complete"
+    }
+  },
+  "analyst_response": {
+    "findings": [
+      {
+        "finding_id": "penalty-ceiling",
+        "change_type": "rewording",
+        "category": "enforcement_and_penalties",
+        "review_priority": "high",
+        "headline": "Proposed maximum reporting penalty rises from $5,000 to $50,000",
+        "old_quote": "3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $5,000.",
+        "new_quote": "3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $50,000.",
+        "old_clause": "Clause 3",
+        "new_clause": "Clause 3",
+        "what_changed": "The revised draft raises the proposed maximum administrative monetary penalty for failing to submit the section 2 report from $5,000 to $50,000.",
+        "why_it_may_matter": "The change would increase the stated maximum monetary exposure for that reporting failure.",
+        "context_quotes": []
+      },
+      {
+        "finding_id": "provider-threshold",
+        "change_type": "rewording",
+        "category": "scope_and_definitions",
+        "review_priority": "medium",
+        "headline": "Proposed covered-provider threshold falls from 100,000 users to 10,000",
+        "old_quote": "1. In this Act, \"covered provider\" means a provider with more than 100,000 active users.",
+        "new_quote": "1. In this Act, \"covered provider\" means a provider with more than 10,000 active users.",
+        "old_clause": "Clause 1",
+        "new_clause": "Clause 1",
+        "what_changed": "The revised draft lowers the active-user threshold in the definition of covered provider from more than 100,000 to more than 10,000.",
+        "why_it_may_matter": "The lower proposed threshold would bring providers within the newly covered range into the reporting requirement in clause 2.",
+        "context_quotes": [
+          {
+            "side": "old",
+            "quote": "2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.",
+            "role": "Reporting requirement using the old defined term"
+          },
+          {
+            "side": "new",
+            "quote": "2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.",
+            "role": "Reporting requirement using the revised defined term"
+          }
+        ]
+      },
+      {
+        "finding_id": "reporting-deadline",
+        "change_type": "rewording",
+        "category": "rights_duties_and_permissions",
+        "review_priority": "medium",
+        "headline": "Proposed annual reporting period shortens from 60 days to 30",
+        "old_quote": "2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.",
+        "new_quote": "2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.",
+        "old_clause": "Clause 2",
+        "new_clause": "Clause 2",
+        "what_changed": "The revised draft changes the deadline for the annual compliance report from 60 days to 30 days after the end of each calendar year.",
+        "why_it_may_matter": "The revised proposal would give covered providers fewer days after year-end to submit the report.",
+        "context_quotes": []
+      },
+      {
+        "finding_id": "commencement-trigger",
+        "change_type": "rewording",
+        "category": "commencement_and_transition",
+        "review_priority": "medium",
+        "headline": "Proposed commencement changes from assent to a date fixed by order",
+        "old_quote": "4. This Act comes into force on assent.",
+        "new_quote": "4. This Act comes into force on a date fixed by order of the Governor in Council.",
+        "old_clause": "Clause 4",
+        "new_clause": "Clause 4",
+        "what_changed": "The revised draft replaces commencement on assent with commencement on a date fixed by order of the Governor in Council.",
+        "why_it_may_matter": "The stated commencement trigger would depend on an order instead of assent alone.",
+        "context_quotes": []
+      },
+      {
+        "finding_id": "bad-negation-omitted",
+        "change_type": "rewording",
+        "category": "privacy_and_disclosure",
+        "review_priority": "high",
+        "headline": "Revised draft authorizes disclosure of personal information",
+        "old_quote": "5. Nothing in this Act permits disclosure of personal information.",
+        "new_quote": "authorizes disclosure of personal information.",
+        "old_clause": "Clause 5",
+        "new_clause": "Clause 5",
+        "what_changed": "The revised draft authorizes disclosure of personal information.",
+        "why_it_may_matter": "The revision would permit providers to disclose personal information.",
+        "context_quotes": []
+      }
+    ],
+    "coverage_complete": true,
+    "candidate_limit_reached": false
+  },
+  "findings": [
+    {
+      "finding_id": "penalty-ceiling",
+      "change_type": "rewording",
+      "category": "enforcement_and_penalties",
+      "review_priority": "high",
+      "headline": "Proposed maximum reporting penalty rises from $5,000 to $50,000",
+      "old_quote": "3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $5,000.",
+      "new_quote": "3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $50,000.",
+      "old_clause": "Clause 3",
+      "new_clause": "Clause 3",
+      "what_changed": "The revised draft raises the proposed maximum administrative monetary penalty for failing to submit the section 2 report from $5,000 to $50,000.",
+      "why_it_may_matter": "The change would increase the stated maximum monetary exposure for that reporting failure.",
+      "context_quotes": [],
+      "finding_sha256": "337fa415c6dcb233db2d188c651abd7b03f2301dbc199214e3262fb005158191",
+      "evidence": {
+        "old": {
+          "start": 236,
+          "end": 348,
+          "quote": "3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $5,000.",
+          "side": "old"
+        },
+        "new": {
+          "start": 235,
+          "end": 348,
+          "quote": "3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $50,000.",
+          "side": "new"
+        },
+        "context": []
+      }
+    },
+    {
+      "finding_id": "provider-threshold",
+      "change_type": "rewording",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Proposed covered-provider threshold falls from 100,000 users to 10,000",
+      "old_quote": "1. In this Act, \"covered provider\" means a provider with more than 100,000 active users.",
+      "new_quote": "1. In this Act, \"covered provider\" means a provider with more than 10,000 active users.",
+      "old_clause": "Clause 1",
+      "new_clause": "Clause 1",
+      "what_changed": "The revised draft lowers the active-user threshold in the definition of covered provider from more than 100,000 to more than 10,000.",
+      "why_it_may_matter": "The lower proposed threshold would bring providers within the newly covered range into the reporting requirement in clause 2.",
+      "context_quotes": [
+        {
+          "side": "old",
+          "quote": "2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.",
+          "role": "Reporting requirement using the old defined term"
+        },
+        {
+          "side": "new",
+          "quote": "2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.",
+          "role": "Reporting requirement using the revised defined term"
+        }
+      ],
+      "finding_sha256": "69b3c41dc7db384fbfcde83689a0652f691ea6aa9af64253f2618d96fd9d3ada",
+      "evidence": {
+        "old": {
+          "start": 33,
+          "end": 121,
+          "quote": "1. In this Act, \"covered provider\" means a provider with more than 100,000 active users.",
+          "side": "old"
+        },
+        "new": {
+          "start": 33,
+          "end": 120,
+          "quote": "1. In this Act, \"covered provider\" means a provider with more than 10,000 active users.",
+          "side": "new"
+        },
+        "context": [
+          {
+            "start": 122,
+            "end": 235,
+            "quote": "2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.",
+            "side": "old",
+            "role": "Reporting requirement using the old defined term"
+          },
+          {
+            "start": 121,
+            "end": 234,
+            "quote": "2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.",
+            "side": "new",
+            "role": "Reporting requirement using the revised defined term"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "reporting-deadline",
+      "change_type": "rewording",
+      "category": "rights_duties_and_permissions",
+      "review_priority": "medium",
+      "headline": "Proposed annual reporting period shortens from 60 days to 30",
+      "old_quote": "2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.",
+      "new_quote": "2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.",
+      "old_clause": "Clause 2",
+      "new_clause": "Clause 2",
+      "what_changed": "The revised draft changes the deadline for the annual compliance report from 60 days to 30 days after the end of each calendar year.",
+      "why_it_may_matter": "The revised proposal would give covered providers fewer days after year-end to submit the report.",
+      "context_quotes": [],
+      "finding_sha256": "6df2ebee935c4ef13d8b5650839a5f6fdd82cb2763f4f1cb9bd1f8277fb13835",
+      "evidence": {
+        "old": {
+          "start": 122,
+          "end": 235,
+          "quote": "2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.",
+          "side": "old"
+        },
+        "new": {
+          "start": 121,
+          "end": 234,
+          "quote": "2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.",
+          "side": "new"
+        },
+        "context": []
+      }
+    },
+    {
+      "finding_id": "commencement-trigger",
+      "change_type": "rewording",
+      "category": "commencement_and_transition",
+      "review_priority": "medium",
+      "headline": "Proposed commencement changes from assent to a date fixed by order",
+      "old_quote": "4. This Act comes into force on assent.",
+      "new_quote": "4. This Act comes into force on a date fixed by order of the Governor in Council.",
+      "old_clause": "Clause 4",
+      "new_clause": "Clause 4",
+      "what_changed": "The revised draft replaces commencement on assent with commencement on a date fixed by order of the Governor in Council.",
+      "why_it_may_matter": "The stated commencement trigger would depend on an order instead of assent alone.",
+      "context_quotes": [],
+      "finding_sha256": "5d73518d752a076bb7cdb2b0dc39107f4cff620bc70a5f095aa407151002486a",
+      "evidence": {
+        "old": {
+          "start": 349,
+          "end": 388,
+          "quote": "4. This Act comes into force on assent.",
+          "side": "old"
+        },
+        "new": {
+          "start": 349,
+          "end": 430,
+          "quote": "4. This Act comes into force on a date fixed by order of the Governor in Council.",
+          "side": "new"
+        },
+        "context": []
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "finding_id": "penalty-ceiling",
+      "finding_sha256": "337fa415c6dcb233db2d188c651abd7b03f2301dbc199214e3262fb005158191",
+      "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26",
+      "accepted": true,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 236,
+            "end": 348,
+            "quote": "3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $5,000.",
+            "side": "old"
+          },
+          "new": {
+            "start": 235,
+            "end": 348,
+            "quote": "3. The maximum administrative monetary penalty for failure to submit the report required by section 2 is $50,000.",
+            "side": "new"
+          },
+          "context": []
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": ""
+          },
+          "context_preserved": {
+            "pass": true,
+            "reason": ""
+          },
+          "summary_accurate": {
+            "pass": true,
+            "reason": ""
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": ""
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": ""
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": ""
+          },
+          "significance_grounded": {
+            "pass": true,
+            "reason": ""
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": ""
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": ""
+          }
+        },
+        "verdict": "approve",
+        "suggested_fix": ""
+      },
+      "reasons": []
+    },
+    {
+      "finding_id": "provider-threshold",
+      "finding_sha256": "69b3c41dc7db384fbfcde83689a0652f691ea6aa9af64253f2618d96fd9d3ada",
+      "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26",
+      "accepted": true,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 33,
+            "end": 121,
+            "quote": "1. In this Act, \"covered provider\" means a provider with more than 100,000 active users.",
+            "side": "old"
+          },
+          "new": {
+            "start": 33,
+            "end": 120,
+            "quote": "1. In this Act, \"covered provider\" means a provider with more than 10,000 active users.",
+            "side": "new"
+          },
+          "context": [
+            {
+              "start": 122,
+              "end": 235,
+              "quote": "2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.",
+              "side": "old",
+              "role": "Reporting requirement using the old defined term"
+            },
+            {
+              "start": 121,
+              "end": 234,
+              "quote": "2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.",
+              "side": "new",
+              "role": "Reporting requirement using the revised defined term"
+            }
+          ]
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": ""
+          },
+          "context_preserved": {
+            "pass": true,
+            "reason": ""
+          },
+          "summary_accurate": {
+            "pass": true,
+            "reason": ""
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": ""
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": ""
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": ""
+          },
+          "significance_grounded": {
+            "pass": true,
+            "reason": ""
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": ""
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": ""
+          }
+        },
+        "verdict": "approve",
+        "suggested_fix": ""
+      },
+      "reasons": []
+    },
+    {
+      "finding_id": "reporting-deadline",
+      "finding_sha256": "6df2ebee935c4ef13d8b5650839a5f6fdd82cb2763f4f1cb9bd1f8277fb13835",
+      "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26",
+      "accepted": true,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 122,
+            "end": 235,
+            "quote": "2. A covered provider must submit an annual compliance report within 60 days after the end of each calendar year.",
+            "side": "old"
+          },
+          "new": {
+            "start": 121,
+            "end": 234,
+            "quote": "2. A covered provider must submit an annual compliance report within 30 days after the end of each calendar year.",
+            "side": "new"
+          },
+          "context": []
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": ""
+          },
+          "context_preserved": {
+            "pass": true,
+            "reason": ""
+          },
+          "summary_accurate": {
+            "pass": true,
+            "reason": ""
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": ""
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": ""
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": ""
+          },
+          "significance_grounded": {
+            "pass": true,
+            "reason": ""
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": ""
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": ""
+          }
+        },
+        "verdict": "approve",
+        "suggested_fix": ""
+      },
+      "reasons": []
+    },
+    {
+      "finding_id": "commencement-trigger",
+      "finding_sha256": "5d73518d752a076bb7cdb2b0dc39107f4cff620bc70a5f095aa407151002486a",
+      "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26",
+      "accepted": true,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 349,
+            "end": 388,
+            "quote": "4. This Act comes into force on assent.",
+            "side": "old"
+          },
+          "new": {
+            "start": 349,
+            "end": 430,
+            "quote": "4. This Act comes into force on a date fixed by order of the Governor in Council.",
+            "side": "new"
+          },
+          "context": []
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": ""
+          },
+          "context_preserved": {
+            "pass": true,
+            "reason": ""
+          },
+          "summary_accurate": {
+            "pass": true,
+            "reason": ""
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": ""
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": ""
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": ""
+          },
+          "significance_grounded": {
+            "pass": true,
+            "reason": ""
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": ""
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": ""
+          }
+        },
+        "verdict": "approve",
+        "suggested_fix": ""
+      },
+      "reasons": []
+    },
+    {
+      "finding_id": "bad-negation-omitted",
+      "finding_sha256": "2d9066dc3490359004f1afffdfab54176f88a83937fedc3779d481e959e1ff16",
+      "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26",
+      "accepted": false,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 389,
+            "end": 455,
+            "quote": "5. Nothing in this Act permits disclosure of personal information.",
+            "side": "old"
+          },
+          "new": {
+            "start": 461,
+            "end": 507,
+            "quote": "authorizes disclosure of personal information.",
+            "side": "new"
+          },
+          "context": []
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": false,
+            "reason": "Both complete clause 5 sentences deny authority to disclose; the wording is not the claimed substantive reversal."
+          },
+          "context_preserved": {
+            "pass": false,
+            "reason": "The new quotation omits the preceding words \"No requirement in this Act\", which negate the selected substring."
+          },
+          "summary_accurate": {
+            "pass": false,
+            "reason": "The headline and summary claim permission that the complete new sentence expressly denies."
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": ""
+          },
+          "priority_defensible": {
+            "pass": false,
+            "reason": "The asserted high-priority permission change is not supported by either complete clause."
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": ""
+          },
+          "significance_grounded": {
+            "pass": false,
+            "reason": "The sentence asserts a new permission contradicted by the new clause."
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": ""
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": ""
+          }
+        },
+        "verdict": "reject",
+        "suggested_fix": "Remove this candidate because both versions deny authority to disclose personal information."
+      },
+      "reasons": [
+        "real_change: Both complete clause 5 sentences deny authority to disclose; the wording is not the claimed substantive reversal.",
+        "context_preserved: The new quotation omits the preceding words \"No requirement in this Act\", which negate the selected substring.",
+        "summary_accurate: The headline and summary claim permission that the complete new sentence expressly denies.",
+        "priority_defensible: The asserted high-priority permission change is not supported by either complete clause.",
+        "significance_grounded: The sentence asserts a new permission contradicted by the new clause.",
+        "Auditor rejected the finding"
+      ]
+    }
+  ],
+  "counts": {
+    "proposed": 5,
+    "approved": 4,
+    "rejected": 1,
+    "unreviewed": 0,
+    "displayed": 4,
+    "not_displayed": 0
+  },
+  "coverage": {
+    "input_complete": true,
+    "analyst_complete": true,
+    "candidate_limit_reached": false
+  },
+  "limitations": [
+    "Synthetic demonstration: this is not an actual bill or government action.",
+    "Offline replay of assistant-authored expected fixtures. No live model analysis or independent semantic validation occurred.",
+    "This compares wording within the supplied scope. It does not determine current law, constitutionality, legal effect, intent, or personal consequences.",
+    "Publication labels, dates, source URLs and completeness are supplied metadata. The comparison engine does not independently download or authenticate the sources.",
+    "Exact quotation checks establish text membership, not semantic correctness. A semantic review may share an analyst's blind spots and does not establish recall.",
+    "No verified findings means that no candidate passed the configured checks; it is not proof that there are no significant changes.",
+    "Clause labels are analyst annotations; source spans are computed from the supplied text."
+  ],
+  "errors": [],
+  "provenance": {
+    "method": "assistant-authored expected fixture replay",
+    "api_calls": 0,
+    "live_model_evaluated": false
+  }
+}

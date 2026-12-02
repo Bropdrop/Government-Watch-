@@ -1,13 +1,16 @@
 # Government Watch alpha implementation contract
 
-This describes the initial developer alpha (2026-12-02).
+This describes the developer alpha (2026-12-02). The core pair/finding contracts
+remain stable across versions 0.1 and 0.2; the latter adds acquisition bundles
+and manual evaluation.
 
 ## Scope
 
 Python 3.11+, standard library plus `jsonschema`. Local CLI. Supplied versions of
 the same Canadian federal bill, compared in one language. No automatic
 publication or execution of document instructions. Optional OpenAI Responses API
-adapter, explicit model choice, bounded calls and tokens. No API calls in tests
+adapter, explicit model choice, bounded calls and tokens. Supported official
+XML acquisition is a separate bounded adapter. No API calls in tests
 or the offline demo. Tests use unittest. This is an alpha, not a legal-effect or
 current-law determination.
 
@@ -100,7 +103,7 @@ Replay files cannot be mistaken for independently verified live model runs.
 
 ```
 {
- "schema_version": "1.0", "tool_version": "0.1.0a1",
+ "schema_version": "1.0", "tool_version": "0.2.0a1",
  "comparison_id": "...", "analysis_status": "complete"|"incomplete"|"failed",
  "outcome": "findings"|"no_verified_findings"|"needs_review"|"failed",
  "review_mode": "fixture_replay"|"supplied_review"|"live_model",
@@ -124,6 +127,21 @@ All approved findings are kept in JSON. The renderer displays the first
 always limited to supplied scope; audit rejection/coverage gaps stay visible.
 
 ## Supporting modules and fixtures
+
+`parliament_http.py` retrieves and discovers only supported official publication
+pages and their exact advertised XML exports. `parliament_xml.py` parses a
+bounded observed vocabulary into canonical text and exact segment mappings.
+`acquisition.py` creates fresh source bundles and reconstructs them offline.
+See [acquisition](ACQUISITION_SECURITY.md) and [extraction](XML_EXTRACTION.md).
+
+The existing CLI pair argument accepts a JSON file or bundle directory. Directory
+inputs are reconstructed first; checked source metadata appears under
+`provenance.source_acquisition`. Output collision checks protect retained inputs
+before file writes or model requests.
+
+`evaluation.py` prepares hash-bound manual annotations and scores completed
+adjudication. It does not provide ground truth or authenticate reviewer
+independence. See [the evaluation contract](EVALUATION.md).
 
 The versioned instructions live in `src/government_watch/prompts/`. The
 `examples/` directory retains source pairs, candidate responses, bound audits

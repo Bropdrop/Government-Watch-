@@ -87,6 +87,39 @@ def _add_analysis_options(parser: argparse.ArgumentParser) -> None:
                         help="Maximum characters per supplied document (no silent truncation)")
 
 
+def _add_bill_options(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--parliament", type=int, required=True)
+    parser.add_argument("--session", type=int, required=True)
+    parser.add_argument("--bill", required=True, help="Canadian federal bill number, for example C-234")
+    parser.add_argument("--language", choices=("en",), default="en",
+                        help="Automatic XML extraction currently supports English")
+    parser.add_argument("--timeout", type=int, default=30,
+                        help="Timeout per network operation, in seconds")
+
+
+def _pair_input(path: Path) -> tuple[Any, dict[str, Any] | None]:
+    if path.is_dir():
+        from .acquisition import load_pair_input
+        return load_pair_input(path)
+    return read_json(path), None
+
+
+def _protect_inputs(outputs: list[Path], inputs: list[Path]) -> None:
+    """Reject overwriting source records before a write or a billable request."""
+    protected = set()
+    for path in inputs:
+        if path.is_dir():
+            names = ["manifest.json", "pair.json"] + [
+                f"{folder}/{side}.{extension}" for side in ("old", "new")
+                for folder, extension in (("sources", "html"), ("sources", "xml"),
+                                          ("text", "txt"), ("extraction", "json"))]
+            protected.update((path / name).resolve() for name in names)
+        else:
+            protected.add(path.resolve())
+    if any(path.resolve() in protected for path in outputs):
+        raise ContractError("Output would overwrite an input or retained source record; choose another location")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="government-watch", description=
         "Compare supplied Canadian federal bill versions with exact quotation evidence.")
@@ -117,8 +150,68 @@ def main(argv: list[str] | None = None) -> int:
     _add_analysis_options(analyze)
     schemas = commands.add_parser("schemas", help="Write the public JSON schemas")
     schemas.add_argument("--out", type=Path, default=Path("out/schemas"))
+    versions = commands.add_parser("versions", help="List publication tabs from the official Parliament page")
+    _add_bill_options(versions)
+    versions.add_argument("--out", type=Path)
+    acquire = commands.add_parser("acquire", help="Retrieve two supported official XML publications; no model calls")
+    _add_bill_options(acquire)
+    acquire.add_argument("--old", required=True, help="Earlier publication slot, for example first-reading")
+    acquire.add_argument("--new", required=True, help="Later publication slot, for example third-reading")
+    acquire.add_argument("--out", type=Path, required=True, help="New directory for the source bundle")
+    bundle = commands.add_parser("verify-bundle", help="Reconstruct a retained official-source bundle offline")
+    bundle.add_argument("directory", type=Path)
+    template = commands.add_parser("evaluation-template", help="Prepare an unscored, hash-bound annotation template")
+    template.add_argument("report", type=Path)
+    template.add_argument("--out", type=Path, required=True)
+    evaluate = commands.add_parser("evaluate", help="Score completed manual annotations for one retained report")
+    evaluate.add_argument("report", type=Path)
+    evaluate.add_argument("--annotations", type=Path, required=True)
+    evaluate.add_argument("--out", type=Path, required=True)
     args = parser.parse_args(argv)
     try:
+        if args.command in {"versions", "acquire"}:
+            from .acquisition import acquire_pair, list_versions
+            from .parliament_http import OfficialClient
+            client = OfficialClient(timeout=args.timeout)
+            options = {"parliament": args.parliament, "session": args.session,
+                       "bill_number": args.bill, "language": args.language, "client": client}
+            if args.command == "versions":
+                result = list_versions(**options)
+                if args.out:
+                    _write(args.out, _json(result))
+                    print(f"Official publication tabs written to {args.out.resolve()}")
+                else:
+                    print(_json(result), end="")
+                return 0
+            result = acquire_pair(**options, old_version=args.old, new_version=args.new, out=args.out)
+            pair = result["pair"]
+            print(f"Official-source bundle: {args.out.resolve()}")
+            print(f"Earlier: {pair['old']['version_label']} | {pair['old']['published_at']}")
+            print(f"Later: {pair['new']['version_label']} | {pair['new']['published_at']}")
+            print("Source snapshots and extracted text reconstructed locally. No model analysis performed.")
+            return 0
+        if args.command == "verify-bundle":
+            from .acquisition import verify_bundle
+            result = verify_bundle(args.directory)
+            print(f"Bundle reconstructs from saved source snapshots: {result['pair']['comparison_id']}")
+            print(f"Pair SHA-256: {result['manifest']['pair_sha256']}")
+            print("Integrity verified offline; publisher signatures and recorded retrieval times are not authenticated.")
+            return 0
+        if args.command in {"evaluation-template", "evaluate"}:
+            from .evaluation import prepare_evaluation, score_evaluation
+            report = read_json(args.report)
+            if args.command == "evaluation-template":
+                _protect_inputs([args.out], [args.report])
+                _write(args.out, _json(prepare_evaluation(report)))
+                print(f"Unscored annotation template: {args.out.resolve()}")
+                print("Complete an independent change inventory and finding judgments before requesting metrics.")
+                return 0
+            _protect_inputs([args.out / "evaluation.json"], [args.report, args.annotations])
+            result = score_evaluation(report, read_json(args.annotations))
+            _write(args.out / "evaluation.json", _json(result))
+            print(f"Evaluation status: {result['status']}")
+            print(f"Evaluation record: {(args.out / 'evaluation.json').resolve()}")
+            return 0 if result["status"] == "scored" else 2
         if args.command == "schemas":
             for name, schema in (("pair", PAIR_SCHEMA), ("analyst", ANALYST_SCHEMA), ("auditor", AUDIT_SCHEMA)):
                 _write(args.out / f"{name}.schema.json", _json(schema))
@@ -134,20 +227,29 @@ def main(argv: list[str] | None = None) -> int:
                                     "api_calls": 0, "live_model_evaluated": False}
             write_report(report, args.out)
             return _summary(report, args.out)
-        pair = read_json(args.pair)
+        pair, acquisition = _pair_input(args.pair)
         if args.command == "validate":
             validate_pair(pair)
             print(f"Valid supplied pair: {pair['comparison_id']} | SHA-256 {canonical_hash(pair)}")
-            print("Completeness and source provenance are caller assertions, not download verification.")
+            print("Retained official-source bundle reconstructed offline." if acquisition else
+                  "Completeness and source provenance are caller assertions, not download verification.")
             return 0
         if args.command == "diff":
-            result = _json(diff_pair(pair))
+            if args.out:
+                _protect_inputs([args.out], [args.pair])
+            raw_diff = diff_pair(pair)
+            if acquisition:
+                raw_diff["source_acquisition"] = acquisition
+            result = _json(raw_diff)
             if args.out:
                 _write(args.out, result)
             else:
                 print(result, end="")
             return 0
         if args.command == "prepare":
+            _protect_inputs([args.out / name for name in (
+                "pair.json", "analyst_request.json", "auditor_prompt.md", "auditor.schema.json", "manifest.json")],
+                [args.pair])
             validate_pair(pair)
             if not 1 <= args.candidate_limit <= 50:
                 raise ContractError("Candidate limit must be between 1 and 50")
@@ -160,11 +262,15 @@ def main(argv: list[str] | None = None) -> int:
             _write(args.out / "auditor_prompt.md", _resource("prompts/auditor.md"))
             _write(args.out / "auditor.schema.json", _json(AUDIT_SCHEMA))
             _write(args.out / "manifest.json", _json({"pair_sha256": canonical_hash(pair),
-                                                       "analysis_performed": False}))
+                                                       "analysis_performed": False,
+                                                       "source_acquisition": acquisition}))
             print(f"Prepared prompts in {args.out.resolve()}; no analysis or API calls performed")
             return 0
         if not 1 <= args.max_chars <= 100000:
             raise ContractError("max-chars must be between 1 and the supported 100000-character bound")
+        _protect_inputs([args.out / name for name in (
+            "report.json", "report.html", "report.md", "pair.json", "manifest.json", "candidates.json", "audits.json")],
+            [args.pair] + ([args.candidates, args.audits] if args.command == "verify" else []))
         if args.command == "verify":
             candidates, bundle = read_json(args.candidates), read_json(args.audits)
             reviewer = ReplayReviewer(pair, candidates, bundle)
@@ -186,6 +292,14 @@ def main(argv: list[str] | None = None) -> int:
         else:
             report["provenance"] = {"method": "supplied hash-bound review transcript",
                                     "reviewer_identity_authenticated": False}
+        if acquisition:
+            from .engine import BASE_LIMITATIONS
+            report["provenance"]["source_acquisition"] = acquisition
+            report["limitations"] = [
+                "Publication metadata and complete supported XML scope were reconstructed from "
+                "retained Parliament HTML/XML. Offline integrity does not authenticate publisher "
+                "signatures or recorded retrieval times."
+                if line == BASE_LIMITATIONS[1] else line for line in report["limitations"]]
         write_report(report, args.out)
         return _summary(report, args.out)
     except (ContractError, OSError, ValueError, RuntimeError) as exc:

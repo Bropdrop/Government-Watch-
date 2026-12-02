@@ -2,13 +2,14 @@
 
 **Follow changes to proposed law. Inspect the evidence.**
 
-Government Watch compares two supplied versions of a Canadian federal bill and
+Government Watch retrieves supported official Canadian federal bill publications,
+compares two versions, and
 produces a report about changes to powers, duties, privacy, oversight,
 eligibility, definitions, penalties and commencement. Every accepted finding
 includes exact quotations. Code checks the quotations; a separate reviewer
 assesses their meaning and context.
 
-**Version `0.1.0a1`: runnable, offline-tested developer alpha.** Live model
+**Version `0.2.0a1`: official acquisition and evaluation preparation.** Live model
 accuracy has not been evaluated. Bundled candidate and review responses are
 assistant-authored expected fixtures, not independent legal review.
 
@@ -37,10 +38,48 @@ Read committed reports:
 - [Historical Bill C-234 example](examples/real/report.md)
 - [Historical source scope and reconstruction](examples/real/README.md)
 
+## Retrieve an official bill
+
+These commands make bounded requests to Parliament. They use no model API or
+inference credits. Choose a new output directory for each acquisition.
+
+```sh
+government-watch versions --parliament 44 --session 1 --bill C-234
+
+government-watch acquire --parliament 44 --session 1 --bill C-234 \
+  --old first-reading --new third-reading --out out/c234
+
+government-watch verify-bundle out/c234
+government-watch diff out/c234 --out out/c234-diff.json
+government-watch prepare out/c234 --out out/c234-prepared
+```
+
+The bundle retains original HTML/XML bytes, extracted text, exact XML-to-text
+segments, source URLs, retrieval records and hashes. Verification reconstructs
+the pair offline and rejects inconsistent or changed records. Reports and
+prepared requests retain the checked acquisition provenance when given a bundle
+directory.
+
+**Automatic extraction currently supports the documented English House-origin
+`C-` bill formats.** Schedules, tables, formulas, deletion markup, French and
+Senate-origin XML are unsupported; encountering one rejects the complete
+extraction. No oversized or unsupported bill is silently shortened.
+
+Publication slots and legislative events can differ: C-234's `second-reading`
+URL serves an **As amended by committee** publication dated November 23, 2022.
+The importer checks actual document metadata, including the XML stage and date.
+It does not infer current law from a URL or an assent label.
+
+Try the [retained official acquisition](examples/acquired/c234/README.md)
+offline. See [network boundaries](docs/ACQUISITION_SECURITY.md) and
+[XML extraction rules](docs/XML_EXTRACTION.md).
+
 ## Implemented
 
 | Capability | Behavior |
 | --- | --- |
+| Acquisition | Bounded official HTTPS; XML exports must be advertised by matching Parliament pages. |
+| Reconstruction | Source bytes, metadata, canonical text, segments and pair hashes checked offline. |
 | Identity | Matching Parliament, session, bill number and language required. |
 | Scope | Full bill or named clauses, with explicit supplied completeness. |
 | Raw diff | Unreviewed wording differences without a model. |
@@ -51,11 +90,13 @@ Read committed reports:
 | Replay | Canonical hashes bind reviews to the pair and complete finding. |
 | Reports | JSON, Markdown and standalone HTML; rejected and unreviewed counts remain visible. |
 | Limits | Input, candidate, API-call and output bounds; no silent truncation. |
+| Evaluation | Hash-bound manual annotations; unknown or unfinished accuracy rates stay unscored. |
 
 The first five findings receive prominence; **all accepted findings remain
 visible**. Reaching the separate candidate ceiling marks coverage incomplete.
-The report displays supplied version/stage labels. It does not independently
-establish current legislative status or whether a provision is in force.
+Reports display version/stage labels from the supplied pair or reconstructed
+source bundle. They do not establish current legislative status or whether a
+provision is in force.
 
 ## Historical C-234 example
 
@@ -82,6 +123,10 @@ them is not independent semantic review.
 
 Prefix each command with `government-watch`.
 
+`PAIR` can be a supplied JSON file or an acquisition bundle directory. Directory
+inputs are reconstructed before use; a detached `pair.json` is treated as a
+supplied file without the bundle's source checks.
+
 | Command | Purpose |
 | --- | --- |
 | `demo --out out/demo` | Packaged synthetic replay, offline. |
@@ -91,6 +136,11 @@ Prefix each command with `government-watch`.
 | `verify PAIR.json --candidates CANDIDATES.json --audits AUDITS.json --out out/review` | Validate and replay supplied responses. |
 | `analyze PAIR.json --model MODEL --out out/live` | Bounded analyst/auditor API calls. |
 | `schemas --out out/schemas` | Export public JSON schemas. |
+| `versions --parliament N --session N --bill C-N` | List official publication tabs. |
+| `acquire --parliament N --session N --bill C-N --old SLOT --new SLOT --out DIR` | Retrieve a fresh official source bundle. |
+| `verify-bundle DIR` | Reconstruct a saved bundle offline. |
+| `evaluation-template REPORT.json --out ANNOTATIONS.json` | Prepare an unreviewed annotation template. |
+| `evaluate REPORT.json --annotations ANNOTATIONS.json --out DIR` | Score completed manual adjudication, or return unscored. |
 
 Use [the synthetic pair](examples/synthetic/pair.json) as an input template.
 Prepared requests separate trusted instructions from an `input` data object
@@ -130,11 +180,31 @@ Offsets use Unicode code points: start inclusive, end exclusive. Quotes match
 retained text exactly after JSON decoding. Text hashes cover UTF-8; structured
 hashes use sorted-key compact JSON with `ensure_ascii=False`.
 
-Exit `0`: completed within supported scope. Exit `2`: invalid input, failure,
+Comparison exit `0`: completed within supported scope. Exit `2`: invalid input, failure,
 incomplete coverage or a report needing attention. Completed reports can have
 accepted and rejected candidates; inspect counts and coverage. Use a fresh
 output directory for separate runs and check the exit code. Old files do not
 prove that a new run succeeded.
+
+## Evaluate the analysis honestly
+
+```sh
+government-watch evaluation-template out/demo/report.json --out annotations.json
+government-watch evaluate out/demo/report.json \
+  --annotations annotations.json --out out/evaluation
+```
+
+The untouched template returns **unscored** with null rates and exit `2`.
+A separate reviewer must inventory expected changes from the sources and judge
+the accepted findings. Complete, declared independent adjudication is required
+before calculating descriptive precision and recall. Reviewer independence is
+recorded as a declaration, not authenticated. Assistant or synthetic annotations
+are identified explicitly; a single scored report is not a product benchmark.
+
+The [evaluation protocol](docs/EVALUATION.md) explains blinded source review,
+misses, false positives, many-to-many matches, empty denominators and incomplete
+runs. [Harness examples](examples/evaluation/README.md) deliberately remain
+unscored. No live model accuracy result is claimed.
 
 ## Validation and limits
 
@@ -143,12 +213,14 @@ python -m unittest discover -s tests -v
 python examples/real/verify_sources.py
 ```
 
-**77 offline tests** cover contracts, evidence, provider mocks, CLI and report
-rendering. CI runs them and both demos on Python 3.11–3.13. See
+The offline tests cover contracts, evidence, provider mocks, CLI, rendering,
+official-source acquisition, XML extraction and manual evaluation. CI runs them,
+both original demos and retained-source reconstruction on Python 3.11–3.13. See
 [validation](docs/VALIDATION.md) and [the handoff log](docs/PROGRESS.md).
 
-- Source URLs and completeness flags are supplier assertions. General source
-  acquisition/authentication is not implemented.
+- Supplied pair files retain caller assertions. Supported acquisition bundles
+  add checked official retrieval records and reproducible extraction; offline
+  hashes do not authenticate publisher signatures or recorded retrieval times.
 - The historical fixture has a reproducible, scoped extraction recipe.
 - English-to-English and French-to-French inputs are accepted. Bundled examples
   are English, and explanation prompts produce English prose.
@@ -161,10 +233,10 @@ rendering. CI runs them and both demos on Python 3.11–3.13. See
 
 ## Next milestones
 
-Official acquisition, independently annotated evaluation, live-model
-qualification, amendment/vote links, proposed regulations and provincial
-adapters. These are future work. The same evidence standards apply to every
-party and government.
+Broader XML structure/language support, an independently annotated benchmark,
+live-model qualification, amendment/vote links, proposed regulations and
+provincial adapters. These are future work. The same evidence standards apply
+to every party and government.
 
 MIT-licensed software. Parliament source material retains its applicable terms
 and attribution; the software licence does not relicense third-party documents.

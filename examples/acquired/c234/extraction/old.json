@@ -1,0 +1,228 @@
+{
+  "extraction": {
+    "method": "parliament_bill_xml",
+    "version": "1.0",
+    "title": "An Act to amend the Greenhouse Gas Pollution Pricing Act",
+    "short_title": "",
+    "publication_slot": "first-reading",
+    "stage": "first-reading-house",
+    "stage_text": null,
+    "chapter": null,
+    "source_sha256": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+    "text_sha256": "f1fd1cb83641eb0e77da4bee3bf4922d307cc19146091df9c8d192a7c2b53946",
+    "scope": "full_bill",
+    "included_sections": [
+      "Identification/LongTitle",
+      "Introduction/Summary",
+      "Introduction/Enacts",
+      "Body"
+    ],
+    "omitted_sections": [
+      {
+        "path": "/Bill/Identification[1]/BillNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/Parliament[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 7
+      },
+      {
+        "path": "/Bill/Identification[1]/ShortTitle[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/RunningHead[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/BillHistory[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 6
+      },
+      {
+        "path": "/Bill/Identification[1]/BillSponsor[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 2
+      },
+      {
+        "path": "/Bill/Identification[1]/BillRefNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      }
+    ],
+    "counts": {
+      "elements": 76,
+      "source_text_chars": 1490,
+      "comments_ignored": 0,
+      "segments": 20,
+      "sections": 1,
+      "definitions": 1,
+      "preambles": 0,
+      "schedules": 0,
+      "page_breaks": 0,
+      "canonical_text_chars": 1419
+    },
+    "limits": {
+      "max_bytes": 2000000,
+      "max_depth": 64,
+      "max_elements": 50000,
+      "max_text_chars": 100000,
+      "max_source_text_chars": 2000000
+    },
+    "text_convention": "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF.",
+    "limitations": [
+      "Only the documented observed English House bill XML vocabulary is supported.",
+      "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+      "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+      "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+      "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+      "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+    ]
+  },
+  "segments": [
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]",
+      "kind": "long_title",
+      "start": 0,
+      "end": 56,
+      "text": "An Act to amend the Greenhouse Gas Pollution Pricing Act"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 58,
+      "end": 65,
+      "text": "SUMMARY"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 67,
+      "end": 276,
+      "text": "This enactment amends the Greenhouse Gas Pollution Pricing Act to expand the definition of eligible farming machinery and extend the exemption for qualifying farming fuel to marketable natural gas and propane."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 278,
+      "end": 390,
+      "text": "Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 392,
+      "end": 411,
+      "text": "2018, c. 12, s. 186"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 413,
+      "end": 449,
+      "text": "Greenhouse Gas Pollution\nPricing Act"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 451,
+      "end": 452,
+      "text": "1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 454,
+      "end": 457,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 459,
+      "end": 613,
+      "text": "The definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 615,
+      "end": 620,
+      "text": "(b.1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 622,
+      "end": 774,
+      "text": "property used for the purpose of providing heating or cooling to a building or similar structure, including those used for raising or housing livestock;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 776,
+      "end": 779,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 781,
+      "end": 893,
+      "text": "Paragraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 895,
+      "end": 898,
+      "text": "(c)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 900,
+      "end": 985,
+      "text": "an industrial machine or a stationary or portable engine, including a grain dryer; or"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[3]/Label[1]",
+      "kind": "label",
+      "start": 987,
+      "end": 990,
+      "text": "(3)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[3]/Text[1]",
+      "kind": "text",
+      "start": 992,
+      "end": 1143,
+      "text": "The definition eligible farming machinery in section 3 of the Act is amended by adding “or” at the end of paragraph (e) and by repealing paragraph (f)."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[4]/Label[1]",
+      "kind": "label",
+      "start": 1145,
+      "end": 1148,
+      "text": "(4)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[4]/Text[1]",
+      "kind": "text",
+      "start": 1150,
+      "end": 1242,
+      "text": "The definition qualifying farming fuel in section 3 of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[4]/AmendedText[1]/SectionPiece[1]/Definition[1]/Text[1]",
+      "kind": "text",
+      "start": 1244,
+      "end": 1418,
+      "text": "qualifying farming fuel means a type of fuel that is gasoline, light fuel oil, marketable natural gas, propane or a prescribed type of fuel. (combustible agricole admissible)"
+    }
+  ]
+}

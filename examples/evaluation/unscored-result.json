@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "status": "unscored",
+  "report_sha256": "2c0870f8771f6f679e754ae8b3c30490821b6db99ff9a7e615d49ee6ba07361f",
+  "pair_sha256": "95458fbc57a28923cbb0bae3b6ff67c66f88da2e4d9a24d94981ac31c5f88f26",
+  "annotation_sha256": "c6368879f179fbb667cf393f31b3e7764482efa8e14cc4a4568c6c5fa7984c7d",
+  "report_context": {
+    "comparison_id": "synthetic-covered-provider-demo",
+    "scope": {
+      "kind": "full_bill",
+      "description": "Complete invented five-clause demonstration. No real bill, government policy, or current law is represented."
+    },
+    "analysis_status": "complete",
+    "outcome": "findings",
+    "review_mode": "fixture_replay",
+    "pair_origin": "synthetic",
+    "analysis_coverage": {
+      "input_complete": true,
+      "analyst_complete": true,
+      "candidate_limit_reached": false
+    },
+    "unreviewed_candidate_count": 0,
+    "output_complete": true,
+    "output_incomplete_or_failed": false
+  },
+  "reviewer_kind": "test_fixture",
+  "review_provenance": {
+    "reviewer_id": "assistant-authored-synthetic-harness-fixture",
+    "reviewer_kind": "test_fixture",
+    "independence_declared": false,
+    "independence_basis": "No independent reviewer participated; this is an assistant-authored harness example only.",
+    "reviewed_at": "2026-12-02",
+    "method": "synthetic_fixture"
+  },
+  "independence": {
+    "status": "not_declared",
+    "authenticated": false
+  },
+  "synthetic_fixture": true,
+  "non_benchmark": true,
+  "performance_claim": "Single-report descriptive adjudication only; no general model-accuracy benchmark is established.",
+  "unscored_reasons": [
+    "The reviewer has not confirmed a complete expected-change inventory for the supplied scope.",
+    "Adjudication has not been marked complete.",
+    "Every accepted finding needs a finished supported-change or false-positive judgment.",
+    "Independent review has not been declared; it cannot be inferred from hashes or separate files.",
+    "Synthetic harness annotations do not establish independent adjudication and are not scored as a benchmark."
+  ],
+  "metrics": {
+    "finding_precision": {
+      "value": null,
+      "numerator": null,
+      "denominator": 4,
+      "unit": "accepted findings",
+      "definition": "Accepted findings judged fully supported, counted once each, divided by all accepted findings.",
+      "undefined_reason": "Adjudication is unfinished."
+    },
+    "expected_change_recall": {
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "unit": "expected substantive changes in the supplied scope",
+      "definition": "Distinct expected changes matched by at least one supported finding, divided by the confirmed expected-change inventory.",
+      "undefined_reason": "Adjudication or the expected inventory is unfinished."
+    }
+  },
+  "adjudicated_counts": null,
+  "false_positive_finding_ids": null,
+  "missed_expected_change_ids": null,
+  "limitations": [
+    "Independence and reviewer identity are declarations, not authenticated provenance.",
+    "Expected source quotes are checked verbatim; their significance and mappings remain manual judgments.",
+    "Finding precision and expected-change recall use different units; one-to-many and many-to-one mappings are counted once per unit.",
+    "The expected inventory can omit changes even when its author marks it complete.",
+    "These rates concern only accepted output and the declared supplied scope, not all proposals, current law, or general model performance.",
+    "This involves synthetic material or a harness fixture and is not evidence of real-world accuracy.",
+    "The evaluated report is a replay/supplied review record, not evidence of live model detection accuracy."
+  ]
+}
