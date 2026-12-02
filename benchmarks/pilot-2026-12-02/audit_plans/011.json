@@ -1,0 +1,17 @@
+{
+  "kind": "audit_call_plan_not_a_semantic_result",
+  "input_id": "011",
+  "pair_sha256": "72b9e0310ba7dfb5a897b850afa983806b1be669e204982f0247e9e463196e87",
+  "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+  "analyst_response_sha256": null,
+  "scheduled": [],
+  "deterministic_rejections": [],
+  "planning_errors": [
+    "new: supplied scope completeness is incomplete"
+  ],
+  "planning_callback_counts": {
+    "analyst": 0,
+    "auditor": 0
+  },
+  "semantic_auditor_calls_in_planning": 0
+}

@@ -1,0 +1,68 @@
+{
+  "findings": [
+    {
+      "finding_id": "f1",
+      "change_type": "rewording",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Intimate-partner offence reference becomes part of an express violence description",
+      "old_quote": "(2)\n\nSubsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and",
+      "new_quote": "(2)\n\nParagraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and",
+      "old_clause": "Clause 1(2), proposed paragraph 515(4.3)(c.1)",
+      "new_clause": "Clause 1(2), proposed paragraph 515(4.3)(c)",
+      "what_changed": "The earlier proposal adds a separate paragraph referring to an offence against the accused's intimate partner. The revised proposal instead replaces paragraph (c) with a description of offences involving violence used, threatened or attempted against a person, expressly including the accused's intimate partner.",
+      "why_it_may_matter": "The revised proposal places the intimate-partner reference within an express violence description, but the supplied text omits the existing paragraph (c) and surrounding subsection needed to establish the full change in coverage.",
+      "context_quotes": []
+    },
+    {
+      "finding_id": "f2",
+      "change_type": "addition",
+      "category": "commencement_and_transition",
+      "review_priority": "medium",
+      "headline": "New commencement clause specifies the thirtieth day after royal assent",
+      "old_quote": null,
+      "new_quote": "Coming into Force\n\n4\n\nThis Act comes into force on the 30th day after the day on which it receives royal assent.",
+      "old_clause": null,
+      "new_clause": "Clause 4",
+      "what_changed": "The revised proposal adds an express commencement clause specifying the 30th day after the day of royal assent. The supplied earlier version contains no corresponding commencement provision.",
+      "why_it_may_matter": "The proposal would expressly tie the Act's commencement to a specified day following royal assent.",
+      "context_quotes": []
+    },
+    {
+      "finding_id": "f3",
+      "change_type": "rewording",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Judicial seminar wording specifies relationships for coercive-control topics",
+      "old_quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;",
+      "new_quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+      "old_clause": "Clause 2, proposed paragraph 60(2)(b)",
+      "new_clause": "Clause 2, proposed paragraph 60(2)(b)",
+      "what_changed": "The seminar provision changes its reference to coercive control to coercive control in intimate partner and family relationships. Intimate partner violence remains a listed seminar subject.",
+      "why_it_may_matter": "The proposal would expressly identify intimate partner and family relationships as the context for the listed coercive-control subject in continuing education for judges.",
+      "context_quotes": []
+    },
+    {
+      "finding_id": "f4",
+      "change_type": "rewording",
+      "category": "oversight_appeals_and_review",
+      "review_priority": "low",
+      "headline": "Seminar reporting wording also specifies relationships for coercive control",
+      "old_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:",
+      "new_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:",
+      "old_clause": "Clause 3, proposed subsection 62.1(1) before paragraph (a)",
+      "new_clause": "Clause 3, proposed subsection 62.1(1) before paragraph (a)",
+      "what_changed": "The description of seminars on which the Council should report to the Minister now specifies coercive control in intimate partner and family relationships, where the earlier wording referred to coercive control without that qualification.",
+      "why_it_may_matter": "This would align the specified subjects of the Council's annual seminar report with the revised list of seminar topics.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+          "role": "Revised seminar subjects referenced by the reporting provision"
+        }
+      ]
+    }
+  ],
+  "coverage_complete": false,
+  "candidate_limit_reached": false
+}

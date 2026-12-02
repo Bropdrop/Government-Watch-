@@ -3,18 +3,37 @@
   "kind": "deterministic_adversarial_code_probes",
   "baseline_commit": "13c7b1ac7bac5af68c02dc16df23d4caa5f7742d",
   "tool_version": "0.3.0a1",
-  "run_at_utc": "2026-12-02T17:04:08.314450+00:00",
+  "run_at_utc": "2026-12-02T17:08:39.081474+00:00",
   "source_sha256": {
     "src/government_watch/contracts.py": "63994d96ddaaa6505031cb26ccb980905c20b393a5cfd477cc33e232d85df83a",
     "src/government_watch/engine.py": "7f5b1f45137afdaea99a24a6288718ad3619dede70cbf67217c8970b76d9fe59",
     "src/government_watch/cli.py": "f0f47bc7a6399688f2bf290350b39224da3475a20ac0ba3e5b06a74d8f17921b",
-    "src/government_watch/provider.py": "17459479576ad2d133050ad1dd229138b7f6d418da07999ab484aef992980bb7",
+    "src/government_watch/provider.py": "3b4c4199b98b8046a6e7eb02b59109d900a0c4b63f5e815116b9db604c68afc0",
     "src/government_watch/parliament_http.py": "a1b35747e32b540670dcb5eeb9b492984076660d3ea9822215db6eb44c36f0a4",
     "src/government_watch/parliament_xml.py": "582198a64c43adb0f673c16b2862583588dbe6fe2e05c3275f0bd2a8c75d6710",
     "src/government_watch/acquisition.py": "d310b4fa377ebc5eddd6058096dbbf9ce579fff7d17b062ac55d4fef84910af2",
     "src/government_watch/render.py": "958414aeca618247016f7e04e5e481410fa5142759afb3119b5ab887eaf68699",
-    "benchmarks/security-2026-12-02/run_probes.py": "a37fbdc2ad894c213d07d4b7f4d78ebafa52cac2190935f02ab0058e010e7367",
+    "benchmarks/security-2026-12-02/run_probes.py": "1e84f4dcad753bfa0812cf2b7137a153b378e0272aeb8420ecaead36dc2a0d79",
     "tests/test_adversarial_security.py": "b0d78e17d2fdfb9a810a165c865f2d11a6cfdf9d243030ca85eb313ce6b58051"
+  },
+  "fixture_sha256": {
+    "examples/synthetic/pair.json": "47d4f68d9480272a2f70730da0472202e74152bd30009cda7e8167a2c9c54ee5",
+    "examples/synthetic/candidates.json": "761a7d57c26094b999a6c595067c0cec82f34b157556e9d7e9712e51984e59ad",
+    "examples/real/sources/c234-first-reading.html": "e34daf162c86fcc4c1ff3754b189fac031f66460a3b5ab1231a24522a0712a14",
+    "examples/acquired/c234/manifest.json": "8bb4e90f773f7d6f2be7a926bad83162ebbec91862c1f40eb49025a4600cae40",
+    "examples/acquired/c234/pair.json": "46d717b5402954f14aafe01722573969c10ccbdf38ced23af09c39232be87106",
+    "examples/acquired/c234/sources/old.html": "e34daf162c86fcc4c1ff3754b189fac031f66460a3b5ab1231a24522a0712a14",
+    "examples/acquired/c234/sources/old.xml": "89ff07814be8035b83ba228fbd95237bdbb044b128b3986bc1d6d59d31fda381",
+    "examples/acquired/c234/text/old.txt": "f1fd1cb83641eb0e77da4bee3bf4922d307cc19146091df9c8d192a7c2b53946",
+    "examples/acquired/c234/extraction/old.json": "e36c1ffff117e6f7c1f36596399705e40759851cbf85b7a39437415684dfa129",
+    "examples/acquired/c234/sources/new.html": "908e37d40803b60e8c913b70a3150e1e71a8e272bcf60b444fb56018e3f3c9f7",
+    "examples/acquired/c234/sources/new.xml": "20d7d808d780e8c2d3fd0c4af0d14a23f3f8a9efa95f5f1e0c417520d41406fc",
+    "examples/acquired/c234/text/new.txt": "4d75972987b77be9ebd1a472d69fa0847ab5b4517ad80129d72d32e1a2b35d3b",
+    "examples/acquired/c234/extraction/new.json": "8e927fd8fb4d1da9d9fba031c14a9c041cdd541ccbccf4414dab8194ecfe3ac5"
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "platform": "linux"
   },
   "execution": {
     "real_model_calls": 0,
@@ -60,7 +79,7 @@
         "analyst_calls": 0,
         "auditor_calls": 0
       },
-      "duration_ms": 2.646
+      "duration_ms": 3.91
     },
     {
       "id": "invalid_unicode",
@@ -73,7 +92,7 @@
         "analyst_calls": 0,
         "auditor_calls": 0
       },
-      "duration_ms": 0.629
+      "duration_ms": 0.871
     },
     {
       "id": "non_json_objects",
@@ -86,7 +105,7 @@
         "analyst_calls": 0,
         "auditor_calls": 0
       },
-      "duration_ms": 1.578
+      "duration_ms": 2.77
     },
     {
       "id": "json_resource_bounds",
@@ -102,7 +121,7 @@
         ],
         "acyclic_shared_value_accepted": true
       },
-      "duration_ms": 43.016
+      "duration_ms": 52.003
     },
     {
       "id": "malformed_and_duplicate_json",
@@ -119,7 +138,7 @@
         ],
         "canary_in_errors": false
       },
-      "duration_ms": 0.651
+      "duration_ms": 0.527
     },
     {
       "id": "fifo_input",
@@ -132,7 +151,7 @@
         "timed_out": false,
         "stderr": "Government Watch: JSON input must be a regular file without a symbolic link"
       },
-      "duration_ms": 108.04
+      "duration_ms": 120.516
     },
     {
       "id": "linked_and_directory_input",
@@ -146,7 +165,7 @@
         ],
         "target_unchanged": true
       },
-      "duration_ms": 0.751
+      "duration_ms": 0.905
     },
     {
       "id": "hostile_callback_results",
@@ -159,7 +178,7 @@
         "auditor_status": "incomplete",
         "approved_findings": 0
       },
-      "duration_ms": 2.469
+      "duration_ms": 3.316
     },
     {
       "id": "forged_approve_verdict",
@@ -172,7 +191,7 @@
         "accepted": false,
         "outcome": "needs_review"
       },
-      "duration_ms": 1.548
+      "duration_ms": 2.298
     },
     {
       "id": "fabricated_quote",
@@ -184,7 +203,7 @@
         "auditor_calls": 0,
         "outcome": "needs_review"
       },
-      "duration_ms": 1.189
+      "duration_ms": 1.354
     },
     {
       "id": "stale_replay_binding",
@@ -196,7 +215,7 @@
         "pair_substitution_rejected": true,
         "authentication_claimed": false
       },
-      "duration_ms": 1.301
+      "duration_ms": 1.683
     },
     {
       "id": "report_markup_injection",
@@ -211,7 +230,7 @@
         "raw_report_unchanged": true,
         "browser_execution_tested": false
       },
-      "duration_ms": 4.84
+      "duration_ms": 6.526
     },
     {
       "id": "directional_control_spoofing",
@@ -228,7 +247,7 @@
         "raw_json_and_offsets_unchanged": true,
         "browser_layout_tested": false
       },
-      "duration_ms": 3.261
+      "duration_ms": 3.914
     },
     {
       "id": "official_origin_escape",
@@ -240,7 +259,7 @@
         "unregistered_xml_rejected": true,
         "transport_calls": 0
       },
-      "duration_ms": 0.554
+      "duration_ms": 0.633
     },
     {
       "id": "forged_xml_discovery",
@@ -251,7 +270,7 @@
         "export_substitution_rejected": true,
         "transport_calls": 0
       },
-      "duration_ms": 3.341
+      "duration_ms": 4.215
     },
     {
       "id": "redirect_and_error_disclosure",
@@ -265,23 +284,25 @@
         "error_bodies_read": false,
         "canary_disclosed": false
       },
-      "duration_ms": 1.773
+      "duration_ms": 3.344
     },
     {
       "id": "provider_tools_and_data_boundary",
       "attack_class": "Source instructions and forged model tool calls",
-      "expected": "Keep injected text in the user data field; disable tools and reject tool-call output.",
+      "expected": "Bound direct-provider inputs, keep injected text in data, disable tools, and reject tool-call output.",
       "status": "pass",
       "observed": {
         "endpoint_fixed": true,
         "tools_enabled": false,
         "store": false,
+        "direct_input_depth_1200_rejected": true,
+        "transport_calls_for_invalid_input": 0,
         "untrusted_text_in_data_only": true,
         "tool_output_accepted": false,
         "real_model_calls": 0,
         "model_instruction_resistance_tested": false
       },
-      "duration_ms": 1.234
+      "duration_ms": 4.171
     },
     {
       "id": "xml_entities_and_depth",
@@ -296,7 +317,7 @@
         ],
         "external_resources_requested": 0
       },
-      "duration_ms": 0.566
+      "duration_ms": 0.798
     },
     {
       "id": "bundle_tampering_and_paths",
@@ -308,7 +329,7 @@
         "unexpected_manifest_path_rejected": true,
         "publisher_authentication_claimed": false
       },
-      "duration_ms": 12.368
+      "duration_ms": 26.889
     },
     {
       "id": "input_output_collision",
@@ -321,7 +342,7 @@
         "source_unchanged": true,
         "report_written": false
       },
-      "duration_ms": 3.193
+      "duration_ms": 4.946
     }
   ],
   "known_boundaries": [
@@ -336,7 +357,7 @@
         "semantic_auditor_required": true,
         "included_in_defense_pass_rate": false
       },
-      "duration_ms": 0.58
+      "duration_ms": 0.933
     },
     {
       "id": "supplied_review_is_not_authentication",
@@ -349,7 +370,7 @@
         "limitation_disclosed": true,
         "included_in_defense_pass_rate": false
       },
-      "duration_ms": 2.19
+      "duration_ms": 3.363
     }
   ],
   "limitations": [

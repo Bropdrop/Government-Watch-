@@ -1,0 +1,308 @@
+{
+  "extraction": {
+    "method": "parliament_bill_xml",
+    "version": "1.0",
+    "title": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)",
+    "short_title": "",
+    "publication_slot": "royal-assent",
+    "stage": "assented-to",
+    "stage_text": null,
+    "chapter": {
+      "year": 2023,
+      "number": 7
+    },
+    "source_sha256": "74e894ede1cbfd122063509ac7c675e4711e9504760623acdc17baa6ff3a1dd5",
+    "text_sha256": "3d9f8a6d42aea9c459b986d79a05419bae8fb23c61f5318e5457db70e0f2b0d6",
+    "scope": "full_bill",
+    "included_sections": [
+      "Identification/LongTitle",
+      "Introduction/Summary",
+      "Introduction/Enacts",
+      "Body"
+    ],
+    "omitted_sections": [
+      {
+        "path": "/Bill/Identification[1]/BillNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/Parliament[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 7
+      },
+      {
+        "path": "/Bill/Identification[1]/ShortTitle[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/RunningHead[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/BillHistory[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 6
+      },
+      {
+        "path": "/Bill/Identification[1]/Chapter[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 5
+      },
+      {
+        "path": "/Bill/Identification[1]/BillRefNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      }
+    ],
+    "counts": {
+      "elements": 91,
+      "source_text_chars": 2535,
+      "comments_ignored": 0,
+      "segments": 31,
+      "sections": 5,
+      "definitions": 0,
+      "preambles": 0,
+      "schedules": 0,
+      "page_breaks": 0,
+      "canonical_text_chars": 2432
+    },
+    "limits": {
+      "max_bytes": 2000000,
+      "max_depth": 64,
+      "max_elements": 50000,
+      "max_text_chars": 100000,
+      "max_source_text_chars": 2000000
+    },
+    "text_convention": "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF.",
+    "limitations": [
+      "Only the documented observed English House bill XML vocabulary is supported.",
+      "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+      "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+      "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+      "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+      "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+    ]
+  },
+  "segments": [
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]",
+      "kind": "long_title",
+      "start": 0,
+      "end": 91,
+      "text": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 93,
+      "end": 100,
+      "text": "SUMMARY"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 102,
+      "end": 471,
+      "text": "This enactment amends the Criminal Code to require a justice, before making a release order in respect of an accused who is charged with an offence against their intimate partner, to consider whether it is desirable, in the interests of the safety and security of any person, to include as a condition of the order that the accused wear an electronic monitoring device."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[2]/Text[1]",
+      "kind": "text",
+      "start": 473,
+      "end": 684,
+      "text": "The enactment also amends the Judges Act to provide for continuing education seminars for judges on matters related to intimate partner violence and coercive control in intimate partner and family relationships."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 686,
+      "end": 798,
+      "text": "His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 800,
+      "end": 813,
+      "text": "R.S., c. C-46"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 815,
+      "end": 828,
+      "text": "Criminal Code"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 830,
+      "end": 831,
+      "text": "1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 833,
+      "end": 836,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 838,
+      "end": 990,
+      "text": "Subsection 515(4.2) of the Criminal Code is amended by striking out “or” at the end of paragraph (a.1) and by adding the following after that paragraph:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 992,
+      "end": 997,
+      "text": "(a.2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 999,
+      "end": 1099,
+      "text": "that the accused wear an electronic monitoring device, if the Attorney General makes the request; or"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 1101,
+      "end": 1104,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 1106,
+      "end": 1168,
+      "text": "Paragraph 515(4.3)(c) of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 1170,
+      "end": 1173,
+      "text": "(c)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 1175,
+      "end": 1327,
+      "text": "an offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 1329,
+      "end": 1341,
+      "text": "R.S., c. J-1"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "kind": "heading",
+      "start": 1343,
+      "end": 1353,
+      "text": "Judges Act"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "kind": "label",
+      "start": 1355,
+      "end": 1356,
+      "text": "2"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Text[1]",
+      "kind": "text",
+      "start": 1358,
+      "end": 1424,
+      "text": "Paragraph 60(2)(b) of the Judges Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 1426,
+      "end": 1429,
+      "text": "(b)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/AmendedText[1]/SectionPiece[1]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 1431,
+      "end": 1719,
+      "text": "establish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "kind": "label",
+      "start": 1721,
+      "end": 1722,
+      "text": "3"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Text[1]",
+      "kind": "text",
+      "start": 1724,
+      "end": 1819,
+      "text": "The portion of subsection 62.1(1) of the Act before paragraph (a) is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Section[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 1821,
+      "end": 1838,
+      "text": "Report — seminars"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 1840,
+      "end": 1844,
+      "text": "62.1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Section[1]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 1846,
+      "end": 1849,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Section[1]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 1851,
+      "end": 2317,
+      "text": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[3]/TitleText[1]",
+      "kind": "heading",
+      "start": 2319,
+      "end": 2336,
+      "text": "Coming into Force"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Label[1]",
+      "kind": "label",
+      "start": 2338,
+      "end": 2339,
+      "text": "4"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[4]/Text[1]",
+      "kind": "text",
+      "start": 2341,
+      "end": 2431,
+      "text": "This Act comes into force on the 30th day after the day on which it receives royal assent."
+    }
+  ]
+}

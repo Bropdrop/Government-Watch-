@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "pair_sha256": "3ea5cd426d8ac712819735d49a6ac7ac6b07500dbba65306ba5db34d72ac8aff",
+  "finding_sha256": {
+    "f1": "20a8af62e8757eb92de017a254e8cf3639faa1c0ec81fcd8e9156c0ce27e5e00"
+  },
+  "reviews": {
+    "f1": {
+      "checks": {
+        "real_change": {
+          "pass": true,
+          "reason": "The prohibition on disclosure without written consent becomes express permission, with no equivalent restriction elsewhere in the supplied scope."
+        },
+        "context_preserved": {
+          "pass": true,
+          "reason": "Both quotations preserve the complete operative clauses and their written-consent condition."
+        },
+        "summary_accurate": {
+          "pass": true,
+          "reason": "The neutral nine-word headline and description accurately state the reversal from prohibition to permission."
+        },
+        "category_correct": {
+          "pass": true,
+          "reason": "The change directly concerns disclosure of personal records."
+        },
+        "priority_defensible": {
+          "pass": true,
+          "reason": "High review priority is defensible because an explicit consent restriction on disclosure of personal records is reversed."
+        },
+        "neutral_tone": {
+          "pass": true,
+          "reason": "The finding describes the wording change without attributing motives or predicting outcomes."
+        },
+        "significance_grounded": {
+          "pass": true,
+          "reason": "Removal of the stated written-consent restriction follows directly from the supplied clauses."
+        },
+        "scope_and_status": {
+          "pass": true,
+          "reason": "The finding stays within the supplied proposal versions and does not claim current legal effect."
+        },
+        "absence_supported": {
+          "pass": true,
+          "reason": "The clauses are appropriately paired as a rewording, without a broader absence claim."
+        }
+      },
+      "verdict": "approve",
+      "suggested_fix": ""
+    }
+  }
+}

@@ -36,3 +36,7 @@ jobs:
         run: government-watch prepare examples/acquired/c234 --out out/official-prepared
       - name: Prepare an unscored reviewer template
         run: government-watch evaluation-template out/demo/report.json --out out/annotation-template.json
+      - name: Recompute the retained pilot without model calls
+        run: government-watch benchmark benchmarks/pilot-2026-12-02 --out out/pilot-summary.json
+      - name: Verify sealed evidence and replay the pilot offline
+        run: python scripts/verify_benchmark_pilot.py --summary-json out/pilot-summary.json

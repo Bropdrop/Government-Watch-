@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "real_change": {
+      "pass": true,
+      "reason": "The new paragraph expressly specifies intimate partner and family relationships for the coercive-control seminar subject."
+    },
+    "context_preserved": {
+      "pass": true,
+      "reason": "Both quotations preserve the complete proposed seminar paragraph and its surrounding subject list."
+    },
+    "summary_accurate": {
+      "pass": true,
+      "reason": "The neutral headline and description accurately identify the added relationship context and the retained intimate partner violence subject."
+    },
+    "category_correct": {
+      "pass": true,
+      "reason": "The finding concerns the expressed scope of a listed seminar subject."
+    },
+    "priority_defensible": {
+      "pass": true,
+      "reason": "Medium priority is defensible for a substantive specification of judicial continuing-education subject matter."
+    },
+    "neutral_tone": {
+      "pass": true,
+      "reason": "The finding describes the wording without attributing motives or predicting outcomes."
+    },
+    "significance_grounded": {
+      "pass": true,
+      "reason": "The stated implication is limited to the relationship context expressly identified by the new wording."
+    },
+    "scope_and_status": {
+      "pass": true,
+      "reason": "The finding stays within clause 2 and treats the provision as a proposal."
+    },
+    "absence_supported": {
+      "pass": true,
+      "reason": "The finding appropriately pairs the two versions of paragraph 60(2)(b) and makes no broader absence claim."
+    }
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

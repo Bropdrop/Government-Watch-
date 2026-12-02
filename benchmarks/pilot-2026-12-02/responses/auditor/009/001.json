@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_change": {"pass": true, "reason": "The publication deadline substantively changes from 30 days to 60 days."},
+    "context_preserved": {"pass": true, "reason": "Both quotations preserve the complete operative provision and its mandatory publication duty."},
+    "summary_accurate": {"pass": true, "reason": "The neutral headline and description accurately state the proposed deadline change."},
+    "category_correct": {"pass": true, "reason": "The annual reporting requirement reasonably fits oversight, appeals and review."},
+    "priority_defensible": {"pass": true, "reason": "Medium priority is defensible for extending a mandatory annual report publication deadline by 30 days."},
+    "neutral_tone": {"pass": true, "reason": "The finding uses neutral language without attributing intent or predicting outcomes."},
+    "significance_grounded": {"pass": true, "reason": "The additional 30 days follows directly from the supplied deadlines."},
+    "scope_and_status": {"pass": true, "reason": "The finding compares the supplied proposal versions without claiming enactment or broader statutory effects."},
+    "absence_supported": {"pass": true, "reason": "The rewording appropriately pairs Clause 1 in both versions and makes no absence claim."}
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

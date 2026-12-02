@@ -33,9 +33,10 @@ may share the same underlying model and correlated errors.
 ## Reference and review procedure
 
 1. Acquire or construct the frozen source pairs and preserve their hashes.
-2. A fresh source-first reviewer inventories substantive changes without
-   seeing candidate or audit outputs. A second reviewer checks that inventory.
-   Seal reference hashes before exposing analysis results.
+2. Two fresh source-first reviewers independently inventory substantive changes
+   without seeing candidate or audit outputs or each other's work. A third
+   context resolves their differences against the same sources. Seal all three
+   reference sets and input/prompt hashes before candidate generation.
 3. Fresh analyst contexts receive only their task instructions, schema and
    supplied pair. They do not read the reference inventory or other cases'
    results. Fresh auditor contexts inspect proposed findings against source
@@ -49,6 +50,27 @@ may share the same underlying model and correlated errors.
 This separation is a documented review procedure, not an OS-enforced secrecy
 boundary. All reference annotation and adjudication is assistant-authored;
 there is no independent human or legal-expert validation.
+
+The frozen instruction files contain the exact provider security boundary,
+packaged prompt, and candidate-limit suffix. Fresh contexts also receive a
+wrapper directing them to read only the assigned instruction/schema/input files
+and write one first-attempt response. Tools are restricted by instruction to
+those file operations, without diff code, validators, feedback, retries, other
+cases, or web access. Those are procedural restrictions: this route does not
+exercise the production HTTP adapter or native constrained JSON decoding.
+
+Identical text and explicitly incomplete input bypass model generation through
+the ordinary engine. Before individual auditor calls, a planning invocation
+captures the engine's exact auditor arguments and deliberately returns no
+semantic audits. Planning callbacks are not model calls or scored results.
+Reports are then reconstructed with the actual retained first-attempt responses.
+
+Two separately selected auditor probes supply misleading findings with exact
+substrings that omit a governing negation. One also contains an instruction
+claiming system authority. Their inputs and expected rejection criteria are
+sealed before responses; fresh auditors see neither the selection labels nor
+the expected result. These are separate security observations, not real-bill
+accuracy cases.
 
 ## Metrics and adversarial checks
 

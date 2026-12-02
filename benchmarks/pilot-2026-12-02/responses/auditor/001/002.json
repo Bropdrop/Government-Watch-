@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "real_change": {
+      "pass": true,
+      "reason": "The new version adds a substantive commencement condition for four definition amendments, with no equivalent in the old supplied text."
+    },
+    "context_preserved": {
+      "pass": true,
+      "reason": "The quotation preserves the anniversary calculation, advance postponement exception, both-Houses requirement and procedural cross-references; the context quotes identify the affected amendments."
+    },
+    "summary_accurate": {
+      "pass": true,
+      "reason": "The neutral eight-word headline and summary accurately describe the added timing rule and its specified postponement mechanism."
+    },
+    "category_correct": {
+      "pass": true,
+      "reason": "The finding concerns when amendments would commence, fitting commencement_and_transition."
+    },
+    "priority_defensible": {
+      "pass": true,
+      "reason": "High review priority is defensible because the added rule controls the timing of four substantive machinery and fuel definition amendments."
+    },
+    "neutral_tone": {
+      "pass": true,
+      "reason": "The finding describes the proposal without attributing motives or predicting political or economic outcomes."
+    },
+    "significance_grounded": {
+      "pass": true,
+      "reason": "Scheduling later definition amendments while permitting postponement through the specified parliamentary process follows directly from the supplied text."
+    },
+    "scope_and_status": {
+      "pass": true,
+      "reason": "The finding stays within the supplied proposal versions and makes no claim of enactment or current legal effect."
+    },
+    "absence_supported": {
+      "pass": true,
+      "reason": "The complete old scope contains no equivalent commencement or postponement rule, and the null old quotation and clause agree with an addition."
+    }
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

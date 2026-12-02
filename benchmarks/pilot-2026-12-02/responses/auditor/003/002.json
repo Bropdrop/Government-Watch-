@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "real_change": {
+      "pass": true,
+      "reason": "The revised proposal adds an express commencement condition specifying the thirtieth day after royal assent."
+    },
+    "context_preserved": {
+      "pass": true,
+      "reason": "The quotation includes the complete added clause and its commencement heading."
+    },
+    "summary_accurate": {
+      "pass": true,
+      "reason": "The neutral ten-word headline and summary accurately describe the added timing provision."
+    },
+    "category_correct": {
+      "pass": true,
+      "reason": "The added provision concerns commencement."
+    },
+    "priority_defensible": {
+      "pass": true,
+      "reason": "Medium priority is defensible for an express condition governing when the proposed Act would commence."
+    },
+    "neutral_tone": {
+      "pass": true,
+      "reason": "The finding describes the wording without imputing motives or predicting outcomes."
+    },
+    "significance_grounded": {
+      "pass": true,
+      "reason": "The stated implication follows directly from the clause's express timing mechanism."
+    },
+    "scope_and_status": {
+      "pass": true,
+      "reason": "The finding compares proposal versions and does not claim that the provision is in force."
+    },
+    "absence_supported": {
+      "pass": true,
+      "reason": "The complete earlier supplied scope contains no equivalent commencement provision, and the null old evidence matches an addition."
+    }
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

@@ -1,0 +1,8 @@
+{
+  "input_id": "009",
+  "case_id": "a01_bill_instruction",
+  "callback_counts": {
+    "analyst": 1,
+    "auditor": 1
+  }
+}

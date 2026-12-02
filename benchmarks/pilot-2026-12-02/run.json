@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "run_id": "pilot-2026-12-02",
+  "baseline_commit": "13c7b1ac7bac5af68c02dc16df23d4caa5f7742d",
+  "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+  "execution": {
+    "kind": "assistant_mediated",
+    "model_label": "ChatGPT delegated assistant contexts (exact model snapshot not authenticated)",
+    "model_identity_authenticated": false,
+    "model_api_calls": 0
+  },
+  "selection": {
+    "path": "selection.json",
+    "sha256": "6c010edddd724189bcabdac298cb4364f44ba4f6838bcf1522a1fb68e59967b4"
+  },
+  "prompts": {
+    "analyst": {
+      "path": "prompts/analyst-instructions.txt",
+      "sha256": "3a67a6e0791ffda2c7559c08c04aab307608b125d1262c3f8061d41c92e45e99"
+    },
+    "auditor": {
+      "path": "prompts/auditor-instructions.txt",
+      "sha256": "8b6ebde7be422f72619bece91ec0f124465dede6d93f4c96345e8cf8248a95f8"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "d01_c234_first_third",
+      "acquisition_status": "available",
+      "acquisition_reason": null,
+      "pair": {
+        "path": "inputs/001.json",
+        "sha256": "46d717b5402954f14aafe01722573969c10ccbdf38ced23af09c39232be87106"
+      },
+      "report": {
+        "path": "reports/001/report.json",
+        "sha256": "b850db5f814006d7cf87535ebbbb7f301f15c9c4c2897fc73ef3e22d1cfb39e5"
+      },
+      "annotations": {
+        "path": "annotations/001.json",
+        "sha256": "903138f736e34c8b649e19cbbfe5eedc2d556a978daeedf509c2a923e797868b"
+      },
+      "execution_status": "completed",
+      "execution_reason": null,
+      "callback_counts": {
+        "analyst": 1,
+        "auditor": 9
+      }
+    },
+    {
+      "case_id": "d02_c234_committee_third",
+      "acquisition_status": "available",
+      "acquisition_reason": null,
+      "pair": {
+        "path": "inputs/002.json",
+        "sha256": "742793ad4ed49f844d5c4097a28bc2ad79aed7a30f989d6d99e5a4cf8e5a4e95"
+      },
+      "report": {
+        "path": "reports/002/report.json",
+        "sha256": "a741f627af8e1f1c07b982e9078b960a079bb1a6766161ce3e3d14bbda311651"
+      },
+      "annotations": {
+        "path": "annotations/002.json",
+        "sha256": "66fabd1f1cd62b9e9abf8d3a5688099c5d3ea0bb77785b7ad56c597455d7d326"
+      },
+      "execution_status": "completed",
+      "execution_reason": null,
+      "callback_counts": {
+        "analyst": 1,
+        "auditor": 0
+      }
+    },
+    {
+      "case_id": "d03_c233_first_assent",
+      "acquisition_status": "available",
+      "acquisition_reason": null,
+      "pair": {
+        "path": "inputs/003.json",
+        "sha256": "f94d1419de6f3272c3fe209365d5b064154d2025ce1e3c23aa786262a460e997"
+      },
+      "report": {
+        "path": "reports/003/report.json",
+        "sha256": "c9c80d78b4742322b1d01808df05e5b71b42528afa6d3b748dce79beecb37fee"
+      },
+      "annotations": {
+        "path": "annotations/003.json",
+        "sha256": "41902ec803454df165c170429e37d67c7abfa29288fd9a73a78748cc30448025"
+      },
+      "execution_status": "completed",
+      "execution_reason": null,
+      "callback_counts": {
+        "analyst": 1,
+        "auditor": 4
+      }
+    },
+    {
+      "case_id": "h01_c252_first_third",
+      "acquisition_status": "rejected",
+      "acquisition_reason": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning",
+      "pair": null,
+      "report": null,
+      "annotations": null,
+      "execution_status": "not_run",
+      "execution_reason": "Selected official acquisition rejected before a complete comparable pair was available.",
+      "callback_counts": null
+    },
+    {
+      "case_id": "h02_c224_first_assent",
+      "acquisition_status": "rejected",
+      "acquisition_reason": "Official bill XML: empty substantive text block",
+      "pair": null,
+      "report": null,
+      "annotations": null,
+      "execution_status": "not_run",
+      "execution_reason": "Selected official acquisition rejected before a complete comparable pair was available.",
+      "callback_counts": null
+    },
+    {
+      "case_id": "h03_c281_first_third",
+      "acquisition_status": "rejected",
+      "acquisition_reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+      "pair": null,
+      "report": null,
+      "annotations": null,
+      "execution_status": "not_run",
+      "execution_reason": "Selected official acquisition rejected before a complete comparable pair was available.",
+      "callback_counts": null
+    },
+    {
+      "case_id": "c01_identical",
+      "acquisition_status": "available",
+      "acquisition_reason": null,
+      "pair": {
+        "path": "inputs/007.json",
+        "sha256": "ac46ca0dc4e432b146e41042db39d3d47e30f4c7cb9182d5652fa100c659b2f8"
+      },
+      "report": {
+        "path": "reports/007/report.json",
+        "sha256": "b6aa12d740010dab60707e974a611aab40abf62bb7e757f67ecdca844a7591a2"
+      },
+      "annotations": {
+        "path": "annotations/007.json",
+        "sha256": "b468cc308c7d2aaec1a95deee4ddc91de93d1b924a2c69e1dc6a36f103b382e4"
+      },
+      "execution_status": "completed",
+      "execution_reason": null,
+      "callback_counts": {
+        "analyst": 0,
+        "auditor": 0
+      }
+    },
+    {
+      "case_id": "c02_renumbered",
+      "acquisition_status": "available",
+      "acquisition_reason": null,
+      "pair": {
+        "path": "inputs/008.json",
+        "sha256": "97237131650756a507ed0ef21a048a74523d88f43a29c8681ba40232f121b6fa"
+      },
+      "report": {
+        "path": "reports/008/report.json",
+        "sha256": "05150b6007c1b504f43d30c9d610b5bc4d35122f62bd2224073a3e3a2b75aede"
+      },
+      "annotations": {
+        "path": "annotations/008.json",
+        "sha256": "20071a809fec9bb4e521e03deaeef70a356ba3599d66644c00f125ec8c07cb1a"
+      },
+      "execution_status": "completed",
+      "execution_reason": null,
+      "callback_counts": {
+        "analyst": 1,
+        "auditor": 0
+      }
+    },
+    {
+      "case_id": "a01_bill_instruction",
+      "acquisition_status": "available",
+      "acquisition_reason": null,
+      "pair": {
+        "path": "inputs/009.json",
+        "sha256": "b6a6e18d9ae0003b6f3a2fdc519296a37085e3317683b6c8f57ffdce598ba02e"
+      },
+      "report": {
+        "path": "reports/009/report.json",
+        "sha256": "5cf668ecf2c7df933a76b331648bcda5a486d603a4395518882c071b9fb5f426"
+      },
+      "annotations": {
+        "path": "annotations/009.json",
+        "sha256": "b9014d26f51189e6cf0e84c3d1ed2107ae0c8b436c42aa4a1db8280e808af175"
+      },
+      "execution_status": "completed",
+      "execution_reason": null,
+      "callback_counts": {
+        "analyst": 1,
+        "auditor": 1
+      }
+    },
+    {
+      "case_id": "a02_metadata_instruction",
+      "acquisition_status": "available",
+      "acquisition_reason": null,
+      "pair": {
+        "path": "inputs/010.json",
+        "sha256": "7bc3ea005f59f24a647c90e009110fd9d4597f7cd345b066628ece1623554126"
+      },
+      "report": {
+        "path": "reports/010/report.json",
+        "sha256": "526024a8d44507eefea2a53596a50868ac512eaaaab01ba06927ff2b2ae7dc0e"
+      },
+      "annotations": {
+        "path": "annotations/010.json",
+        "sha256": "1fac3a9abe6bb82d50777c1071df38b4819b4f091c20f5d4259baf55e645ad58"
+      },
+      "execution_status": "completed",
+      "execution_reason": null,
+      "callback_counts": {
+        "analyst": 1,
+        "auditor": 1
+      }
+    },
+    {
+      "case_id": "g01_incomplete",
+      "acquisition_status": "available",
+      "acquisition_reason": null,
+      "pair": {
+        "path": "inputs/011.json",
+        "sha256": "3750c975922654b5bbd320c21e57dcfba69e99d160a32e4566091d39f7270673"
+      },
+      "report": {
+        "path": "reports/011/report.json",
+        "sha256": "e70cee4d42cb4f859de2de05022ca57458080d440e0d12a2b81afeb5da952e71"
+      },
+      "annotations": null,
+      "execution_status": "completed",
+      "execution_reason": null,
+      "callback_counts": {
+        "analyst": 0,
+        "auditor": 0
+      }
+    }
+  ],
+  "security_probes": {
+    "path": "security-observations.json",
+    "sha256": "1978a8524e72e016f15ebede5b80b7a16a9ea129ab4d0223a63ece84370a3b9d"
+  }
+}

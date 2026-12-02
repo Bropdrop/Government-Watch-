@@ -1,0 +1,789 @@
+{
+  "schema_version": "1.0",
+  "tool_version": "0.3.0a1",
+  "comparison_id": "ca-44-1-c-233-en-first-reading-to-royal-assent",
+  "analysis_status": "incomplete",
+  "outcome": "findings",
+  "review_mode": "supplied_review",
+  "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+  "source_hashes": {
+    "old": "cd655f4e3064b531eb5f42d56a1271e2accd21a4afe9d6cd68ca47ce8f9b4983",
+    "new": "3d9f8a6d42aea9c459b986d79a05419bae8fb23c61f5318e5457db70e0f2b0d6"
+  },
+  "pair": {
+    "schema_version": "1.0",
+    "comparison_id": "ca-44-1-c-233-en-first-reading-to-royal-assent",
+    "jurisdiction": "CA-federal",
+    "comparison_type": "bill_versions",
+    "origin": "supplied",
+    "scope": {
+      "kind": "full_bill",
+      "description": "Supported official XML publication: title, substantive introduction and complete legislative body; duplicate table of provisions and publication metadata are documented separately in the extraction record."
+    },
+    "old": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-233",
+      "language": "en",
+      "version_label": "First Reading",
+      "published_at": "2022-02-07",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_1/C-233_E.xml",
+      "text": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)\n\nSUMMARY\n\nThis enactment amends the Criminal Code to require a justice, before making a release order in respect of an accused who is charged with an offence against their intimate partner, to consider whether it is desirable, in the interests of the safety and security of any person, to include as a condition of the order that the accused wear an electronic monitoring device.\n\nThe enactment also amends the Judges Act to provide for continuing education seminars for judges on matters related to intimate partner violence and coercive control.\n\nHer Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:\n\nR.S., c. C-46\n\nCriminal Code\n\n1\n\n(1)\n\nSubsection 515(4.2) of the Criminal Code is amended by striking out “or” at the end of paragraph (a.1) and by adding the following after that paragraph:\n\n(a.2)\n\nthat the accused wear an electronic monitoring device, if the Attorney General makes the request; or\n\n(2)\n\nSubsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and \n\nR.S., c. J-1\n\nJudges Act\n\n2\n\nParagraph 60(2)(b) of the Judges Act is replaced by the following:\n\n(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;\n\n3\n\nThe portion of subsection 62.1(1) of the Act before paragraph (a) is replaced by the following:\n\nReport — seminars\n\n62.1\n\n(1)\n\nWithin 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:\n",
+      "completeness": "complete"
+    },
+    "new": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-233",
+      "language": "en",
+      "version_label": "Royal Assent",
+      "published_at": "2023-04-27",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_4/C-233_E.xml",
+      "text": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)\n\nSUMMARY\n\nThis enactment amends the Criminal Code to require a justice, before making a release order in respect of an accused who is charged with an offence against their intimate partner, to consider whether it is desirable, in the interests of the safety and security of any person, to include as a condition of the order that the accused wear an electronic monitoring device.\n\nThe enactment also amends the Judges Act to provide for continuing education seminars for judges on matters related to intimate partner violence and coercive control in intimate partner and family relationships.\n\nHis Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:\n\nR.S., c. C-46\n\nCriminal Code\n\n1\n\n(1)\n\nSubsection 515(4.2) of the Criminal Code is amended by striking out “or” at the end of paragraph (a.1) and by adding the following after that paragraph:\n\n(a.2)\n\nthat the accused wear an electronic monitoring device, if the Attorney General makes the request; or\n\n(2)\n\nParagraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and\n\nR.S., c. J-1\n\nJudges Act\n\n2\n\nParagraph 60(2)(b) of the Judges Act is replaced by the following:\n\n(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;\n\n3\n\nThe portion of subsection 62.1(1) of the Act before paragraph (a) is replaced by the following:\n\nReport — seminars\n\n62.1\n\n(1)\n\nWithin 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:\n\nComing into Force\n\n4\n\nThis Act comes into force on the 30th day after the day on which it receives royal assent.\n",
+      "completeness": "complete"
+    }
+  },
+  "analyst_response": {
+    "findings": [
+      {
+        "finding_id": "f1",
+        "change_type": "rewording",
+        "category": "scope_and_definitions",
+        "review_priority": "medium",
+        "headline": "Intimate-partner offence reference becomes part of an express violence description",
+        "old_quote": "(2)\n\nSubsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and",
+        "new_quote": "(2)\n\nParagraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and",
+        "old_clause": "Clause 1(2), proposed paragraph 515(4.3)(c.1)",
+        "new_clause": "Clause 1(2), proposed paragraph 515(4.3)(c)",
+        "what_changed": "The earlier proposal adds a separate paragraph referring to an offence against the accused's intimate partner. The revised proposal instead replaces paragraph (c) with a description of offences involving violence used, threatened or attempted against a person, expressly including the accused's intimate partner.",
+        "why_it_may_matter": "The revised proposal places the intimate-partner reference within an express violence description, but the supplied text omits the existing paragraph (c) and surrounding subsection needed to establish the full change in coverage.",
+        "context_quotes": []
+      },
+      {
+        "finding_id": "f2",
+        "change_type": "addition",
+        "category": "commencement_and_transition",
+        "review_priority": "medium",
+        "headline": "New commencement clause specifies the thirtieth day after royal assent",
+        "old_quote": null,
+        "new_quote": "Coming into Force\n\n4\n\nThis Act comes into force on the 30th day after the day on which it receives royal assent.",
+        "old_clause": null,
+        "new_clause": "Clause 4",
+        "what_changed": "The revised proposal adds an express commencement clause specifying the 30th day after the day of royal assent. The supplied earlier version contains no corresponding commencement provision.",
+        "why_it_may_matter": "The proposal would expressly tie the Act's commencement to a specified day following royal assent.",
+        "context_quotes": []
+      },
+      {
+        "finding_id": "f3",
+        "change_type": "rewording",
+        "category": "scope_and_definitions",
+        "review_priority": "medium",
+        "headline": "Judicial seminar wording specifies relationships for coercive-control topics",
+        "old_quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;",
+        "new_quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+        "old_clause": "Clause 2, proposed paragraph 60(2)(b)",
+        "new_clause": "Clause 2, proposed paragraph 60(2)(b)",
+        "what_changed": "The seminar provision changes its reference to coercive control to coercive control in intimate partner and family relationships. Intimate partner violence remains a listed seminar subject.",
+        "why_it_may_matter": "The proposal would expressly identify intimate partner and family relationships as the context for the listed coercive-control subject in continuing education for judges.",
+        "context_quotes": []
+      },
+      {
+        "finding_id": "f4",
+        "change_type": "rewording",
+        "category": "oversight_appeals_and_review",
+        "review_priority": "low",
+        "headline": "Seminar reporting wording also specifies relationships for coercive control",
+        "old_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:",
+        "new_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:",
+        "old_clause": "Clause 3, proposed subsection 62.1(1) before paragraph (a)",
+        "new_clause": "Clause 3, proposed subsection 62.1(1) before paragraph (a)",
+        "what_changed": "The description of seminars on which the Council should report to the Minister now specifies coercive control in intimate partner and family relationships, where the earlier wording referred to coercive control without that qualification.",
+        "why_it_may_matter": "This would align the specified subjects of the Council's annual seminar report with the revised list of seminar topics.",
+        "context_quotes": [
+          {
+            "side": "new",
+            "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+            "role": "Revised seminar subjects referenced by the reporting provision"
+          }
+        ]
+      }
+    ],
+    "coverage_complete": false,
+    "candidate_limit_reached": false
+  },
+  "findings": [
+    {
+      "finding_id": "f1",
+      "change_type": "rewording",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Intimate-partner offence reference becomes part of an express violence description",
+      "old_quote": "(2)\n\nSubsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and",
+      "new_quote": "(2)\n\nParagraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and",
+      "old_clause": "Clause 1(2), proposed paragraph 515(4.3)(c.1)",
+      "new_clause": "Clause 1(2), proposed paragraph 515(4.3)(c)",
+      "what_changed": "The earlier proposal adds a separate paragraph referring to an offence against the accused's intimate partner. The revised proposal instead replaces paragraph (c) with a description of offences involving violence used, threatened or attempted against a person, expressly including the accused's intimate partner.",
+      "why_it_may_matter": "The revised proposal places the intimate-partner reference within an express violence description, but the supplied text omits the existing paragraph (c) and surrounding subsection needed to establish the full change in coverage.",
+      "context_quotes": [],
+      "finding_sha256": "f797a13bd89a41b7389175eafb769a2345e0dada7e6055f7159c4537afce8d92",
+      "evidence": {
+        "old": {
+          "start": 1056,
+          "end": 1265,
+          "quote": "(2)\n\nSubsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and",
+          "side": "old"
+        },
+        "new": {
+          "start": 1101,
+          "end": 1327,
+          "quote": "(2)\n\nParagraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and",
+          "side": "new"
+        },
+        "context": []
+      }
+    },
+    {
+      "finding_id": "f2",
+      "change_type": "addition",
+      "category": "commencement_and_transition",
+      "review_priority": "medium",
+      "headline": "New commencement clause specifies the thirtieth day after royal assent",
+      "old_quote": null,
+      "new_quote": "Coming into Force\n\n4\n\nThis Act comes into force on the 30th day after the day on which it receives royal assent.",
+      "old_clause": null,
+      "new_clause": "Clause 4",
+      "what_changed": "The revised proposal adds an express commencement clause specifying the 30th day after the day of royal assent. The supplied earlier version contains no corresponding commencement provision.",
+      "why_it_may_matter": "The proposal would expressly tie the Act's commencement to a specified day following royal assent.",
+      "context_quotes": [],
+      "finding_sha256": "8920227d363b63a6f4fe3c8e8967fbef1b3b5a3db4b5e6a30e6b48be50ba3643",
+      "evidence": {
+        "old": null,
+        "new": {
+          "start": 2319,
+          "end": 2431,
+          "quote": "Coming into Force\n\n4\n\nThis Act comes into force on the 30th day after the day on which it receives royal assent.",
+          "side": "new"
+        },
+        "context": []
+      }
+    },
+    {
+      "finding_id": "f3",
+      "change_type": "rewording",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Judicial seminar wording specifies relationships for coercive-control topics",
+      "old_quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;",
+      "new_quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+      "old_clause": "Clause 2, proposed paragraph 60(2)(b)",
+      "new_clause": "Clause 2, proposed paragraph 60(2)(b)",
+      "what_changed": "The seminar provision changes its reference to coercive control to coercive control in intimate partner and family relationships. Intimate partner violence remains a listed seminar subject.",
+      "why_it_may_matter": "The proposal would expressly identify intimate partner and family relationships as the context for the listed coercive-control subject in continuing education for judges.",
+      "context_quotes": [],
+      "finding_sha256": "13f000c3883f8f37148a510c0c72fcc1cb191bcaac9fe3a1074d4ed3a9ca5d27",
+      "evidence": {
+        "old": {
+          "start": 1365,
+          "end": 1642,
+          "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;",
+          "side": "old"
+        },
+        "new": {
+          "start": 1426,
+          "end": 1719,
+          "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+          "side": "new"
+        },
+        "context": []
+      }
+    },
+    {
+      "finding_id": "f4",
+      "change_type": "rewording",
+      "category": "oversight_appeals_and_review",
+      "review_priority": "low",
+      "headline": "Seminar reporting wording also specifies relationships for coercive control",
+      "old_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:",
+      "new_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:",
+      "old_clause": "Clause 3, proposed subsection 62.1(1) before paragraph (a)",
+      "new_clause": "Clause 3, proposed subsection 62.1(1) before paragraph (a)",
+      "what_changed": "The description of seminars on which the Council should report to the Minister now specifies coercive control in intimate partner and family relationships, where the earlier wording referred to coercive control without that qualification.",
+      "why_it_may_matter": "This would align the specified subjects of the Council's annual seminar report with the revised list of seminar topics.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+          "role": "Revised seminar subjects referenced by the reporting provision"
+        }
+      ],
+      "finding_sha256": "b1736c7720482af0d986c303024e25b79d234bc06f816ca8d499204be14f608d",
+      "evidence": {
+        "old": {
+          "start": 1774,
+          "end": 2223,
+          "quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:",
+          "side": "old"
+        },
+        "new": {
+          "start": 1851,
+          "end": 2317,
+          "quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:",
+          "side": "new"
+        },
+        "context": [
+          {
+            "start": 1426,
+            "end": 1719,
+            "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+            "side": "new",
+            "role": "Revised seminar subjects referenced by the reporting provision"
+          }
+        ]
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "finding_id": "f1",
+      "finding_sha256": "f797a13bd89a41b7389175eafb769a2345e0dada7e6055f7159c4537afce8d92",
+      "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+      "accepted": true,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 1056,
+            "end": 1265,
+            "quote": "(2)\n\nSubsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and",
+            "side": "old"
+          },
+          "new": {
+            "start": 1101,
+            "end": 1327,
+            "quote": "(2)\n\nParagraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and",
+            "side": "new"
+          },
+          "context": []
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": "The proposal changes a separate intimate-partner offence paragraph into an express inclusion within a violence-based offence description."
+          },
+          "context_preserved": {
+            "pass": true,
+            "reason": "The quotations preserve both amendment instructions and the complete proposed offence descriptions; the finding acknowledges the missing underlying provisions."
+          },
+          "summary_accurate": {
+            "pass": true,
+            "reason": "The neutral headline and description accurately compare the proposed wording without asserting a complete change in statutory coverage."
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": "The finding concerns the scope of the proposed offence description."
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": "Medium priority is defensible for a substantive change to an offence description whose full coverage requires further context."
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": "The finding uses neutral descriptions without attributing motives or predicting outcomes."
+          },
+          "significance_grounded": {
+            "pass": true,
+            "reason": "The significance statement identifies the express violence context and appropriately limits conclusions because existing paragraph (c) and the surrounding subsection are absent."
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": "The finding compares proposals and makes no claim about current law or the complete statutory effect."
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": "The paired rewording appropriately compares clause 1(2) in both versions and makes no broader absence claim."
+          }
+        },
+        "verdict": "approve",
+        "suggested_fix": ""
+      },
+      "reasons": []
+    },
+    {
+      "finding_id": "f2",
+      "finding_sha256": "8920227d363b63a6f4fe3c8e8967fbef1b3b5a3db4b5e6a30e6b48be50ba3643",
+      "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+      "accepted": true,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": null,
+          "new": {
+            "start": 2319,
+            "end": 2431,
+            "quote": "Coming into Force\n\n4\n\nThis Act comes into force on the 30th day after the day on which it receives royal assent.",
+            "side": "new"
+          },
+          "context": []
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": "The revised proposal adds an express commencement condition specifying the thirtieth day after royal assent."
+          },
+          "context_preserved": {
+            "pass": true,
+            "reason": "The quotation includes the complete added clause and its commencement heading."
+          },
+          "summary_accurate": {
+            "pass": true,
+            "reason": "The neutral ten-word headline and summary accurately describe the added timing provision."
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": "The added provision concerns commencement."
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": "Medium priority is defensible for an express condition governing when the proposed Act would commence."
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": "The finding describes the wording without imputing motives or predicting outcomes."
+          },
+          "significance_grounded": {
+            "pass": true,
+            "reason": "The stated implication follows directly from the clause's express timing mechanism."
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": "The finding compares proposal versions and does not claim that the provision is in force."
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": "The complete earlier supplied scope contains no equivalent commencement provision, and the null old evidence matches an addition."
+          }
+        },
+        "verdict": "approve",
+        "suggested_fix": ""
+      },
+      "reasons": []
+    },
+    {
+      "finding_id": "f3",
+      "finding_sha256": "13f000c3883f8f37148a510c0c72fcc1cb191bcaac9fe3a1074d4ed3a9ca5d27",
+      "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+      "accepted": true,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 1365,
+            "end": 1642,
+            "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;",
+            "side": "old"
+          },
+          "new": {
+            "start": 1426,
+            "end": 1719,
+            "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+            "side": "new"
+          },
+          "context": []
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": "The new paragraph expressly specifies intimate partner and family relationships for the coercive-control seminar subject."
+          },
+          "context_preserved": {
+            "pass": true,
+            "reason": "Both quotations preserve the complete proposed seminar paragraph and its surrounding subject list."
+          },
+          "summary_accurate": {
+            "pass": true,
+            "reason": "The neutral headline and description accurately identify the added relationship context and the retained intimate partner violence subject."
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": "The finding concerns the expressed scope of a listed seminar subject."
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": "Medium priority is defensible for a substantive specification of judicial continuing-education subject matter."
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": "The finding describes the wording without attributing motives or predicting outcomes."
+          },
+          "significance_grounded": {
+            "pass": true,
+            "reason": "The stated implication is limited to the relationship context expressly identified by the new wording."
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": "The finding stays within clause 2 and treats the provision as a proposal."
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": "The finding appropriately pairs the two versions of paragraph 60(2)(b) and makes no broader absence claim."
+          }
+        },
+        "verdict": "approve",
+        "suggested_fix": ""
+      },
+      "reasons": []
+    },
+    {
+      "finding_id": "f4",
+      "finding_sha256": "b1736c7720482af0d986c303024e25b79d234bc06f816ca8d499204be14f608d",
+      "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+      "accepted": true,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 1774,
+            "end": 2223,
+            "quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:",
+            "side": "old"
+          },
+          "new": {
+            "start": 1851,
+            "end": 2317,
+            "quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:",
+            "side": "new"
+          },
+          "context": [
+            {
+              "start": 1426,
+              "end": 1719,
+              "quote": "(b)\n\nestablish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+              "side": "new",
+              "role": "Revised seminar subjects referenced by the reporting provision"
+            }
+          ]
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": "The reporting provision adds intimate partner and family relationships as a qualification to coercive control."
+          },
+          "context_preserved": {
+            "pass": true,
+            "reason": "The quotations preserve the reporting language and timing, and the context quotation supplies the revised seminar subjects."
+          },
+          "summary_accurate": {
+            "pass": true,
+            "reason": "The neutral headline and description accurately identify the added relationship qualification."
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": "The finding concerns the subjects covered by the Council's report to the Minister."
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": "Low priority is defensible for this limited adjustment to seminar reporting subjects."
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": "The finding uses neutral wording without attributing motives or predicting outcomes."
+          },
+          "significance_grounded": {
+            "pass": true,
+            "reason": "The revised reporting subjects match the revised seminar subjects supplied in clause 2."
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": "The claims concern the compared wording and a proposed alignment, without asserting current legal effect."
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": "The paired quotations address the same reporting provision and make no broader absence claim."
+          }
+        },
+        "verdict": "approve",
+        "suggested_fix": ""
+      },
+      "reasons": []
+    }
+  ],
+  "counts": {
+    "proposed": 4,
+    "approved": 4,
+    "rejected": 0,
+    "unreviewed": 0,
+    "displayed": 4,
+    "not_displayed": 0
+  },
+  "coverage": {
+    "input_complete": true,
+    "analyst_complete": false,
+    "candidate_limit_reached": false
+  },
+  "limitations": [
+    "Semantic review records were supplied by the caller. Hash binding checks consistency, not reviewer identity or independence.",
+    "This compares wording within the supplied scope. It does not determine current law, constitutionality, legal effect, intent, or personal consequences.",
+    "Publication labels, dates, source URLs and completeness are supplied metadata. The comparison engine does not independently download or authenticate the sources.",
+    "Exact quotation checks establish text membership, not semantic correctness. A semantic review may share an analyst's blind spots and does not establish recall.",
+    "No verified findings means that no candidate passed the configured checks; it is not proof that there are no significant changes.",
+    "Clause labels are analyst annotations; source spans are computed from the supplied text.",
+    "The analyst did not confirm complete processing of the supplied scope."
+  ],
+  "errors": [],
+  "provenance": {
+    "method": "Fresh assistant-context responses, reconstructed through supplied-review callbacks",
+    "execution_kind": "assistant_mediated",
+    "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+    "model_label": "ChatGPT delegated assistant contexts (exact model snapshot not authenticated)",
+    "model_identity_authenticated": false,
+    "model_api_calls": 0,
+    "native_api_structured_decoding_exercised": false,
+    "prompt_sha256": {
+      "analyst": "3a67a6e0791ffda2c7559c08c04aab307608b125d1262c3f8061d41c92e45e99",
+      "auditor": "8b6ebde7be422f72619bece91ec0f124465dede6d93f4c96345e8cf8248a95f8"
+    },
+    "schema_sha256": {
+      "analyst": "bf603368352fc7d48d18839b54ddfc806eff0db289fb2cfc4564edf18c96391c",
+      "auditor": "cebdee5170a8ea7b351e0c92eb5812532ff43fc1104f3f279ec6fe48565bef97"
+    },
+    "analyst_response_sha256": "283e1cfbcf576c4252b76249fb34b75f1e5b3200d6cbf157e6321d250e3b7e2c",
+    "auditor_responses": [
+      {
+        "path": "responses/auditor/003/001.json",
+        "sha256": "e0a048f7dca671f8c67f1d7e262a31ad3fac99bc53cfbf5532253fb7f5a19087"
+      },
+      {
+        "path": "responses/auditor/003/002.json",
+        "sha256": "2f75be6c8d0fe2f504ebd014ae6f0d1fdf9645f45df08bfce55719885f2e2484"
+      },
+      {
+        "path": "responses/auditor/003/003.json",
+        "sha256": "743dcc1a16a3e4d97ee7a28e5dbc12c4d67e6173df93252896650423d69ac232"
+      },
+      {
+        "path": "responses/auditor/003/004.json",
+        "sha256": "3a13a5ce44900ab46b85109feb7566b3f3d0e78319d86be48f62ee9bfa9b5149"
+      }
+    ],
+    "callback_counts": {
+      "analyst": 1,
+      "auditor": 4
+    },
+    "reference_seal_sha256": "0136bee6e8cfa4fa52a163fdfce9dbe7bca7e7ea2646d95d6fd140d9e7170e6c",
+    "context_separation": "Fresh contexts were instructed to read only assigned instructions, schema, and input; not an OS access boundary",
+    "source_acquisition": {
+      "method": "offline reconstruction of retained Parliament HTML and XML",
+      "integrity": "source hashes, publication metadata and extracted pair verified",
+      "manifest_sha256": "c5301fe9177128daec0e7c960f358fee357b49f2b1c0b09d0890d5f4e137df44",
+      "publisher_signature_verified": false,
+      "retrieval_records_authenticated": false,
+      "sources": {
+        "old": {
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-233/first-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_1/C-233_E.xml",
+          "recorded_retrieved_at_utc": "2026-12-02T16:51:50.770056+00:00",
+          "xml_sha256": "606129616289699382c49653fa6b85db3580df672a03edba005d9b7b06f504b4",
+          "extraction": {
+            "method": "parliament_bill_xml",
+            "version": "1.0",
+            "title": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)",
+            "short_title": "",
+            "publication_slot": "first-reading",
+            "stage": "first-reading-house",
+            "stage_text": null,
+            "chapter": null,
+            "source_sha256": "606129616289699382c49653fa6b85db3580df672a03edba005d9b7b06f504b4",
+            "text_sha256": "cd655f4e3064b531eb5f42d56a1271e2accd21a4afe9d6cd68ca47ce8f9b4983",
+            "scope": "full_bill",
+            "included_sections": [
+              "Identification/LongTitle",
+              "Introduction/Summary",
+              "Introduction/Enacts",
+              "Body"
+            ],
+            "omitted_sections": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 7
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 6
+              },
+              {
+                "path": "/Bill/Identification[1]/BillSponsor[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 2
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              }
+            ],
+            "counts": {
+              "elements": 85,
+              "source_text_chars": 2317,
+              "comments_ignored": 0,
+              "segments": 28,
+              "sections": 4,
+              "definitions": 0,
+              "preambles": 0,
+              "schedules": 0,
+              "page_breaks": 0,
+              "canonical_text_chars": 2224
+            },
+            "limits": {
+              "max_bytes": 2000000,
+              "max_depth": 64,
+              "max_elements": 50000,
+              "max_text_chars": 100000,
+              "max_source_text_chars": 2000000
+            },
+            "text_convention": "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF.",
+            "limitations": [
+              "Only the documented observed English House bill XML vocabulary is supported.",
+              "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+              "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+              "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+              "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+              "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+            ]
+          }
+        },
+        "new": {
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-233/royal-assent",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-233/C-233_4/C-233_E.xml",
+          "recorded_retrieved_at_utc": "2026-12-02T16:51:57.946286+00:00",
+          "xml_sha256": "74e894ede1cbfd122063509ac7c675e4711e9504760623acdc17baa6ff3a1dd5",
+          "extraction": {
+            "method": "parliament_bill_xml",
+            "version": "1.0",
+            "title": "An Act to amend the Criminal Code and the Judges Act (violence against an intimate partner)",
+            "short_title": "",
+            "publication_slot": "royal-assent",
+            "stage": "assented-to",
+            "stage_text": null,
+            "chapter": {
+              "year": 2023,
+              "number": 7
+            },
+            "source_sha256": "74e894ede1cbfd122063509ac7c675e4711e9504760623acdc17baa6ff3a1dd5",
+            "text_sha256": "3d9f8a6d42aea9c459b986d79a05419bae8fb23c61f5318e5457db70e0f2b0d6",
+            "scope": "full_bill",
+            "included_sections": [
+              "Identification/LongTitle",
+              "Introduction/Summary",
+              "Introduction/Enacts",
+              "Body"
+            ],
+            "omitted_sections": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 7
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 6
+              },
+              {
+                "path": "/Bill/Identification[1]/Chapter[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 5
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              }
+            ],
+            "counts": {
+              "elements": 91,
+              "source_text_chars": 2535,
+              "comments_ignored": 0,
+              "segments": 31,
+              "sections": 5,
+              "definitions": 0,
+              "preambles": 0,
+              "schedules": 0,
+              "page_breaks": 0,
+              "canonical_text_chars": 2432
+            },
+            "limits": {
+              "max_bytes": 2000000,
+              "max_depth": 64,
+              "max_elements": 50000,
+              "max_text_chars": 100000,
+              "max_source_text_chars": 2000000
+            },
+            "text_convention": "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF.",
+            "limitations": [
+              "Only the documented observed English House bill XML vocabulary is supported.",
+              "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+              "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+              "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+              "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+              "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+            ]
+          }
+        }
+      },
+      "limitations": [
+        "Offline reconstruction checks saved bytes, metadata and extraction consistency; it does not authenticate a publisher signature or the recorded retrieval time.",
+        "Publication stages describe these documents, not current law or commencement.",
+        "The extractor supports a bounded, documented XML vocabulary and rejects unsupported structures.",
+        "No semantic analysis, independent review or model accuracy measurement occurs during acquisition."
+      ]
+    }
+  }
+}

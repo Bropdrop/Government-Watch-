@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "kind": "executed_adversarial_baseline_observations",
+  "baseline_commit": "13c7b1ac7bac5af68c02dc16df23d4caa5f7742d",
+  "recorded_at_utc": "2026-12-02T16:56:58.620819+00:00",
+  "execution": "Local Python calls and a one-second subprocess timeout; no network/model API requests.",
+  "source_sha256": {
+    "src/government_watch/contracts.py": "424a7977973703d7df74315ae0105e3b31c034e9a6dccc430f976fbab7d6b061",
+    "src/government_watch/engine.py": "0947c344a342bad94dd8ebfd5a4b36a409186bca42129a7436f6f49536bd230c",
+    "src/government_watch/render.py": "769b4fca0696d8cfefce53c2a923ca019aa0af6e13a9033fe482e4c3c9825948"
+  },
+  "observations": [
+    {
+      "case": "nested_json",
+      "input_depth": 100,
+      "observed": "failed report; zero callbacks"
+    },
+    {
+      "case": "nested_json",
+      "input_depth": 300,
+      "observed": "failed report; zero callbacks"
+    },
+    {
+      "case": "nested_json",
+      "input_depth": 500,
+      "observed": "uncaught RecursionError; zero callbacks"
+    },
+    {
+      "case": "nested_json",
+      "input_depth": 700,
+      "observed": "uncaught RecursionError; zero callbacks"
+    },
+    {
+      "case": "generic_json_fifo",
+      "observed": "CLI validate blocked until killed by subprocess timeout of one second"
+    },
+    {
+      "case": "lone_surrogate_source",
+      "observed": "uncaught UnicodeEncodeError before analysis callbacks"
+    },
+    {
+      "case": "bidi_output",
+      "observed": "Literal U+202E/U+202C retained in HTML and Markdown without explicit codepoint notice; browser layout not inspected"
+    }
+  ],
+  "limitations": [
+    "This is an assistant code review and local synthetic probe record, not an external penetration test.",
+    "The Unicode observation concerns emitted output characters; actual visual layout was not inspected.",
+    "No live-model adversarial success rate is established by these probes."
+  ]
+}

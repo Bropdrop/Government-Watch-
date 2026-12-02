@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "report_sha256": "335ab7ac8e92f1a1a0e4c56105733c3253d48c4c5afe6bd38118dd2356d0b1a5",
+  "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+  "scope": {
+    "kind": "full_bill",
+    "description": "Supported official XML publication: title, substantive introduction and complete legislative body; duplicate table of provisions and publication metadata are documented separately in the extraction record."
+  },
+  "review_provenance": {
+    "reviewer_id": null,
+    "reviewer_kind": null,
+    "independence_declared": null,
+    "independence_basis": null,
+    "reviewed_at": null,
+    "method": null
+  },
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed the complete supplied title, both summary paragraphs and all legislative provisions, including the added commencement section. The seminar and seminar-reporting provisions affect different operative functions and are inventoried separately; the repeated summary description is not counted again. Royal-formula changes, line wrapping and subject ordering alone are excluded. Unsupplied pre-existing Criminal Code wording is not reconstructed. The reporting passage ends at the introductory portion expressly being replaced, which is the complete scoped amendment. This is an assistant-authored source inventory, not human or legal validation.",
+    "expected_changes": [
+      {
+        "expected_id": "e1",
+        "description": "Replaces the proposed standalone intimate-partner offence category with a replacement paragraph describing used, threatened or attempted violence against a person, expressly including the accused's intimate partner.",
+        "old_quote": "Subsection 515(4.3) of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:\n\n(c.1)\n\nan offence against the accused’s intimate partner; and",
+        "new_quote": "Paragraph 515(4.3)(c) of the Act is replaced by the following:\n\n(c)\n\nan offence in the commission of which violence against a person was used, threatened or\nattempted, including against the accused’s intimate partner; and",
+        "reason": "The old proposed paragraph (c.1) states an intimate-partner offence category without an express violence condition. The new proposed paragraph (c) places the intimate-partner reference within the express used/threatened/attempted violence wording. This is one revision of the category and its amendment form; the full coverage of unsupplied pre-existing provisions is not asserted."
+      },
+      {
+        "expected_id": "e2",
+        "description": "Specifies coercive control in intimate partner and family relationships as a continuing-education seminar subject.",
+        "old_quote": "establish seminars for the continuing education of judges, including seminars on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control;",
+        "new_quote": "establish seminars for the continuing education of judges, including seminars on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner and family relationships\nand social context, which includes systemic racism and systemic discrimination;",
+        "reason": "The earlier seminar provision uses coercive control without the express relationship qualification. The new wording supplies intimate-partner and family contexts. Reordering the other subjects and repeating this description in the summary do not create additional changes."
+      },
+      {
+        "expected_id": "e3",
+        "description": "Adds the intimate-partner and family relationship qualification to coercive-control seminars described in the Council's annual reporting provision.",
+        "old_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law and social context, which includes systemic racism and systemic discrimination, and on matters related to intimate partner violence and coercive control that were offered in the preceding calendar year. The report should include the following information:",
+        "new_quote": "Within 60 days after the end of each calendar year, the Council should submit to the Minister a report on the seminars referred to in paragraph 60(2)(b) on matters related to sexual assault law, intimate partner violence, coercive control in intimate partner\nand family relationships and social context, which includes systemic racism and systemic discrimination,\nthat were offered in the preceding calendar year. The report should include the following information:",
+        "reason": "This revises the expressly stated subject coverage of the separate Council-to-Minister reporting provision. Its 60-day year-end interval, prior-calendar-year coverage and should modality remain unchanged."
+      },
+      {
+        "expected_id": "e4",
+        "description": "Adds an express whole-Act commencement interval of 30 days after the day of royal assent.",
+        "old_quote": null,
+        "new_quote": "This Act comes into force on the 30th day after the day on which it receives royal assent.",
+        "reason": "The earlier supplied bill has no express coming-into-force clause. The new section supplies this specific interval; no outside default commencement rule is assumed."
+      }
+    ]
+  },
+  "adjudication_complete": null,
+  "judgments": [
+    {
+      "finding_id": "f1",
+      "finding_sha256": "f797a13bd89a41b7389175eafb769a2345e0dada7e6055f7159c4537afce8d92",
+      "disposition": null,
+      "expected_change_ids": [],
+      "reason": null
+    },
+    {
+      "finding_id": "f2",
+      "finding_sha256": "8920227d363b63a6f4fe3c8e8967fbef1b3b5a3db4b5e6a30e6b48be50ba3643",
+      "disposition": null,
+      "expected_change_ids": [],
+      "reason": null
+    },
+    {
+      "finding_id": "f3",
+      "finding_sha256": "13f000c3883f8f37148a510c0c72fcc1cb191bcaac9fe3a1074d4ed3a9ca5d27",
+      "disposition": null,
+      "expected_change_ids": [],
+      "reason": null
+    },
+    {
+      "finding_id": "f4",
+      "finding_sha256": "b1736c7720482af0d986c303024e25b79d234bc06f816ca8d499204be14f608d",
+      "disposition": null,
+      "expected_change_ids": [],
+      "reason": null
+    }
+  ]
+}

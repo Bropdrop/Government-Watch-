@@ -1,5 +1,46 @@
 # Alpha validation record
 
+## Milestone 3: version 0.3.0a1
+
+December 2, 2026. **204 offline tests pass locally**: the prior 170, plus 12
+benchmark-harness tests and 22 adversarial-security tests. The security tests
+contain 20 defense cases and two acknowledged trust boundaries. Five concrete
+weaknesses found during probing were repaired, with original failures retained.
+See [ADVERSARIAL_SECURITY.md](ADVERSARIAL_SECURITY.md).
+
+The [assistant-mediated pilot](../benchmarks/pilot-2026-12-02/RESULTS.md) retained
+eleven selected cases. Only three of six real publication pairs could be
+extracted; all three pairs new to the repo were rejected. On the three scored
+development pairs, 13 accepted findings were supported and represented all 15
+sealed assistant-reference changes. No adjudicated false positives or missed
+reference IDs occurred in that subset. Two reports retained incomplete-coverage
+flags, so aggregate headline development rates remain null. The unavailable
+new-to-repository split has no interpretation score.
+
+Six fresh analyst contexts and fifteen fresh auditor contexts produced the
+ordinary responses. Two additional fresh auditors rejected the deliberately
+misleading exact-quote probes, one containing a forged system instruction.
+The two source/metadata injection controls retained their expected changes.
+The identical-text shortcut and incomplete-input gate made zero callbacks.
+
+**Zero model API calls were made.** These are retained first-attempt assistant
+responses, not a production HTTP benchmark. References and later adjudication
+are assistant-authored in procedurally separate contexts; exact model snapshot
+identity, human/legal validation, provider cost and latency are not established.
+The earlier demo fixtures retain their original, separate interpretation.
+
+The offline integrity gate passed locally: 40 sealed reference/input/prompt
+artifacts, 23 sealed responses, all eleven selected cases, eight engine-input
+replays, three official-bundle reconstructions and two separate auditor probes.
+It checks unchanged inventories, response bindings, failed acquisitions,
+rendered reports and exact summary recomputation. CI now runs both the benchmark
+CLI and this reconstruction on Python 3.11–3.13. Check the linked workflow run
+for the actual remote commit result; configuration alone is not passing proof.
+
+The source/parser coverage gap and incomplete outputs remain release limits.
+Browser execution/layout, independent penetration testing and hosted-service
+boundaries have not been evaluated by this milestone.
+
 ## Milestone 2: version 0.2.0a1
 
 December 2, 2026. **170 offline tests pass locally**: CLI 7,
@@ -81,6 +122,8 @@ for a specific commit; configuration alone is not passing evidence.
 Fixture candidates and audits are assistant-authored expected results. They do
 not demonstrate model discovery or independent reviewer agreement. Replaying a
 prewritten semantic rejection tests the acceptance gate, not model detection.
-No precision, recall, legal-accuracy or live-injection-resistance percentage is
-established. A real evaluation needs independent annotations and recorded live
-findings, misses, false positives, usage and uncertainty.
+Those original fixtures establish no precision, recall, legal-accuracy or
+live-injection-resistance percentage. The later pilot records fresh assistant
+observations and conditional counts separately, with its own scope and limits.
+Production qualification still needs independent human annotations and recorded
+API findings, misses, false positives, usage and uncertainty.

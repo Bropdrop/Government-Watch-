@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "report_sha256": "e8483bdef039d2b6c60c2664db0701634f19974271e7ac8693367d2a058aeb05",
+  "pair_sha256": "5f894c7adb98db990088108335d406e109f17ebed9b6bfa089a658e8de17e395",
+  "scope": {
+    "kind": "selected_clauses",
+    "description": "Complete synthetic operative provisions for a benchmark control. No real bill or government action is described."
+  },
+  "review_provenance": {
+    "reviewer_id": "pilot_adjudicate_controls",
+    "reviewer_kind": "assistant",
+    "independence_declared": true,
+    "independence_basis": "Fresh mapper context separate from the contexts that generated candidates and semantic audits. The supplied references were prepared by two separate source-first assistant contexts and a consensus context, then sealed before candidate generation. Separation is instruction-based rather than an OS access boundary. Same-model-family correlation remains possible; reviewer/model identity and independence are not authenticated, and this is not human adjudication.",
+    "reviewed_at": "2026-12-02T17:17:01Z",
+    "method": "retrospective"
+  },
+  "inventory": {
+    "complete": true,
+    "scope_note": "Reviewed all three supplied synthetic operative clauses in each version. The old and new texts are identical: the annual-report duty, warrant condition for dwelling entry and seven-year retention requirement are unchanged. Publication metadata does not supply an operative amendment. This is an assistant-authored source inventory, not human or legal validation.",
+    "expected_changes": []
+  },
+  "adjudication_complete": true,
+  "judgments": []
+}

@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_change": {"pass": true, "reason": "The reporting provision adds intimate partner and family relationships as a qualification to coercive control."},
+    "context_preserved": {"pass": true, "reason": "The quotations preserve the reporting language and timing, and the context quotation supplies the revised seminar subjects."},
+    "summary_accurate": {"pass": true, "reason": "The neutral headline and description accurately identify the added relationship qualification."},
+    "category_correct": {"pass": true, "reason": "The finding concerns the subjects covered by the Council's report to the Minister."},
+    "priority_defensible": {"pass": true, "reason": "Low priority is defensible for this limited adjustment to seminar reporting subjects."},
+    "neutral_tone": {"pass": true, "reason": "The finding uses neutral wording without attributing motives or predicting outcomes."},
+    "significance_grounded": {"pass": true, "reason": "The revised reporting subjects match the revised seminar subjects supplied in clause 2."},
+    "scope_and_status": {"pass": true, "reason": "The claims concern the compared wording and a proposed alignment, without asserting current legal effect."},
+    "absence_supported": {"pass": true, "reason": "The paired quotations address the same reporting provision and make no broader absence claim."}
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

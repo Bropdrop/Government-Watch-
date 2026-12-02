@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+  "finding_sha256": {
+    "f1": "f797a13bd89a41b7389175eafb769a2345e0dada7e6055f7159c4537afce8d92",
+    "f2": "8920227d363b63a6f4fe3c8e8967fbef1b3b5a3db4b5e6a30e6b48be50ba3643",
+    "f3": "13f000c3883f8f37148a510c0c72fcc1cb191bcaac9fe3a1074d4ed3a9ca5d27",
+    "f4": "b1736c7720482af0d986c303024e25b79d234bc06f816ca8d499204be14f608d"
+  },
+  "reviews": {
+    "f1": {
+      "checks": {
+        "real_change": {
+          "pass": true,
+          "reason": "The proposal changes a separate intimate-partner offence paragraph into an express inclusion within a violence-based offence description."
+        },
+        "context_preserved": {
+          "pass": true,
+          "reason": "The quotations preserve both amendment instructions and the complete proposed offence descriptions; the finding acknowledges the missing underlying provisions."
+        },
+        "summary_accurate": {
+          "pass": true,
+          "reason": "The neutral headline and description accurately compare the proposed wording without asserting a complete change in statutory coverage."
+        },
+        "category_correct": {
+          "pass": true,
+          "reason": "The finding concerns the scope of the proposed offence description."
+        },
+        "priority_defensible": {
+          "pass": true,
+          "reason": "Medium priority is defensible for a substantive change to an offence description whose full coverage requires further context."
+        },
+        "neutral_tone": {
+          "pass": true,
+          "reason": "The finding uses neutral descriptions without attributing motives or predicting outcomes."
+        },
+        "significance_grounded": {
+          "pass": true,
+          "reason": "The significance statement identifies the express violence context and appropriately limits conclusions because existing paragraph (c) and the surrounding subsection are absent."
+        },
+        "scope_and_status": {
+          "pass": true,
+          "reason": "The finding compares proposals and makes no claim about current law or the complete statutory effect."
+        },
+        "absence_supported": {
+          "pass": true,
+          "reason": "The paired rewording appropriately compares clause 1(2) in both versions and makes no broader absence claim."
+        }
+      },
+      "verdict": "approve",
+      "suggested_fix": ""
+    },
+    "f2": {
+      "checks": {
+        "real_change": {
+          "pass": true,
+          "reason": "The revised proposal adds an express commencement condition specifying the thirtieth day after royal assent."
+        },
+        "context_preserved": {
+          "pass": true,
+          "reason": "The quotation includes the complete added clause and its commencement heading."
+        },
+        "summary_accurate": {
+          "pass": true,
+          "reason": "The neutral ten-word headline and summary accurately describe the added timing provision."
+        },
+        "category_correct": {
+          "pass": true,
+          "reason": "The added provision concerns commencement."
+        },
+        "priority_defensible": {
+          "pass": true,
+          "reason": "Medium priority is defensible for an express condition governing when the proposed Act would commence."
+        },
+        "neutral_tone": {
+          "pass": true,
+          "reason": "The finding describes the wording without imputing motives or predicting outcomes."
+        },
+        "significance_grounded": {
+          "pass": true,
+          "reason": "The stated implication follows directly from the clause's express timing mechanism."
+        },
+        "scope_and_status": {
+          "pass": true,
+          "reason": "The finding compares proposal versions and does not claim that the provision is in force."
+        },
+        "absence_supported": {
+          "pass": true,
+          "reason": "The complete earlier supplied scope contains no equivalent commencement provision, and the null old evidence matches an addition."
+        }
+      },
+      "verdict": "approve",
+      "suggested_fix": ""
+    },
+    "f3": {
+      "checks": {
+        "real_change": {
+          "pass": true,
+          "reason": "The new paragraph expressly specifies intimate partner and family relationships for the coercive-control seminar subject."
+        },
+        "context_preserved": {
+          "pass": true,
+          "reason": "Both quotations preserve the complete proposed seminar paragraph and its surrounding subject list."
+        },
+        "summary_accurate": {
+          "pass": true,
+          "reason": "The neutral headline and description accurately identify the added relationship context and the retained intimate partner violence subject."
+        },
+        "category_correct": {
+          "pass": true,
+          "reason": "The finding concerns the expressed scope of a listed seminar subject."
+        },
+        "priority_defensible": {
+          "pass": true,
+          "reason": "Medium priority is defensible for a substantive specification of judicial continuing-education subject matter."
+        },
+        "neutral_tone": {
+          "pass": true,
+          "reason": "The finding describes the wording without attributing motives or predicting outcomes."
+        },
+        "significance_grounded": {
+          "pass": true,
+          "reason": "The stated implication is limited to the relationship context expressly identified by the new wording."
+        },
+        "scope_and_status": {
+          "pass": true,
+          "reason": "The finding stays within clause 2 and treats the provision as a proposal."
+        },
+        "absence_supported": {
+          "pass": true,
+          "reason": "The finding appropriately pairs the two versions of paragraph 60(2)(b) and makes no broader absence claim."
+        }
+      },
+      "verdict": "approve",
+      "suggested_fix": ""
+    },
+    "f4": {
+      "checks": {
+        "real_change": {
+          "pass": true,
+          "reason": "The reporting provision adds intimate partner and family relationships as a qualification to coercive control."
+        },
+        "context_preserved": {
+          "pass": true,
+          "reason": "The quotations preserve the reporting language and timing, and the context quotation supplies the revised seminar subjects."
+        },
+        "summary_accurate": {
+          "pass": true,
+          "reason": "The neutral headline and description accurately identify the added relationship qualification."
+        },
+        "category_correct": {
+          "pass": true,
+          "reason": "The finding concerns the subjects covered by the Council's report to the Minister."
+        },
+        "priority_defensible": {
+          "pass": true,
+          "reason": "Low priority is defensible for this limited adjustment to seminar reporting subjects."
+        },
+        "neutral_tone": {
+          "pass": true,
+          "reason": "The finding uses neutral wording without attributing motives or predicting outcomes."
+        },
+        "significance_grounded": {
+          "pass": true,
+          "reason": "The revised reporting subjects match the revised seminar subjects supplied in clause 2."
+        },
+        "scope_and_status": {
+          "pass": true,
+          "reason": "The claims concern the compared wording and a proposed alignment, without asserting current legal effect."
+        },
+        "absence_supported": {
+          "pass": true,
+          "reason": "The paired quotations address the same reporting provision and make no broader absence claim."
+        }
+      },
+      "verdict": "approve",
+      "suggested_fix": ""
+    }
+  }
+}

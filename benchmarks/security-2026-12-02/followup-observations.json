@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "kind": "executed_followup_adversarial_observation",
+  "recorded_at_utc": "2026-12-02T17:05:37.332181+00:00",
+  "baseline_commit": "13c7b1ac7bac5af68c02dc16df23d4caa5f7742d",
+  "source_sha256": {
+    "src/government_watch/provider.py": "17459479576ad2d133050ad1dd229138b7f6d418da07999ab484aef992980bb7"
+  },
+  "case": "direct_provider_deep_json",
+  "input": "Direct OpenAIReviewer.analyst call with a 1,200-deep nested list in the supplied object; public fake API-key canary; mocked transport only.",
+  "expected": "Reject before transport using the same bounded JSON-tree policy as the engine.",
+  "observed": {
+    "mock_transport_calls": 1,
+    "final_exception": "ProviderError",
+    "reason_for_exception": "Unsuccessful fake HTTP response, after request construction; depth guard was bypassed.",
+    "live_requests": 0
+  },
+  "limitations": [
+    "Engine/CLI entry points already guard this input. This observation concerns direct provider-method calls, not a remote service or live model."
+  ]
+}

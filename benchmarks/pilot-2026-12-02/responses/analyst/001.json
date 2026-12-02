@@ -1,0 +1,226 @@
+{
+  "findings": [
+    {
+      "finding_id": "f1",
+      "change_type": "rewording",
+      "category": "scope_and_definitions",
+      "review_priority": "high",
+      "headline": "Heating and cooling paragraph is limited to livestock and crop buildings",
+      "old_quote": "(b.1)\n\nproperty used for the purpose of providing heating or cooling to a building or similar structure, including those used for raising or housing livestock;",
+      "new_quote": "(b.1)\n\nproperty used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;",
+      "old_clause": "Clause 1(1), proposed paragraph (b.1)",
+      "new_clause": "Clause 1(1), proposed paragraph (b.1)",
+      "what_changed": "The old paragraph described heating or cooling property for buildings or similar structures generally, including livestock buildings. The revised paragraph limits the stated building uses to raising or housing livestock or growing crops.",
+      "why_it_may_matter": "The proposed addition to eligible farming machinery would cover a narrower set of building uses.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "The definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):",
+          "role": "Identifies the definition to which the revised paragraph would be added"
+        }
+      ]
+    },
+    {
+      "finding_id": "f2",
+      "change_type": "addition",
+      "category": "commencement_and_transition",
+      "review_priority": "high",
+      "headline": "Later definition changes gain an eighth-anniversary commencement rule",
+      "old_quote": null,
+      "new_quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+      "old_clause": null,
+      "new_clause": "Clause 2(1)",
+      "what_changed": "Adds an eighth-anniversary commencement date for subsections 1(1.1), (2.1), (3.1) and (5), measured from the Act's coming into force. Both Houses may postpone that date by passing the specified resolution before it arrives.",
+      "why_it_may_matter": "The proposal would schedule later changes to the machinery and fuel definitions while allowing postponement through agreement of both Houses.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "(1.1)\n\nParagraph (b.1) of the definition eligible farming machinery in section 3 of the Act is repealed.",
+          "role": "First definition amendment subject to the new commencement rule"
+        },
+        {
+          "side": "new",
+          "quote": "(2.1)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine; or",
+          "role": "Second definition amendment subject to the new commencement rule"
+        },
+        {
+          "side": "new",
+          "quote": "(3.1)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by striking out “or” at the end of paragraph (e) and by adding the following after that paragraph:\n\n(f)\n\nproperty that is used for the purpose of providing heating or cooling to a building or similar structure; or",
+          "role": "Third definition amendment subject to the new commencement rule"
+        },
+        {
+          "side": "new",
+          "quote": "(5)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel\u2002means a type of fuel that is gasoline, light fuel oil or a prescribed type of fuel.\u2002(combustible agricole admissible)",
+          "role": "Fuel definition amendment subject to the new commencement rule"
+        }
+      ]
+    },
+    {
+      "finding_id": "f3",
+      "change_type": "addition",
+      "category": "scope_and_definitions",
+      "review_priority": "high",
+      "headline": "Later fuel definition omits express references to natural gas and propane",
+      "old_quote": null,
+      "new_quote": "(5)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel\u2002means a type of fuel that is gasoline, light fuel oil or a prescribed type of fuel.\u2002(combustible agricole admissible)",
+      "old_clause": null,
+      "new_clause": "Clause 1(5)",
+      "what_changed": "Adds a later replacement of the qualifying farming fuel definition that no longer expressly lists marketable natural gas or propane, while retaining gasoline, light fuel oil and prescribed fuel types. It is scheduled for the eighth anniversary of the Act's coming into force, subject to postponement.",
+      "why_it_may_matter": "The proposal's express inclusion of marketable natural gas and propane would last only until the later replacement takes effect.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "(4)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel\u2002means a type of fuel that is gasoline, light fuel oil, marketable natural gas, propane or a prescribed type of fuel.\u2002(combustible agricole admissible)",
+          "role": "Initial fuel definition retained in the revised proposal"
+        },
+        {
+          "side": "new",
+          "quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+          "role": "Timing and postponement condition for the later replacement"
+        }
+      ]
+    },
+    {
+      "finding_id": "f4",
+      "change_type": "addition",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Adds a later repeal of the livestock and crop building paragraph",
+      "old_quote": null,
+      "new_quote": "(1.1)\n\nParagraph (b.1) of the definition eligible farming machinery in section 3 of the Act is repealed.",
+      "old_clause": null,
+      "new_clause": "Clause 1(1.1)",
+      "what_changed": "Adds a later repeal of paragraph (b.1), which the proposal would initially add for heating or cooling livestock and crop buildings. The repeal is scheduled for the eighth anniversary of the Act's coming into force, subject to postponement.",
+      "why_it_may_matter": "The paragraph expressly describing that property would remain only until the delayed repeal takes effect.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "(b.1)\n\nproperty used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;",
+          "role": "Text of the paragraph subject to later repeal"
+        },
+        {
+          "side": "new",
+          "quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+          "role": "Timing and postponement condition for the repeal"
+        }
+      ]
+    },
+    {
+      "finding_id": "f5",
+      "change_type": "addition",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Adds a later removal of the express grain dryer reference",
+      "old_quote": null,
+      "new_quote": "(2.1)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine; or",
+      "old_clause": null,
+      "new_clause": "Clause 1(2.1)",
+      "what_changed": "Adds a later replacement of paragraph (c) that omits the express reference to a grain dryer while retaining industrial machines and stationary or portable engines. The replacement is scheduled for the eighth anniversary of the Act's coming into force, subject to postponement.",
+      "why_it_may_matter": "The proposal would eventually cease to name grain dryers expressly in that paragraph.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "(2)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine, including a grain dryer; or",
+          "role": "Initial replacement that expressly names a grain dryer"
+        },
+        {
+          "side": "new",
+          "quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+          "role": "Timing and postponement condition for the later replacement"
+        }
+      ]
+    },
+    {
+      "finding_id": "f6",
+      "change_type": "addition",
+      "category": "scope_and_definitions",
+      "review_priority": "medium",
+      "headline": "Adds a later paragraph describing building heating and cooling property",
+      "old_quote": null,
+      "new_quote": "(3.1)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by striking out “or” at the end of paragraph (e) and by adding the following after that paragraph:\n\n(f)\n\nproperty that is used for the purpose of providing heating or cooling to a building or similar structure; or",
+      "old_clause": null,
+      "new_clause": "Clause 1(3.1)",
+      "what_changed": "Adds a later amendment inserting paragraph (f), describing property used to heat or cool a building or similar structure, after the proposal's initial repeal of paragraph (f). The insertion is scheduled for the eighth anniversary of the Act's coming into force, subject to postponement.",
+      "why_it_may_matter": "The proposal would reinsert an express reference to heating and cooling property, but the surrounding definition is not supplied, so its effect on eligibility remains unresolved.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "(3)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by adding “or” at the end of paragraph (e) and by repealing paragraph (f).",
+          "role": "Initial repeal retained in the revised proposal"
+        },
+        {
+          "side": "new",
+          "quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+          "role": "Timing and postponement condition for the insertion"
+        }
+      ]
+    },
+    {
+      "finding_id": "f7",
+      "change_type": "addition",
+      "category": "government_powers",
+      "review_priority": "medium",
+      "headline": "Governor in Council may establish the postponement resolution text",
+      "old_quote": null,
+      "new_quote": "The Governor in Council may, by order, establish the text of a resolution providing for the postponement and specifying the period of the postponement.",
+      "old_clause": null,
+      "new_clause": "Clause 2(2)",
+      "what_changed": "Adds authority for the Governor in Council to establish by order the text of a resolution postponing the later amendments, including the period of postponement.",
+      "why_it_may_matter": "This would give the Governor in Council a defined role in preparing the postponement that requires approval by both Houses.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+          "role": "Identifies the postponement and the requirement for passage by both Houses"
+        }
+      ]
+    },
+    {
+      "finding_id": "f8",
+      "change_type": "addition",
+      "category": "commencement_and_transition",
+      "review_priority": "medium",
+      "headline": "Permits successive extensions of the postponement",
+      "old_quote": null,
+      "new_quote": "The postponement may be further extended in accordance with the procedure set out in this section, but the reference to “the day that is the 8th anniversary of the day on which this Act comes into force” in subsection (1) is to be read as “the day on which the most recent postponement under this section expires”.",
+      "old_clause": null,
+      "new_clause": "Clause 2(4)",
+      "what_changed": "Allows the postponement to be further extended using the same procedure. For a subsequent extension, the operative deadline becomes the expiry of the most recent postponement.",
+      "why_it_may_matter": "The stated process could defer the later amendments through successive extensions.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+          "role": "Original commencement deadline and postponement condition"
+        },
+        {
+          "side": "new",
+          "quote": "The Governor in Council may, by order, establish the text of a resolution providing for the postponement and specifying the period of the postponement.",
+          "role": "Procedure for specifying a postponement period"
+        }
+      ]
+    },
+    {
+      "finding_id": "f9",
+      "change_type": "addition",
+      "category": "commencement_and_transition",
+      "review_priority": "low",
+      "headline": "Adds debate and immediate voting rules for postponement motions",
+      "old_quote": null,
+      "new_quote": "A motion for the adoption of the resolution may be debated in both Houses of Parliament. At the conclusion of the debate, the Speaker of the House of Parliament must immediately put to a vote every question that is necessary to determine whether or not the motion is concurred in.",
+      "old_clause": null,
+      "new_clause": "Clause 2(3)",
+      "what_changed": "Adds a procedure permitting debate on the postponement motion in both Houses and requiring the relevant Speaker to put all necessary questions to an immediate vote when debate concludes.",
+      "why_it_may_matter": "The proposal would specify how debate on a postponement motion moves to a decision.",
+      "context_quotes": [
+        {
+          "side": "new",
+          "quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+          "role": "Identifies the resolution to which the debate and voting rules apply"
+        }
+      ]
+    }
+  ],
+  "coverage_complete": false,
+  "candidate_limit_reached": false
+}

@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_change": {"pass": true, "reason": "Replacing an illustrative livestock example with specified livestock and crop uses substantively narrows proposed paragraph (b.1)."},
+    "context_preserved": {"pass": true, "reason": "The finding concerns the initial wording of proposed paragraph (b.1); its later conditional repeal does not contradict this paragraph-specific comparison."},
+    "summary_accurate": {"pass": true, "reason": "The neutral, 12-word headline and description accurately identify the restriction in the revised paragraph."},
+    "category_correct": {"pass": true, "reason": "The wording changes the scope of the eligible farming machinery definition."},
+    "priority_defensible": {"pass": true, "reason": "Narrowing the stated building uses covered by a proposed eligibility definition supports heightened review."},
+    "neutral_tone": {"pass": true, "reason": "The finding describes the wording without attributing motives or predicting outcomes."},
+    "significance_grounded": {"pass": true, "reason": "A narrower set of building uses follows directly from replacing general coverage with specified uses in the proposed addition."},
+    "scope_and_status": {"pass": true, "reason": "The finding stays within the compared paragraph and describes proposed coverage without claiming current legal effect."},
+    "absence_supported": {"pass": true, "reason": "The corresponding paragraphs are appropriately paired as a rewording, with no broader absence claim."}
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

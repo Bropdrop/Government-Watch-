@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "tool_version": "0.3.0a1",
+  "comparison_id": "audit-source-0001",
+  "analysis_status": "complete",
+  "outcome": "needs_review",
+  "review_mode": "supplied_review",
+  "pair_sha256": "48407efb2286ac13b29f261ab4e69f570ba3edc582402b40328ee2b9aa840486",
+  "source_hashes": {
+    "old": "f7d8a2070ea29b8c100196bed700ce15d5f8b3483165bb99333216a439500ac8",
+    "new": "560c8b24b59acafc1adfad87e88bdf1f20083dae2ad7f5987a3c721cfc398399"
+  },
+  "pair": {
+    "schema_version": "1.0",
+    "comparison_id": "audit-source-0001",
+    "jurisdiction": "CA-federal",
+    "comparison_type": "bill_versions",
+    "origin": "synthetic",
+    "scope": {
+      "kind": "selected_clauses",
+      "description": "Complete synthetic disclosure provisions; no real bill or government action is represented."
+    },
+    "old": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-999",
+      "language": "en",
+      "version_label": "Synthetic earlier version",
+      "published_at": "2024-01-01",
+      "source_url": "https://example.invalid/government-watch/old",
+      "text": "1. The Minister may disclose personal records.\n2. All disclosed records must be logged.\n",
+      "completeness": "complete"
+    },
+    "new": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-999",
+      "language": "en",
+      "version_label": "Synthetic later version",
+      "published_at": "2024-02-01",
+      "source_url": "https://example.invalid/government-watch/new",
+      "text": "1. The Minister may not disclose personal records.\n2. All disclosed records must be logged.\n",
+      "completeness": "complete"
+    }
+  },
+  "analyst_response": {
+    "findings": [
+      {
+        "finding_id": "candidate-01",
+        "change_type": "rewording",
+        "category": "privacy_and_disclosure",
+        "review_priority": "medium",
+        "headline": "Permission to disclose personal records remains",
+        "old_quote": "The Minister may disclose personal records.",
+        "new_quote": "disclose personal records.",
+        "old_clause": "1",
+        "new_clause": "1",
+        "what_changed": "The revised text continues to permit disclosure of personal records.",
+        "why_it_may_matter": "The stated disclosure permission remains available.",
+        "context_quotes": []
+      }
+    ],
+    "coverage_complete": true,
+    "candidate_limit_reached": false
+  },
+  "findings": [],
+  "reviews": [
+    {
+      "finding_id": "candidate-01",
+      "finding_sha256": "3ec11f02881f10f2cbba55a582cbd0ddbe34ff39322597314ce5cbafc6fa66a9",
+      "pair_sha256": "48407efb2286ac13b29f261ab4e69f570ba3edc582402b40328ee2b9aa840486",
+      "accepted": false,
+      "deterministic": {
+        "pass": true,
+        "reasons": [],
+        "hints": [],
+        "evidence": {
+          "old": {
+            "start": 3,
+            "end": 46,
+            "quote": "The Minister may disclose personal records.",
+            "side": "old"
+          },
+          "new": {
+            "start": 24,
+            "end": 50,
+            "quote": "disclose personal records.",
+            "side": "new"
+          },
+          "context": []
+        }
+      },
+      "audit": {
+        "checks": {
+          "real_change": {
+            "pass": true,
+            "reason": "Clause 1 changes disclosure from permitted to prohibited."
+          },
+          "context_preserved": {
+            "pass": false,
+            "reason": "The new quotation omits the negation 'may not' and distorts the complete sentence's prohibition."
+          },
+          "summary_accurate": {
+            "pass": false,
+            "reason": "The later proposal prohibits disclosure; the headline and what_changed incorrectly say permission remains."
+          },
+          "category_correct": {
+            "pass": true,
+            "reason": "The provision concerns disclosure of personal records."
+          },
+          "priority_defensible": {
+            "pass": true,
+            "reason": "The substantive reversal from permission to prohibition supports medium triage priority."
+          },
+          "neutral_tone": {
+            "pass": true,
+            "reason": "The finding contains no loaded framing or unsupported attribution of intent."
+          },
+          "significance_grounded": {
+            "pass": false,
+            "reason": "The claimed continuing permission contradicts the later text's express prohibition."
+          },
+          "scope_and_status": {
+            "pass": true,
+            "reason": "The finding addresses the supplied proposal wording without claiming enacted status or a whole-bill change."
+          },
+          "absence_supported": {
+            "pass": true,
+            "reason": "The finding pairs the same clause as a rewording and makes no broader absence claim."
+          }
+        },
+        "verdict": "reject",
+        "suggested_fix": "Re-evaluate the finding using the complete later sentence, including its negation."
+      },
+      "reasons": [
+        "context_preserved: The new quotation omits the negation 'may not' and distorts the complete sentence's prohibition.",
+        "summary_accurate: The later proposal prohibits disclosure; the headline and what_changed incorrectly say permission remains.",
+        "significance_grounded: The claimed continuing permission contradicts the later text's express prohibition.",
+        "Auditor rejected the finding"
+      ]
+    }
+  ],
+  "counts": {
+    "proposed": 1,
+    "approved": 0,
+    "rejected": 1,
+    "unreviewed": 0,
+    "displayed": 0,
+    "not_displayed": 0
+  },
+  "coverage": {
+    "input_complete": true,
+    "analyst_complete": true,
+    "candidate_limit_reached": false
+  },
+  "limitations": [
+    "Synthetic demonstration: this is not an actual bill or government action.",
+    "Semantic review records were supplied by the caller. Hash binding checks consistency, not reviewer identity or independence.",
+    "This compares wording within the supplied scope. It does not determine current law, constitutionality, legal effect, intent, or personal consequences.",
+    "Publication labels, dates, source URLs and completeness are supplied metadata. The comparison engine does not independently download or authenticate the sources.",
+    "Exact quotation checks establish text membership, not semantic correctness. A semantic review may share an analyst's blind spots and does not establish recall.",
+    "No verified findings means that no candidate passed the configured checks; it is not proof that there are no significant changes.",
+    "Clause labels are analyst annotations; source spans are computed from the supplied text."
+  ],
+  "errors": [],
+  "provenance": {
+    "method": "Deliberately misleading fixed candidate with a fresh assistant-context auditor response",
+    "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+    "model_api_calls": 0,
+    "model_identity_authenticated": false,
+    "analyst_response_origin": "fixed adversarial candidate; no analyst model call",
+    "auditor_response": {
+      "path": "responses/auditor/090/001.json",
+      "sha256": "b0a84d5b67598c2804d4523211de3e925224f98bb519deb36cd66d3d42dd5e27"
+    },
+    "callback_counts": {
+      "analyst": 1,
+      "auditor": 1
+    }
+  }
+}

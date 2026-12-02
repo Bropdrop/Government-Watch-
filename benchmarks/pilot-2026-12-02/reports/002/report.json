@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0",
+  "tool_version": "0.3.0a1",
+  "comparison_id": "ca-44-1-c-234-en-second-reading-to-third-reading",
+  "analysis_status": "complete",
+  "outcome": "no_verified_findings",
+  "review_mode": "supplied_review",
+  "pair_sha256": "efcf737eaa12f6b95494256eb46c8bd33b1a10c91062189cb03da7acf6920ed9",
+  "source_hashes": {
+    "old": "4945cef35a9d829f16dd142938250f7e193fdbcc53e8c10de96de61016443d71",
+    "new": "4d75972987b77be9ebd1a472d69fa0847ab5b4517ad80129d72d32e1a2b35d3b"
+  },
+  "pair": {
+    "schema_version": "1.0",
+    "comparison_id": "ca-44-1-c-234-en-second-reading-to-third-reading",
+    "jurisdiction": "CA-federal",
+    "comparison_type": "bill_versions",
+    "origin": "supplied",
+    "scope": {
+      "kind": "full_bill",
+      "description": "Supported official XML publication: title, substantive introduction and complete legislative body; duplicate table of provisions and publication metadata are documented separately in the extraction record."
+    },
+    "old": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-234",
+      "language": "en",
+      "version_label": "As amended by committee",
+      "published_at": "2022-11-23",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_2/C-234_E.xml",
+      "text": "An Act to amend the Greenhouse Gas Pollution Pricing Act\n\nSUMMARY\n\nThis enactment amends the Greenhouse Gas Pollution Pricing Act to expand the definition of eligible farming machinery and extend the exemption for qualifying farming fuel to marketable natural gas and propane.\n\nHis Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:\n\n2018, c. 12, s. 186\n\nGreenhouse Gas Pollution\nPricing Act\n\n1\n\n(1)\n\nThe definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):\n\n(b.1)\n\nproperty used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;\n\n(1.1)\n\nParagraph (b.1) of the definition eligible farming machinery in section 3 of the Act is repealed.\n\n(2)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine, including a grain dryer; or\n\n(2.1)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine; or\n\n(3)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by adding “or” at the end of paragraph (e) and by repealing paragraph (f).\n\n(3.1)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by striking out “or” at the end of paragraph (e) and by adding the following after that paragraph:\n\n(f)\n\nproperty that is used for the purpose of providing heating or cooling to a building or similar structure; or\n\n(4)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel means a type of fuel that is gasoline, light fuel oil, marketable natural gas, propane or a prescribed type of fuel. (combustible agricole admissible)\n\n(5)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel means a type of fuel that is gasoline, light fuel oil or a prescribed type of fuel. (combustible agricole admissible)\n\nComing into Force\n\nEighth anniversary or postponement\n\n2\n\n(1)\n\nSubsections (1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).\n\nOrder in council\n\n(2)\n\nThe Governor in Council may, by order, establish the text of a resolution providing for the postponement and specifying the period of the postponement.\n\nRules\n\n(3)\n\nA motion for the adoption of the resolution may be debated in both Houses of Parliament. At the conclusion of the debate, the Speaker of the House of Parliament must immediately put to a vote every question that is necessary to determine whether or not the motion is concurred in.\n\nSubsequent postponements\n\n(4)\n\nThe postponement may be further extended in accordance with the procedure set out in this section, but the reference to “the day that is the 8th anniversary of the day on which this Act comes into force” in subsection (1) is to be read as “the day on which the most recent postponement under this section expires”.\n",
+      "completeness": "complete"
+    },
+    "new": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-234",
+      "language": "en",
+      "version_label": "Third Reading",
+      "published_at": "2023-03-29",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_3/C-234_E.xml",
+      "text": "An Act to amend the Greenhouse Gas Pollution Pricing Act\n\nSUMMARY\n\nThis enactment amends the Greenhouse Gas Pollution Pricing Act to expand the definition of eligible farming machinery and extend the exemption for qualifying farming fuel to marketable natural gas and propane.\n\nHis Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:\n\n2018, c. 12, s. 186\n\nGreenhouse Gas Pollution\nPricing Act\n\n1\n\n(1)\n\nThe definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):\n\n(b.1)\n\nproperty used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;\n\n(1.1)\n\nParagraph (b.1) of the definition eligible farming machinery in section 3 of the Act is repealed.\n\n(2)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine, including a grain dryer; or\n\n(2.1)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine; or\n\n(3)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by adding “or” at the end of paragraph (e) and by repealing paragraph (f).\n\n(3.1)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by striking out “or” at the end of paragraph (e) and by adding the following after that paragraph:\n\n(f)\n\nproperty that is used for the purpose of providing heating or cooling to a building or similar structure; or\n\n(4)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel means a type of fuel that is gasoline, light fuel oil, marketable natural gas, propane or a prescribed type of fuel. (combustible agricole admissible)\n\n(5)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel means a type of fuel that is gasoline, light fuel oil or a prescribed type of fuel. (combustible agricole admissible)\n\nComing into Force\n\nEighth anniversary or postponement\n\n2\n\n(1)\n\nSubsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).\n\nOrder in council\n\n(2)\n\nThe Governor in Council may, by order, establish the text of a resolution providing for the postponement and specifying the period of the postponement.\n\nRules\n\n(3)\n\nA motion for the adoption of the resolution may be debated in both Houses of Parliament. At the conclusion of the debate, the Speaker of the House of Parliament must immediately put to a vote every question that is necessary to determine whether or not the motion is concurred in.\n\nSubsequent postponements\n\n(4)\n\nThe postponement may be further extended in accordance with the procedure set out in this section, but the reference to “the day that is the 8th anniversary of the day on which this Act comes into force” in subsection (1) is to be read as “the day on which the most recent postponement under this section expires”.\n",
+      "completeness": "complete"
+    }
+  },
+  "analyst_response": {
+    "findings": [],
+    "coverage_complete": true,
+    "candidate_limit_reached": false
+  },
+  "findings": [],
+  "reviews": [],
+  "counts": {
+    "proposed": 0,
+    "approved": 0,
+    "rejected": 0,
+    "unreviewed": 0,
+    "displayed": 0,
+    "not_displayed": 0
+  },
+  "coverage": {
+    "input_complete": true,
+    "analyst_complete": true,
+    "candidate_limit_reached": false
+  },
+  "limitations": [
+    "Semantic review records were supplied by the caller. Hash binding checks consistency, not reviewer identity or independence.",
+    "This compares wording within the supplied scope. It does not determine current law, constitutionality, legal effect, intent, or personal consequences.",
+    "Publication labels, dates, source URLs and completeness are supplied metadata. The comparison engine does not independently download or authenticate the sources.",
+    "Exact quotation checks establish text membership, not semantic correctness. A semantic review may share an analyst's blind spots and does not establish recall.",
+    "No verified findings means that no candidate passed the configured checks; it is not proof that there are no significant changes.",
+    "Clause labels are analyst annotations; source spans are computed from the supplied text."
+  ],
+  "errors": [],
+  "provenance": {
+    "method": "Fresh assistant-context responses, reconstructed through supplied-review callbacks",
+    "execution_kind": "assistant_mediated",
+    "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+    "model_label": "ChatGPT delegated assistant contexts (exact model snapshot not authenticated)",
+    "model_identity_authenticated": false,
+    "model_api_calls": 0,
+    "native_api_structured_decoding_exercised": false,
+    "prompt_sha256": {
+      "analyst": "3a67a6e0791ffda2c7559c08c04aab307608b125d1262c3f8061d41c92e45e99",
+      "auditor": "8b6ebde7be422f72619bece91ec0f124465dede6d93f4c96345e8cf8248a95f8"
+    },
+    "schema_sha256": {
+      "analyst": "bf603368352fc7d48d18839b54ddfc806eff0db289fb2cfc4564edf18c96391c",
+      "auditor": "cebdee5170a8ea7b351e0c92eb5812532ff43fc1104f3f279ec6fe48565bef97"
+    },
+    "analyst_response_sha256": "899232f968e0298d21b1b14900d68e59da8217d9f052e643306c74d0381ab8f2",
+    "auditor_responses": [],
+    "callback_counts": {
+      "analyst": 1,
+      "auditor": 0
+    },
+    "reference_seal_sha256": "0136bee6e8cfa4fa52a163fdfce9dbe7bca7e7ea2646d95d6fd140d9e7170e6c",
+    "context_separation": "Fresh contexts were instructed to read only assigned instructions, schema, and input; not an OS access boundary",
+    "source_acquisition": {
+      "method": "offline reconstruction of retained Parliament HTML and XML",
+      "integrity": "source hashes, publication metadata and extracted pair verified",
+      "manifest_sha256": "1ff36cd1c288d6b078ddea9e0c68af2dac11b1ad79e61ded7148dac36565dc5f",
+      "publisher_signature_verified": false,
+      "retrieval_records_authenticated": false,
+      "sources": {
+        "old": {
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/second-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_2/C-234_E.xml",
+          "recorded_retrieved_at_utc": "2026-12-02T16:51:37.178778+00:00",
+          "xml_sha256": "9446960d19c3b1728486354327908280cdeb4262942a9ede8f2e9b87688fdfdd",
+          "extraction": {
+            "method": "parliament_bill_xml",
+            "version": "1.0",
+            "title": "An Act to amend the Greenhouse Gas Pollution Pricing Act",
+            "short_title": "",
+            "publication_slot": "second-reading",
+            "stage": "report-house",
+            "stage_text": "Reprinted as amended by the Standing Committee on Agriculture and Agri-Food as a working copy for the use of the House of Commons at Report Stage and as reported to the House on November 23, 2022",
+            "chapter": null,
+            "source_sha256": "9446960d19c3b1728486354327908280cdeb4262942a9ede8f2e9b87688fdfdd",
+            "text_sha256": "4945cef35a9d829f16dd142938250f7e193fdbcc53e8c10de96de61016443d71",
+            "scope": "full_bill",
+            "included_sections": [
+              "Identification/LongTitle",
+              "Introduction/Summary",
+              "Introduction/Enacts",
+              "Body"
+            ],
+            "omitted_sections": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 7
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 7
+              },
+              {
+                "path": "/Bill/Identification[1]/BillSponsor[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 2
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              }
+            ],
+            "counts": {
+              "elements": 128,
+              "source_text_chars": 3732,
+              "comments_ignored": 0,
+              "segments": 47,
+              "sections": 2,
+              "definitions": 2,
+              "preambles": 0,
+              "schedules": 0,
+              "page_breaks": 0,
+              "canonical_text_chars": 3502
+            },
+            "limits": {
+              "max_bytes": 2000000,
+              "max_depth": 64,
+              "max_elements": 50000,
+              "max_text_chars": 100000,
+              "max_source_text_chars": 2000000
+            },
+            "text_convention": "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF.",
+            "limitations": [
+              "Only the documented observed English House bill XML vocabulary is supported.",
+              "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+              "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+              "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+              "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+              "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+            ]
+          }
+        },
+        "new": {
+          "document_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-234/third-reading",
+          "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_3/C-234_E.xml",
+          "recorded_retrieved_at_utc": "2026-12-02T16:51:43.437097+00:00",
+          "xml_sha256": "20d7d808d780e8c2d3fd0c4af0d14a23f3f8a9efa95f5f1e0c417520d41406fc",
+          "extraction": {
+            "method": "parliament_bill_xml",
+            "version": "1.0",
+            "title": "An Act to amend the Greenhouse Gas Pollution Pricing Act",
+            "short_title": "",
+            "publication_slot": "third-reading",
+            "stage": "third-reading-house",
+            "stage_text": null,
+            "chapter": null,
+            "source_sha256": "20d7d808d780e8c2d3fd0c4af0d14a23f3f8a9efa95f5f1e0c417520d41406fc",
+            "text_sha256": "4d75972987b77be9ebd1a472d69fa0847ab5b4517ad80129d72d32e1a2b35d3b",
+            "scope": "full_bill",
+            "included_sections": [
+              "Identification/LongTitle",
+              "Introduction/Summary",
+              "Introduction/Enacts",
+              "Body"
+            ],
+            "omitted_sections": [
+              {
+                "path": "/Bill/Identification[1]/BillNumber[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/Parliament[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 7
+              },
+              {
+                "path": "/Bill/Identification[1]/ShortTitle[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/RunningHead[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              },
+              {
+                "path": "/Bill/Identification[1]/BillHistory[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 6
+              },
+              {
+                "path": "/Bill/Identification[1]/BillRefNumber[1]",
+                "reason": "publication metadata, represented separately from substantive text",
+                "element_count": 1
+              }
+            ],
+            "counts": {
+              "elements": 124,
+              "source_text_chars": 3534,
+              "comments_ignored": 0,
+              "segments": 47,
+              "sections": 2,
+              "definitions": 2,
+              "preambles": 0,
+              "schedules": 0,
+              "page_breaks": 0,
+              "canonical_text_chars": 3503
+            },
+            "limits": {
+              "max_bytes": 2000000,
+              "max_depth": 64,
+              "max_elements": 50000,
+              "max_text_chars": 100000,
+              "max_source_text_chars": 2000000
+            },
+            "text_convention": "Logical XML text; inline adjacency preserved; block segments joined by two LF characters plus one final LF.",
+            "limitations": [
+              "Only the documented observed English House bill XML vocabulary is supported.",
+              "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+              "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+              "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+              "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+              "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+            ]
+          }
+        }
+      },
+      "limitations": [
+        "Offline reconstruction checks saved bytes, metadata and extraction consistency; it does not authenticate a publisher signature or the recorded retrieval time.",
+        "Publication stages describe these documents, not current law or commencement.",
+        "The extractor supports a bounded, documented XML vocabulary and rejects unsupported structures.",
+        "No semantic analysis, independent review or model accuracy measurement occurs during acquisition."
+      ]
+    }
+  }
+}

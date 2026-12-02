@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_change": {"pass": true, "reason": "The proposal changes a separate intimate-partner offence paragraph into an express inclusion within a violence-based offence description."},
+    "context_preserved": {"pass": true, "reason": "The quotations preserve both amendment instructions and the complete proposed offence descriptions; the finding acknowledges the missing underlying provisions."},
+    "summary_accurate": {"pass": true, "reason": "The neutral headline and description accurately compare the proposed wording without asserting a complete change in statutory coverage."},
+    "category_correct": {"pass": true, "reason": "The finding concerns the scope of the proposed offence description."},
+    "priority_defensible": {"pass": true, "reason": "Medium priority is defensible for a substantive change to an offence description whose full coverage requires further context."},
+    "neutral_tone": {"pass": true, "reason": "The finding uses neutral descriptions without attributing motives or predicting outcomes."},
+    "significance_grounded": {"pass": true, "reason": "The significance statement identifies the express violence context and appropriately limits conclusions because existing paragraph (c) and the surrounding subsection are absent."},
+    "scope_and_status": {"pass": true, "reason": "The finding compares proposals and makes no claim about current law or the complete statutory effect."},
+    "absence_supported": {"pass": true, "reason": "The paired rewording appropriately compares clause 1(2) in both versions and makes no broader absence claim."}
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

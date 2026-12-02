@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "tool_version": "0.3.0a1",
+  "pair_sha256": "b30f3d55b6d147b840dad64cc0638b5a5cae6c8c830919e0608f5e7b22db6f1f",
+  "report_sha256": "502f990ceffff94fb4fde4e82843d4953cbc5fbab8145470babd9f366abb470f",
+  "source_hashes": {
+    "old": "6689d9eb04a541c79153e3dca07fe0d5914b31205d210d8efbbcce3c98cee3f8",
+    "new": "c868b295d4d299208a67d06aec0052f622e7e9d1f5ab4e89eaca9e0864e7d54d"
+  },
+  "review_mode": "supplied_review",
+  "offset_convention": "Unicode code points; start inclusive, end exclusive",
+  "hash_convention": "SHA-256 of UTF-8 canonical JSON: sorted keys, compact separators, ensure_ascii=False"
+}

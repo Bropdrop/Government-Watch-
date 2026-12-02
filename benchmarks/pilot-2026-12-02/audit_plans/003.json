@@ -1,0 +1,44 @@
+{
+  "kind": "audit_call_plan_not_a_semantic_result",
+  "input_id": "003",
+  "pair_sha256": "52a913d3db7bf96b9e264dca70d81a87fce91a36d8ee70265ebf773c228b7093",
+  "execution_commit": "9be78c0f70b0f65a0a979370b1cd7b77578431d2",
+  "analyst_response_sha256": "283e1cfbcf576c4252b76249fb34b75f1e5b3200d6cbf157e6321d250e3b7e2c",
+  "scheduled": [
+    {
+      "index": 1,
+      "finding_id": "f1",
+      "finding_sha256": "f797a13bd89a41b7389175eafb769a2345e0dada7e6055f7159c4537afce8d92",
+      "input": "audit_inputs/003/001.json",
+      "response": "responses/auditor/003/001.json"
+    },
+    {
+      "index": 2,
+      "finding_id": "f2",
+      "finding_sha256": "8920227d363b63a6f4fe3c8e8967fbef1b3b5a3db4b5e6a30e6b48be50ba3643",
+      "input": "audit_inputs/003/002.json",
+      "response": "responses/auditor/003/002.json"
+    },
+    {
+      "index": 3,
+      "finding_id": "f3",
+      "finding_sha256": "13f000c3883f8f37148a510c0c72fcc1cb191bcaac9fe3a1074d4ed3a9ca5d27",
+      "input": "audit_inputs/003/003.json",
+      "response": "responses/auditor/003/003.json"
+    },
+    {
+      "index": 4,
+      "finding_id": "f4",
+      "finding_sha256": "b1736c7720482af0d986c303024e25b79d234bc06f816ca8d499204be14f608d",
+      "input": "audit_inputs/003/004.json",
+      "response": "responses/auditor/003/004.json"
+    }
+  ],
+  "deterministic_rejections": [],
+  "planning_errors": [],
+  "planning_callback_counts": {
+    "analyst": 1,
+    "auditor": 4
+  },
+  "semantic_auditor_calls_in_planning": 0
+}

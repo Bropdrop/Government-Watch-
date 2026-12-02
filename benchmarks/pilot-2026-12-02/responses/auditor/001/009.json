@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_change": {"pass": true, "reason": "The new scope adds debate and immediate voting requirements with no counterpart in the old scope."},
+    "context_preserved": {"pass": true, "reason": "The complete procedural passage and commencement context support the finding without omitting a relevant condition."},
+    "summary_accurate": {"pass": true, "reason": "The neutral headline and explanation accurately describe the added procedure."},
+    "category_correct": {"pass": true, "reason": "The procedure governs resolutions postponing commencement of specified provisions."},
+    "priority_defensible": {"pass": true, "reason": "Low priority is defensible for this procedural addition."},
+    "neutral_tone": {"pass": true, "reason": "The finding contains no unsupported motive, accusation, or predicted outcome."},
+    "significance_grounded": {"pass": true, "reason": "The stated implication directly reflects the transition from debate to voting specified in the text."},
+    "scope_and_status": {"pass": true, "reason": "The finding describes the proposal within the supplied comparison and makes no claim of current legal effect."},
+    "absence_supported": {"pass": true, "reason": "The complete old scope contains no equivalent procedure, and the null old evidence agrees with an addition."}
+  },
+  "verdict": "approve",
+  "suggested_fix": ""
+}

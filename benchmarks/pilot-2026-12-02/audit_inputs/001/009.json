@@ -1,0 +1,55 @@
+{
+  "pair": {
+    "schema_version": "1.0",
+    "comparison_id": "ca-44-1-c-234-en-first-reading-to-third-reading",
+    "jurisdiction": "CA-federal",
+    "comparison_type": "bill_versions",
+    "origin": "supplied",
+    "scope": {
+      "kind": "full_bill",
+      "description": "Supported official XML publication: title, substantive introduction and complete legislative body; duplicate table of provisions and publication metadata are documented separately in the extraction record."
+    },
+    "old": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-234",
+      "language": "en",
+      "version_label": "First Reading",
+      "published_at": "2022-02-07",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_1/C-234_E.xml",
+      "text": "An Act to amend the Greenhouse Gas Pollution Pricing Act\n\nSUMMARY\n\nThis enactment amends the Greenhouse Gas Pollution Pricing Act to expand the definition of eligible farming machinery and extend the exemption for qualifying farming fuel to marketable natural gas and propane.\n\nHer Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:\n\n2018, c. 12, s. 186\n\nGreenhouse Gas Pollution\nPricing Act\n\n1\n\n(1)\n\nThe definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):\n\n(b.1)\n\nproperty used for the purpose of providing heating or cooling to a building or similar structure, including those used for raising or housing livestock;\n\n(2)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine, including a grain dryer; or\n\n(3)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by adding “or” at the end of paragraph (e) and by repealing paragraph (f).\n\n(4)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel means a type of fuel that is gasoline, light fuel oil, marketable natural gas, propane or a prescribed type of fuel. (combustible agricole admissible)\n",
+      "completeness": "complete"
+    },
+    "new": {
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-234",
+      "language": "en",
+      "version_label": "Third Reading",
+      "published_at": "2023-03-29",
+      "source_url": "https://www.parl.ca/Content/Bills/441/Private/C-234/C-234_3/C-234_E.xml",
+      "text": "An Act to amend the Greenhouse Gas Pollution Pricing Act\n\nSUMMARY\n\nThis enactment amends the Greenhouse Gas Pollution Pricing Act to expand the definition of eligible farming machinery and extend the exemption for qualifying farming fuel to marketable natural gas and propane.\n\nHis Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:\n\n2018, c. 12, s. 186\n\nGreenhouse Gas Pollution\nPricing Act\n\n1\n\n(1)\n\nThe definition eligible farming machinery in section 3 of the Greenhouse Gas Pollution Pricing Act is amended by adding the following after paragraph (b):\n\n(b.1)\n\nproperty used for the purpose of providing heating or cooling to a building or similar structure used for raising or housing livestock or for growing crops;\n\n(1.1)\n\nParagraph (b.1) of the definition eligible farming machinery in section 3 of the Act is repealed.\n\n(2)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine, including a grain dryer; or\n\n(2.1)\n\nParagraph (c) of the definition eligible farming machinery in section 3 of the Act is replaced by the following:\n\n(c)\n\nan industrial machine or a stationary or portable engine; or\n\n(3)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by adding “or” at the end of paragraph (e) and by repealing paragraph (f).\n\n(3.1)\n\nThe definition eligible farming machinery in section 3 of the Act is amended by striking out “or” at the end of paragraph (e) and by adding the following after that paragraph:\n\n(f)\n\nproperty that is used for the purpose of providing heating or cooling to a building or similar structure; or\n\n(4)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel means a type of fuel that is gasoline, light fuel oil, marketable natural gas, propane or a prescribed type of fuel. (combustible agricole admissible)\n\n(5)\n\nThe definition qualifying farming fuel in section 3 of the Act is replaced by the following:\n\nqualifying farming fuel means a type of fuel that is gasoline, light fuel oil or a prescribed type of fuel. (combustible agricole admissible)\n\nComing into Force\n\nEighth anniversary or postponement\n\n2\n\n(1)\n\nSubsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).\n\nOrder in council\n\n(2)\n\nThe Governor in Council may, by order, establish the text of a resolution providing for the postponement and specifying the period of the postponement.\n\nRules\n\n(3)\n\nA motion for the adoption of the resolution may be debated in both Houses of Parliament. At the conclusion of the debate, the Speaker of the House of Parliament must immediately put to a vote every question that is necessary to determine whether or not the motion is concurred in.\n\nSubsequent postponements\n\n(4)\n\nThe postponement may be further extended in accordance with the procedure set out in this section, but the reference to “the day that is the 8th anniversary of the day on which this Act comes into force” in subsection (1) is to be read as “the day on which the most recent postponement under this section expires”.\n",
+      "completeness": "complete"
+    }
+  },
+  "finding": {
+    "finding_id": "f9",
+    "change_type": "addition",
+    "category": "commencement_and_transition",
+    "review_priority": "low",
+    "headline": "Adds debate and immediate voting rules for postponement motions",
+    "old_quote": null,
+    "new_quote": "A motion for the adoption of the resolution may be debated in both Houses of Parliament. At the conclusion of the debate, the Speaker of the House of Parliament must immediately put to a vote every question that is necessary to determine whether or not the motion is concurred in.",
+    "old_clause": null,
+    "new_clause": "Clause 2(3)",
+    "what_changed": "Adds a procedure permitting debate on the postponement motion in both Houses and requiring the relevant Speaker to put all necessary questions to an immediate vote when debate concludes.",
+    "why_it_may_matter": "The proposal would specify how debate on a postponement motion moves to a decision.",
+    "context_quotes": [
+      {
+        "side": "new",
+        "quote": "Subsections 1(1.1), (2.1), (3.1) and (5) come into force on the day that is the 8th anniversary of the day on which this Act comes into force, unless, before that day, their coming into force is postponed by a resolution — whose text is established under subsection (2) — passed by both Houses of Parliament in accordance with the rules set out in subsection (3).",
+        "role": "Identifies the resolution to which the debate and voting rules apply"
+      }
+    ]
+  }
+}
