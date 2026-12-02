@@ -8,9 +8,9 @@ Run without arguments for a summary; --write writes the two review artifacts.
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
-import sys
 from collections import Counter
 from pathlib import Path
 
@@ -43,7 +43,7 @@ def relative(path: Path) -> str:
     return str(path.relative_to(PROJECT))
 
 
-def build_review() -> dict:
+def build_review(bundle_root: Path = OUTPUT_ROOT) -> dict:
     inv_raw = INVENTORY.read_bytes()
     if sha(inv_raw) != INVENTORY_SHA256:
         raise ValueError("The sealed source-first inventory changed")
@@ -51,7 +51,7 @@ def build_review() -> dict:
     reads = [relative(INVENTORY)]
     cases = {}
     for case_id in CASE_IDS:
-        bundle = OUTPUT_ROOT / case_id / "1.1/bundle"
+        bundle = bundle_root / case_id / "1.1/bundle"
         pair_raw = (bundle / "pair.json").read_bytes()
         manifest_raw = (bundle / "manifest.json").read_bytes()
         pair = json.loads(pair_raw)
@@ -264,6 +264,7 @@ def build_review() -> dict:
     return {
         "schema_version": "assistant-source-retention-review/1.0",
         "review_scope": "Development-only, source-first procedural retention review of six profile 1.1 outputs; not legal or semantic analyst validation.",
+        "reviewed_bundle_root": relative(bundle_root),
         "status": "pass_with_scope_limits" if not all_issues else "defects_detected",
         "source_inventory": {"path": relative(INVENTORY), "sha256": INVENTORY_SHA256, "unchanged": sha(INVENTORY.read_bytes()) == INVENTORY_SHA256},
         "review_method": {
@@ -338,19 +339,50 @@ def markdown(review: dict) -> str:
     lines.extend(["", "The JSON review also records raw pair-file and bundle-manifest hashes. The manifest's pair digest uses compact, sorted-key UTF-8 JSON without a final LF, "
                   "so it is recorded separately from the raw pair-file hash.", "", "## Limits of the result", ""])
     lines.extend("- " + limit for limit in review["limits"])
+    lines.extend(["", "## Read-only comparison with a later development run", "",
+                  "The original review remains bound to `out/xml-profile-review-1-1`. The independent checker can examine the same six development snapshots under another bundle root "
+                  "and compare source, extraction and text hashes with this review without rewriting it:", "", "```bash",
+                  "python benchmarks/extraction-2026-12-02/retention_review/check_development_retention.py \\",
+                  "  --bundle-root <final-development-bundle-root> \\",
+                  "  --compare-baseline benchmarks/extraction-2026-12-02/retention_review/development-review.json", "```"])
     if review["issues"]:
         lines.extend(["", "## Defects", "", "```json", json.dumps(review["issues"], indent=2, ensure_ascii=False), "```"])
     return "\n".join(lines) + "\n"
 
 
 if __name__ == "__main__":
-    result = build_review()
-    print(json.dumps({"status": result["status"], "summary": result["summary"], "issues": result["issues"]}, indent=2))
-    if "--write" in sys.argv:
-        if result["issues"] and "--issues-reported-to-root" not in sys.argv:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--bundle-root", type=Path, default=OUTPUT_ROOT)
+    parser.add_argument("--compare-baseline", type=Path)
+    parser.add_argument("--write", action="store_true")
+    parser.add_argument("--issues-reported-to-root", action="store_true")
+    args = parser.parse_args()
+    bundle_root = args.bundle_root.resolve()
+    if args.write and (bundle_root != OUTPUT_ROOT or args.compare_baseline):
+        raise SystemExit("Original review writes are restricted to the exploratory bundle root without a baseline comparison")
+    result = build_review(bundle_root)
+    display = {"status": result["status"], "summary": result["summary"], "issues": result["issues"]}
+    baseline_mismatches = []
+    if args.compare_baseline:
+        baseline = json.loads(args.compare_baseline.read_bytes())
+        baseline_sources = {(r["case_id"], r["side"]): r for r in baseline["sources"]}
+        for source in result["sources"]:
+            old = baseline_sources.get((source["case_id"], source["side"]))
+            for artifact in ("source_xml", "extraction_json", "canonical_text_utf8"):
+                if old is None or source["hashes"][artifact] != old["hashes"][artifact]:
+                    baseline_mismatches.append({"case_id": source["case_id"], "side": source["side"], "artifact": artifact,
+                                                "baseline": old["hashes"][artifact] if old else None, "current": source["hashes"][artifact]})
+        if baseline["source_inventory"]["sha256"] != INVENTORY_SHA256:
+            baseline_mismatches.append({"artifact": "source_inventory", "baseline": baseline["source_inventory"]["sha256"], "current": INVENTORY_SHA256})
+        display["baseline_comparison"] = {"path": str(args.compare_baseline), "source_extraction_text_hashes_match": not baseline_mismatches, "mismatches": baseline_mismatches}
+    print(json.dumps(display, indent=2))
+    if args.write:
+        if result["issues"] and not args.issues_reported_to_root:
             raise SystemExit("Defects require reporting to root before writing review findings")
         json_path = REVIEW_DIR / "development-review.json"
         md_path = REVIEW_DIR / "development-review.md"
         json_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
         md_path.write_text(markdown(result))
         print(json.dumps({relative(p): sha(p.read_bytes()) for p in (json_path, md_path)}, indent=2))
+    if result["issues"] or baseline_mismatches:
+        raise SystemExit(1)

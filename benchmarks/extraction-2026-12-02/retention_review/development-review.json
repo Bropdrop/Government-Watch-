@@ -1,0 +1,738 @@
+{
+  "schema_version": "assistant-source-retention-review/1.0",
+  "review_scope": "Development-only, source-first procedural retention review of six profile 1.1 outputs; not legal or semantic analyst validation.",
+  "reviewed_bundle_root": "out/xml-profile-review-1-1",
+  "status": "pass_with_scope_limits",
+  "source_inventory": {
+    "path": "benchmarks/extraction-2026-12-02/retention_review/development-source-inventory.json",
+    "sha256": "b944cd95960ff83cfb002e4718279b65316343170fcabdbc43f6af934eaa8dea",
+    "unchanged": true
+  },
+  "review_method": {
+    "source_first": true,
+    "production_parser_read_or_called": false,
+    "tests_or_other_reviews_read": false,
+    "evaluation_sources_read": false,
+    "network_or_external_law_used": false,
+    "atomic_source_partition": [
+      "Label",
+      "LongTitle",
+      "MarginalNote",
+      "Text",
+      "TitleText"
+    ],
+    "comparison": "Exact decoded mixed-content wording, unique source-text-slot coverage, generated-marker parent stack against inventoried XML ancestry, source order, heading attributes, omission subtrees and codepoint offsets.",
+    "path_mapping": "Inventory root /Bill[1] maps to extraction root /Bill; remaining sibling indexes are unchanged.",
+    "pair_digest_convention": "SHA-256 of UTF-8 json.dumps(pair, sort_keys=True, ensure_ascii=False, separators=(',', ':')), without final LF; file bytes are hashed separately.",
+    "checker_path": "benchmarks/extraction-2026-12-02/retention_review/check_development_retention.py",
+    "checker_sha256": "5b1fe7bc66a6944afdd16d6d20e12ac3f6855924bb77240d5f6c37933a86a408",
+    "read_allowlist_used": [
+      "benchmarks/extraction-2026-12-02/development_sources/r01_c252/sources/new.xml",
+      "benchmarks/extraction-2026-12-02/development_sources/r01_c252/sources/old.xml",
+      "benchmarks/extraction-2026-12-02/development_sources/r02_c224/sources/new.xml",
+      "benchmarks/extraction-2026-12-02/development_sources/r02_c224/sources/old.xml",
+      "benchmarks/extraction-2026-12-02/development_sources/r03_c281/sources/new.xml",
+      "benchmarks/extraction-2026-12-02/development_sources/r03_c281/sources/old.xml",
+      "benchmarks/extraction-2026-12-02/retention_review/development-source-inventory.json",
+      "out/xml-profile-review-1-1/r01_c252/1.1/bundle/extraction/new.json",
+      "out/xml-profile-review-1-1/r01_c252/1.1/bundle/extraction/old.json",
+      "out/xml-profile-review-1-1/r01_c252/1.1/bundle/manifest.json",
+      "out/xml-profile-review-1-1/r01_c252/1.1/bundle/pair.json",
+      "out/xml-profile-review-1-1/r01_c252/1.1/bundle/text/new.txt",
+      "out/xml-profile-review-1-1/r01_c252/1.1/bundle/text/old.txt",
+      "out/xml-profile-review-1-1/r02_c224/1.1/bundle/extraction/new.json",
+      "out/xml-profile-review-1-1/r02_c224/1.1/bundle/extraction/old.json",
+      "out/xml-profile-review-1-1/r02_c224/1.1/bundle/manifest.json",
+      "out/xml-profile-review-1-1/r02_c224/1.1/bundle/pair.json",
+      "out/xml-profile-review-1-1/r02_c224/1.1/bundle/text/new.txt",
+      "out/xml-profile-review-1-1/r02_c224/1.1/bundle/text/old.txt",
+      "out/xml-profile-review-1-1/r03_c281/1.1/bundle/extraction/new.json",
+      "out/xml-profile-review-1-1/r03_c281/1.1/bundle/extraction/old.json",
+      "out/xml-profile-review-1-1/r03_c281/1.1/bundle/manifest.json",
+      "out/xml-profile-review-1-1/r03_c281/1.1/bundle/pair.json",
+      "out/xml-profile-review-1-1/r03_c281/1.1/bundle/text/new.txt",
+      "out/xml-profile-review-1-1/r03_c281/1.1/bundle/text/old.txt"
+    ]
+  },
+  "summary": {
+    "sources_reviewed": 6,
+    "sources_passing": 6,
+    "source_wording_segments_compared": 429,
+    "generated_structure_segments_compared": 1500,
+    "source_wording_characters_compared": 39403,
+    "concrete_defects_detected": 0
+  },
+  "source_specific_findings": [
+    "C-252 old retains its Definition container, children/enfants wording, four amendment containers, and both level-3 headings within their original amendments. New retains its two amendment containers and nested section/paragraph hierarchy.",
+    "C-224 old/new omit only the empty Text in the first preamble provision; the nonempty Preamble marginal note and following eight recitals plus enacting formula remain. Identification placeholders are covered by metadata omission records.",
+    "C-224 definition text, language terms, section labels, subsection hierarchy and six paragraph labels survive once in their original order.",
+    "C-281 preserves explicit Enacts, amendment containment under outer sections/subsections, five new subparagraphs and subsection (6) definition wording. Its definitions count is the number of Definition XML elements, not a legal count of defined concepts.",
+    "All eight old C-281 inline Ins spans remain in their surrounding exact source wording, without becoming duplicate independent source segments. Nested HistoricalNote and inline defined-term text likewise remain once.",
+    "All reserved XML context markers are typed structure, generated=true, reference existing source_xml_path values, and occupy separately attributable canonical ranges. No original source string in these six snapshots contains the reserved marker prefix."
+  ],
+  "limits": [
+    "The complete claim is supported for the declared title, substantive introduction and legislative body in these six development snapshots, with the listed metadata/empty-text omissions. It is not a claim of verbatim full XML or page-layout reproduction.",
+    "The rendered block tree is preserved; inline formatting/annotation element identities and source attributes other than Heading.level are not separately encoded in canonical markers. Their text is preserved exactly and the original XML remains the source of those annotations.",
+    "These are development observations only, not held-out evaluation evidence, semantic/legal ground truth, legal advice, or a model-accuracy measurement.",
+    "The six snapshots contain no schedule, table, deletion, image or formula structures requiring unsupported-shape rejection; fail-closed behavior for such inputs and reserved-prefix collision handling were not tested in this review.",
+    "The review verifies recorded bytes and output consistency, not publisher authenticity, recorded retrieval times, current consolidated law, or commencement.",
+    "Only the supplied review bundles were inspected. A later execution is equivalent only if source, extraction and text hashes match; a different manifest creation timestamp alone need not change those artifacts."
+  ],
+  "sources": [
+    {
+      "case_id": "r01_c252",
+      "side": "old",
+      "status": "pass",
+      "hashes": {
+        "source_xml": "6bb12992cbbf517ca622c9efa4e1bdcbba90d595e2bf94263ff04c813c6396f1",
+        "extraction_json": "eb964f0e1ff9edaafcf4092d2a86d372a4474a85eb789f2599730012956b7442",
+        "canonical_text_utf8": "ef0dfa410e0ce16dbd8e349211559b4d84e4e656afdabc4af1f8d4d79568f7e2",
+        "pair_json_file": "f7c37031e4f5875eb539c94b3cc1197239e24eb133b535cef34bf9188f6d91d7",
+        "pair_canonical_json": "7c0f57ebc606898d863f770e3eb607d921148fb4856b66acc259fb8d5b8b2d61",
+        "bundle_manifest_file": "9c0166b3d06c034de5f9506b0b10c94c3cc859b3e74f9d388ba021051f3687b2"
+      },
+      "paths": {
+        "source_xml": "benchmarks/extraction-2026-12-02/development_sources/r01_c252/sources/old.xml",
+        "extraction_json": "out/xml-profile-review-1-1/r01_c252/1.1/bundle/extraction/old.json",
+        "canonical_text": "out/xml-profile-review-1-1/r01_c252/1.1/bundle/text/old.txt"
+      },
+      "metrics": {
+        "source_elements": 136,
+        "source_wording_segments": 58,
+        "generated_structure_segments": 219,
+        "rendered_blocks": 107,
+        "headings_with_levels": 5,
+        "source_wording_characters": 6905,
+        "omitted_metadata_characters": 163,
+        "excluded_indentation_characters": 0,
+        "canonical_characters": 15833,
+        "omission_records": 7
+      },
+      "checks_performed": {
+        "canonical_offsets": 833,
+        "generated_attribution": 1269,
+        "hierarchy_and_heading_levels": 281,
+        "inventory_and_hashes": 9,
+        "omissions_and_empty_placeholders": 29,
+        "reported_counts": 2,
+        "scope_and_claims": 9,
+        "source_block_roles": 58,
+        "source_wording_and_order": 117,
+        "unique_source_text_coverage": 88
+      },
+      "omission_records": [
+        {
+          "path": "/Bill/Identification[1]/BillNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/Parliament[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 7,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/ShortTitle[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": true
+        },
+        {
+          "path": "/Bill/Identification[1]/RunningHead[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillHistory[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 6,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillSponsor[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 2,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillRefNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        }
+      ],
+      "heading_levels": [
+        {
+          "path": "/Bill/Body[1]/Heading[1]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[2]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Section[3]/AmendedText[1]/Heading[1]",
+          "source_level": "3"
+        },
+        {
+          "path": "/Bill/Body[1]/Section[4]/AmendedText[1]/Heading[1]",
+          "source_level": "3"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[3]",
+          "source_level": "1"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "case_id": "r01_c252",
+      "side": "new",
+      "status": "pass",
+      "hashes": {
+        "source_xml": "4aec7b4d1f729afaceef26b8092d0e1fd2a885eae91b20814c1d12d07781e3a7",
+        "extraction_json": "a44009e756f742f5987a65ffbcf658de6e69d876dea561ecf46a15b755ed41b8",
+        "canonical_text_utf8": "30b6c49d62bea5ae6f6290f90168bd3ceda0b9aca5fb8686601d25bba4322d7a",
+        "pair_json_file": "f7c37031e4f5875eb539c94b3cc1197239e24eb133b535cef34bf9188f6d91d7",
+        "pair_canonical_json": "7c0f57ebc606898d863f770e3eb607d921148fb4856b66acc259fb8d5b8b2d61",
+        "bundle_manifest_file": "9c0166b3d06c034de5f9506b0b10c94c3cc859b3e74f9d388ba021051f3687b2"
+      },
+      "paths": {
+        "source_xml": "benchmarks/extraction-2026-12-02/development_sources/r01_c252/sources/new.xml",
+        "extraction_json": "out/xml-profile-review-1-1/r01_c252/1.1/bundle/extraction/new.json",
+        "canonical_text": "out/xml-profile-review-1-1/r01_c252/1.1/bundle/text/new.txt"
+      },
+      "metrics": {
+        "source_elements": 121,
+        "source_wording_segments": 55,
+        "generated_structure_segments": 199,
+        "rendered_blocks": 98,
+        "headings_with_levels": 3,
+        "source_wording_characters": 6629,
+        "omitted_metadata_characters": 175,
+        "excluded_indentation_characters": 0,
+        "canonical_characters": 14719,
+        "omission_records": 6
+      },
+      "checks_performed": {
+        "canonical_offsets": 764,
+        "generated_attribution": 1160,
+        "hierarchy_and_heading_levels": 258,
+        "inventory_and_hashes": 9,
+        "omissions_and_empty_placeholders": 25,
+        "reported_counts": 2,
+        "scope_and_claims": 9,
+        "source_block_roles": 55,
+        "source_wording_and_order": 111,
+        "unique_source_text_coverage": 77
+      },
+      "omission_records": [
+        {
+          "path": "/Bill/Identification[1]/BillNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/Parliament[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 7,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/ShortTitle[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": true
+        },
+        {
+          "path": "/Bill/Identification[1]/RunningHead[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillHistory[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 6,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillRefNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        }
+      ],
+      "heading_levels": [
+        {
+          "path": "/Bill/Body[1]/Heading[1]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[2]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[3]",
+          "source_level": "1"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "case_id": "r02_c224",
+      "side": "old",
+      "status": "pass",
+      "hashes": {
+        "source_xml": "7524d0e42af9c3da7319e7419469b8192716dcaa6ceb3974b8f2bc1cb20dec0b",
+        "extraction_json": "310723a3f0b5d7a4c4c00108fba8754b75a0ab30feed437cfb858527d93ef045",
+        "canonical_text_utf8": "ffd606c34dda692d481c0dec8f4aac0afb1b15d5ffe46572d500849cb0d722a8",
+        "pair_json_file": "892e36b123b1adde63241ee154a1b0f850a1a0a0abfff22aebe67ba1870afc3b",
+        "pair_canonical_json": "994e744d1d6655d81fff3db1cbcda399583d29d177e578b1be78d8b4beb14d86",
+        "bundle_manifest_file": "a931047df7f3b4ae095da784076c17d69337216873f9c9691db4ed01439f94ca"
+      },
+      "paths": {
+        "source_xml": "benchmarks/extraction-2026-12-02/development_sources/r02_c224/sources/old.xml",
+        "extraction_json": "out/xml-profile-review-1-1/r02_c224/1.1/bundle/extraction/old.json",
+        "canonical_text": "out/xml-profile-review-1-1/r02_c224/1.1/bundle/text/old.txt"
+      },
+      "metrics": {
+        "source_elements": 138,
+        "source_wording_segments": 66,
+        "generated_structure_segments": 225,
+        "rendered_blocks": 110,
+        "headings_with_levels": 5,
+        "source_wording_characters": 4869,
+        "omitted_metadata_characters": 169,
+        "excluded_indentation_characters": 0,
+        "canonical_characters": 14043,
+        "omission_records": 8
+      },
+      "checks_performed": {
+        "canonical_offsets": 875,
+        "generated_attribution": 1323,
+        "hierarchy_and_heading_levels": 295,
+        "inventory_and_hashes": 9,
+        "omissions_and_empty_placeholders": 34,
+        "reported_counts": 2,
+        "scope_and_claims": 9,
+        "source_block_roles": 66,
+        "source_wording_and_order": 133,
+        "unique_source_text_coverage": 94
+      },
+      "omission_records": [
+        {
+          "path": "/Bill/Identification[1]/BillNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/Parliament[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 7,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/ShortTitle[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/RunningHead[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillHistory[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 6,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillSponsor[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 2,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillRefNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+          "reason": "empty heading-only preamble Text marker; its marginal heading and following substantive provisions are retained",
+          "element_count": 1,
+          "observed_subtree_empty": true
+        }
+      ],
+      "heading_levels": [
+        {
+          "path": "/Bill/Body[1]/Heading[1]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[2]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[3]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[4]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[5]",
+          "source_level": "1"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "case_id": "r02_c224",
+      "side": "new",
+      "status": "pass",
+      "hashes": {
+        "source_xml": "d0c2372fea49a50d7c7e5b188285596d121ec9611c4279f107b4287cd4350277",
+        "extraction_json": "228bff25a2d545ef677e12cf707f5866e91bce7b228445d8b40bea14738757f6",
+        "canonical_text_utf8": "3158c2e43b74058ebb8cb49fb5f5502685ff328c0816c836a0b221604a10f258",
+        "pair_json_file": "892e36b123b1adde63241ee154a1b0f850a1a0a0abfff22aebe67ba1870afc3b",
+        "pair_canonical_json": "994e744d1d6655d81fff3db1cbcda399583d29d177e578b1be78d8b4beb14d86",
+        "bundle_manifest_file": "a931047df7f3b4ae095da784076c17d69337216873f9c9691db4ed01439f94ca"
+      },
+      "paths": {
+        "source_xml": "benchmarks/extraction-2026-12-02/development_sources/r02_c224/sources/new.xml",
+        "extraction_json": "out/xml-profile-review-1-1/r02_c224/1.1/bundle/extraction/new.json",
+        "canonical_text": "out/xml-profile-review-1-1/r02_c224/1.1/bundle/text/new.txt"
+      },
+      "metrics": {
+        "source_elements": 141,
+        "source_wording_segments": 66,
+        "generated_structure_segments": 225,
+        "rendered_blocks": 110,
+        "headings_with_levels": 5,
+        "source_wording_characters": 4981,
+        "omitted_metadata_characters": 186,
+        "excluded_indentation_characters": 0,
+        "canonical_characters": 14155,
+        "omission_records": 8
+      },
+      "checks_performed": {
+        "canonical_offsets": 875,
+        "generated_attribution": 1323,
+        "hierarchy_and_heading_levels": 295,
+        "inventory_and_hashes": 9,
+        "omissions_and_empty_placeholders": 34,
+        "reported_counts": 2,
+        "scope_and_claims": 9,
+        "source_block_roles": 66,
+        "source_wording_and_order": 133,
+        "unique_source_text_coverage": 95
+      },
+      "omission_records": [
+        {
+          "path": "/Bill/Identification[1]/BillNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/Parliament[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 7,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/ShortTitle[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/RunningHead[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillHistory[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 6,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/Chapter[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 5,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillRefNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Introduction[1]/Preamble[1]/Provision[1]/Text[1]",
+          "reason": "empty heading-only preamble Text marker; its marginal heading and following substantive provisions are retained",
+          "element_count": 1,
+          "observed_subtree_empty": true
+        }
+      ],
+      "heading_levels": [
+        {
+          "path": "/Bill/Body[1]/Heading[1]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[2]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[3]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[4]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[5]",
+          "source_level": "1"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "case_id": "r03_c281",
+      "side": "old",
+      "status": "pass",
+      "hashes": {
+        "source_xml": "b74052546f1589adb338eabc3a791de920c7de13f3fe397c3a6c1c4d106b3a1b",
+        "extraction_json": "0ee7da36cfd6819ec03ed39d4b666b913444851513bc65c8a47860ce377bdb6a",
+        "canonical_text_utf8": "8390521d4458d41589052e9a730e95f906ecf2e65d8eef88b7c9f898197aed6b",
+        "pair_json_file": "93fcf78061045153bc1d3d29cfe070ef97739947a4a599c555d0db168e2281aa",
+        "pair_canonical_json": "e1f4118c1257d0c7df109e0752d24b6dd713c13d805a1fb7d776ef6e05d4a28f",
+        "bundle_manifest_file": "df427fbe6188212f940a01316d66547f6c456f5b311385de2e0da189fdb91611"
+      },
+      "paths": {
+        "source_xml": "benchmarks/extraction-2026-12-02/development_sources/r03_c281/sources/old.xml",
+        "extraction_json": "out/xml-profile-review-1-1/r03_c281/1.1/bundle/extraction/old.json",
+        "canonical_text": "out/xml-profile-review-1-1/r03_c281/1.1/bundle/text/old.txt"
+      },
+      "metrics": {
+        "source_elements": 190,
+        "source_wording_segments": 83,
+        "generated_structure_segments": 290,
+        "rendered_blocks": 142,
+        "headings_with_levels": 6,
+        "source_wording_characters": 7122,
+        "omitted_metadata_characters": 195,
+        "excluded_indentation_characters": 0,
+        "canonical_characters": 18973,
+        "omission_records": 7
+      },
+      "checks_performed": {
+        "canonical_offsets": 1121,
+        "generated_attribution": 1699,
+        "hierarchy_and_heading_levels": 377,
+        "inventory_and_hashes": 9,
+        "omissions_and_empty_placeholders": 29,
+        "reported_counts": 2,
+        "scope_and_claims": 9,
+        "source_block_roles": 83,
+        "source_wording_and_order": 167,
+        "unique_source_text_coverage": 147
+      },
+      "omission_records": [
+        {
+          "path": "/Bill/Identification[1]/BillNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/Parliament[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 7,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/ShortTitle[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/RunningHead[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillHistory[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 6,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillSponsor[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 2,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillRefNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        }
+      ],
+      "heading_levels": [
+        {
+          "path": "/Bill/Body[1]/Heading[1]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[2]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[3]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[4]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[5]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[6]",
+          "source_level": "1"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "case_id": "r03_c281",
+      "side": "new",
+      "status": "pass",
+      "hashes": {
+        "source_xml": "53bacc9f7eb79c40a39c166a9f93679bf280a579e80d8d2fcd5ab1718eb122f8",
+        "extraction_json": "83591bc945f6004a81419e59a7b545ecb2c9eb5c02a4d81c652867dc410d329e",
+        "canonical_text_utf8": "c7ae358abc986e7aac516a2744108951b0af94cb5251bcd1fb81c04c69288b86",
+        "pair_json_file": "93fcf78061045153bc1d3d29cfe070ef97739947a4a599c555d0db168e2281aa",
+        "pair_canonical_json": "e1f4118c1257d0c7df109e0752d24b6dd713c13d805a1fb7d776ef6e05d4a28f",
+        "bundle_manifest_file": "df427fbe6188212f940a01316d66547f6c456f5b311385de2e0da189fdb91611"
+      },
+      "paths": {
+        "source_xml": "benchmarks/extraction-2026-12-02/development_sources/r03_c281/sources/new.xml",
+        "extraction_json": "out/xml-profile-review-1-1/r03_c281/1.1/bundle/extraction/new.json",
+        "canonical_text": "out/xml-profile-review-1-1/r03_c281/1.1/bundle/text/new.txt"
+      },
+      "metrics": {
+        "source_elements": 207,
+        "source_wording_segments": 101,
+        "generated_structure_segments": 342,
+        "rendered_blocks": 168,
+        "headings_with_levels": 6,
+        "source_wording_characters": 8897,
+        "omitted_metadata_characters": 203,
+        "excluded_indentation_characters": 0,
+        "canonical_characters": 22870,
+        "omission_records": 6
+      },
+      "checks_performed": {
+        "canonical_offsets": 1331,
+        "generated_attribution": 2013,
+        "hierarchy_and_heading_levels": 447,
+        "inventory_and_hashes": 9,
+        "omissions_and_empty_placeholders": 25,
+        "reported_counts": 2,
+        "scope_and_claims": 9,
+        "source_block_roles": 101,
+        "source_wording_and_order": 203,
+        "unique_source_text_coverage": 149
+      },
+      "omission_records": [
+        {
+          "path": "/Bill/Identification[1]/BillNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/Parliament[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 7,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/ShortTitle[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/RunningHead[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillHistory[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 6,
+          "observed_subtree_empty": false
+        },
+        {
+          "path": "/Bill/Identification[1]/BillRefNumber[1]",
+          "reason": "publication metadata, represented separately from substantive text",
+          "element_count": 1,
+          "observed_subtree_empty": false
+        }
+      ],
+      "heading_levels": [
+        {
+          "path": "/Bill/Body[1]/Heading[1]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[2]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[3]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[4]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[5]",
+          "source_level": "1"
+        },
+        {
+          "path": "/Bill/Body[1]/Heading[6]",
+          "source_level": "1"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "issues": []
+}
