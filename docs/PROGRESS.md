@@ -180,6 +180,16 @@ Next: commit the protected runtime and execution freeze before retrieving the
 six fixed evaluation pairs. No selected evaluation source has been retrieved
 at this pre-freeze qualification checkpoint.
 
+#### Committed runtime and execution record
+
+The protected runtime and runners are committed at
+`6c6a3ebb91905bcb731117953cfff2d5b6a03a68`. The new
+[execution record](../benchmarks/extraction-1.3-2026-12-02/execution.json)
+binds their actual source bytes, the committed selection and the pre-freeze
+retention/security records. The freeze must be committed and checked before
+any selected evaluation request. Future evaluation sources and their source-first
+review will be retained separately; this checkpoint has no new-source result.
+
 ### Preserved milestone 5 checkpoint
 
 Working branch: `feat/xml-coverage-profile-1-2`. The protected runtime is frozen
