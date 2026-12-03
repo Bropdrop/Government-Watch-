@@ -99,6 +99,30 @@ verifies them and current code reconstructs all five prior 1.1 bundles.
 
 ## Current checkpoint
 
+### Milestone 6 in progress: extraction profile 1.3
+
+The continuation starts from verified `main`
+`e9c19efec10aff0d03888ab35b5dc976cc0ee1f6` (PR #5 merged). The prior submitted
+head passed 268 tests on Python 3.11–3.13. Working branch:
+`feat/xml-coverage-profile-1-3`.
+
+The [new protocol](../benchmarks/extraction-1.3-2026-12-02/PROTOCOL.md) and
+[selection](../benchmarks/extraction-1.3-2026-12-02/selection.json) fix three
+development failures (C-241, C-291, C-320) and six new first-to-third pairs
+(C-219, C-223, C-242, C-277, C-282, C-323) before their retrieval or inspection.
+The development task covers marginal-note placement, defined-term insertion
+annotations, external-reference values and nested amendment scope. C-318
+availability is investigated separately. All previous sources and scores remain
+unchanged; both earlier fresh evaluations stay at 2/6.
+
+Current gates: development implementation, separate source-first retention and
+focused security review, committed runtime/freeze, fresh retrieval/evaluation,
+fresh source-first review, reproducible replay and exact-head CI before merge.
+No model API spending or deployment. No new evaluation source has been fetched
+at this selection checkpoint.
+
+### Preserved milestone 5 checkpoint
+
 Working branch: `feat/xml-coverage-profile-1-2`. The protected runtime is frozen
 at `27dde1823af4dbe19b1db9d71167f09e444674ca`; freeze commit
 `9afcb41f8cf1789aa986c55b88052c159f239845` precedes retrieval. All development and
