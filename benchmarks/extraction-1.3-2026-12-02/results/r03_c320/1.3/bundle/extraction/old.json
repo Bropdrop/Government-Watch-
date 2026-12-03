@@ -1,0 +1,2499 @@
+{
+  "extraction": {
+    "method": "parliament_bill_xml",
+    "version": "1.3",
+    "title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+    "short_title": "",
+    "publication_slot": "first-reading",
+    "stage": "first-reading-house",
+    "stage_text": null,
+    "chapter": null,
+    "source_sha256": "e42aabec6c708ae2b4806547a9f677b1d1b95341a16b1f583722cd91193661df",
+    "text_sha256": "3d3780c118b18bdddf5108c82b9a0ddac797f1c13843de1ba05b790d6d587175",
+    "scope": "full_bill",
+    "included_sections": [
+      "Identification/LongTitle",
+      "Introduction/Summary",
+      "Introduction/Enacts",
+      "Body"
+    ],
+    "omitted_sections": [
+      {
+        "path": "/Bill/Identification[1]/BillNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/Parliament[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 7
+      },
+      {
+        "path": "/Bill/Identification[1]/ShortTitle[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/RunningHead[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      },
+      {
+        "path": "/Bill/Identification[1]/BillHistory[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 6
+      },
+      {
+        "path": "/Bill/Identification[1]/BillSponsor[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 2
+      },
+      {
+        "path": "/Bill/Identification[1]/BillRefNumber[1]",
+        "reason": "publication metadata, represented separately from substantive text",
+        "element_count": 1
+      }
+    ],
+    "counts": {
+      "elements": 122,
+      "source_text_chars": 3440,
+      "comments_ignored": 0,
+      "segments": 237,
+      "sections": 3,
+      "definitions": 0,
+      "preambles": 0,
+      "schedules": 0,
+      "page_breaks": 0,
+      "canonical_text_chars": 11971,
+      "empty_preamble_markers": 0,
+      "generated_structure_segments": 194,
+      "clauses": 0,
+      "continued_definitions": 0,
+      "inline_annotations": 19,
+      "block_attribute_annotations": 5
+    },
+    "limits": {
+      "max_bytes": 2000000,
+      "max_depth": 64,
+      "max_elements": 50000,
+      "max_text_chars": 100000,
+      "max_source_text_chars": 2000000
+    },
+    "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF. ContinuedDefinition relation markers bind the observed continuation to its immediately preceding Definition; target XML paths are recorded separately from visible wording. Inline annotations follow each unchanged source block and retain element roles, block-local ordinals/parent ordinals, half-open decoded-code-point spans and supported attributes; ordinal 0 denotes the source block. Rendered block attributes are separately generated context. Annotation spans are relative to the source block, not canonical document offsets, and markers do not classify legal effect.",
+    "limitations": [
+      "Only the documented observed English House bill XML vocabulary is supported.",
+      "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+      "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+      "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+      "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+      "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+    ]
+  },
+  "segments": [
+    {
+      "path": "/Bill/@structure[begin]",
+      "kind": "structure",
+      "start": 0,
+      "end": 36,
+      "text": "[[Government Watch XML: begin Bill]]",
+      "generated": true,
+      "source_xml_path": "/Bill",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 38,
+      "end": 84,
+      "text": "[[Government Watch XML: begin Identification]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 86,
+      "end": 127,
+      "text": "[[Government Watch XML: begin LongTitle]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]/LongTitle[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]",
+      "kind": "long_title",
+      "start": 129,
+      "end": 227,
+      "text": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)"
+    },
+    {
+      "path": "/Bill/Identification[1]/LongTitle[1]/@structure[end]",
+      "kind": "structure",
+      "start": 229,
+      "end": 268,
+      "text": "[[Government Watch XML: end LongTitle]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]/LongTitle[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Identification[1]/@structure[end]",
+      "kind": "structure",
+      "start": 270,
+      "end": 314,
+      "text": "[[Government Watch XML: end Identification]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Identification[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 316,
+      "end": 360,
+      "text": "[[Government Watch XML: begin Introduction]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 362,
+      "end": 401,
+      "text": "[[Government Watch XML: begin Summary]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 403,
+      "end": 444,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 446,
+      "end": 453,
+      "text": "SUMMARY"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 455,
+      "end": 494,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 496,
+      "end": 537,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 539,
+      "end": 575,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 577,
+      "end": 903,
+      "text": "This enactment amends the Corrections and Conditional Release Act to provide that information that is disclosed to the victim of an offence regarding eligibility dates and review dates applicable to the offender in respect of temporary absences, releases or parole must include an explanation of how the dates were determined."
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/XRefExternal[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 905,
+      "end": 992,
+      "text": "[[Government Watch XML: inline 1 XRefExternal parent=0 chars=26:65 reference-type=act]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/XRefExternal[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "inline_tag": "XRefExternal",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 26,
+      "source_end": 65,
+      "annotation_attributes": {
+        "reference-type": "act"
+      }
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/Keep[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 994,
+      "end": 1056,
+      "text": "[[Government Watch XML: inline 2 Keep parent=0 chars=258:264]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/Keep[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "inline_tag": "Keep",
+      "inline_ordinal": 2,
+      "inline_parent_ordinal": 0,
+      "source_start": 258,
+      "source_end": 264,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1058,
+      "end": 1092,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/Provision[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1094,
+      "end": 1133,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]/Provision[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Summary[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1135,
+      "end": 1172,
+      "text": "[[Government Watch XML: end Summary]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Summary[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1174,
+      "end": 1212,
+      "text": "[[Government Watch XML: begin Enacts]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Enacts[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1214,
+      "end": 1255,
+      "text": "[[Government Watch XML: begin Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1257,
+      "end": 1293,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]",
+      "kind": "text",
+      "start": 1295,
+      "end": 1407,
+      "text": "His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]/Keep[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 1409,
+      "end": 1469,
+      "text": "[[Government Watch XML: inline 1 Keep parent=0 chars=48:54]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]/Keep[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]",
+      "inline_tag": "Keep",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 48,
+      "source_end": 54,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]/Keep[2]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 1471,
+      "end": 1532,
+      "text": "[[Government Watch XML: inline 2 Keep parent=0 chars=94:100]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]/Keep[2]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]",
+      "inline_tag": "Keep",
+      "inline_ordinal": 2,
+      "inline_parent_ordinal": 0,
+      "source_start": 94,
+      "source_end": 100,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1534,
+      "end": 1568,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1570,
+      "end": 1609,
+      "text": "[[Government Watch XML: end Provision]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Enacts[1]/Provision[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/Enacts[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1611,
+      "end": 1647,
+      "text": "[[Government Watch XML: end Enacts]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]/Enacts[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Introduction[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1649,
+      "end": 1691,
+      "text": "[[Government Watch XML: end Introduction]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Introduction[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1693,
+      "end": 1729,
+      "text": "[[Government Watch XML: begin Body]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1731,
+      "end": 1770,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 1772,
+      "end": 1813,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[block_attributes]",
+      "kind": "structure",
+      "start": 1815,
+      "end": 1867,
+      "text": "[[Government Watch XML: attributes Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "block_attributes",
+      "annotation_attributes": {
+        "level": "1"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 1869,
+      "end": 1913,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 1915,
+      "end": 1926,
+      "text": "1992, c. 20"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]/HistoricalNote[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 1928,
+      "end": 1997,
+      "text": "[[Government Watch XML: inline 1 HistoricalNote parent=0 chars=0:11]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]/HistoricalNote[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]",
+      "inline_tag": "HistoricalNote",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 0,
+      "source_end": 11,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 1999,
+      "end": 2041,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2043,
+      "end": 2084,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "kind": "heading",
+      "start": 2086,
+      "end": 2125,
+      "text": "Corrections and Conditional Release Act"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2127,
+      "end": 2166,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2168,
+      "end": 2205,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2207,
+      "end": 2246,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[block_attributes]",
+      "kind": "structure",
+      "start": 2248,
+      "end": 2306,
+      "text": "[[Government Watch XML: attributes Section type=amending]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "block_attributes",
+      "annotation_attributes": {
+        "type": "amending"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2308,
+      "end": 2345,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "kind": "label",
+      "start": 2347,
+      "end": 2348,
+      "text": "1"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2350,
+      "end": 2385,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2387,
+      "end": 2429,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2431,
+      "end": 2468,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 2470,
+      "end": 2473,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2475,
+      "end": 2510,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2512,
+      "end": 2548,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 2550,
+      "end": 2652,
+      "text": "Subparagraph 26(1)(a)(iv) of the Corrections and Conditional Release Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]/XRefExternal[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 2654,
+      "end": 2741,
+      "text": "[[Government Watch XML: inline 1 XRefExternal parent=0 chars=33:72 reference-type=act]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]/XRefExternal[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]",
+      "inline_tag": "XRefExternal",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 33,
+      "source_end": 72,
+      "annotation_attributes": {
+        "reference-type": "act"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2743,
+      "end": 2777,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2779,
+      "end": 2822,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2824,
+      "end": 2868,
+      "text": "[[Government Watch XML: begin SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2870,
+      "end": 2914,
+      "text": "[[Government Watch XML: begin Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2916,
+      "end": 2953,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "kind": "label",
+      "start": 2955,
+      "end": 2959,
+      "text": "(iv)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 2961,
+      "end": 2996,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 2998,
+      "end": 3034,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "kind": "text",
+      "start": 3036,
+      "end": 3216,
+      "text": "eligibility dates and review dates applicable to the offender under this Act in respect of temporary absences or parole, and an explanation of how those dates have been determined;"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 3218,
+      "end": 3279,
+      "text": "[[Government Watch XML: inline 1 Ins parent=0 chars=121:179]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "Ins",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 121,
+      "source_end": 179,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3281,
+      "end": 3315,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3317,
+      "end": 3359,
+      "text": "[[Government Watch XML: end Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3361,
+      "end": 3403,
+      "text": "[[Government Watch XML: end SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3405,
+      "end": 3446,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3448,
+      "end": 3488,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 3490,
+      "end": 3532,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3534,
+      "end": 3571,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 3573,
+      "end": 3576,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3578,
+      "end": 3613,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3615,
+      "end": 3651,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 3653,
+      "end": 3719,
+      "text": "Subparagraph 26(1)(c)(i) of the Act is replaced by the following: "
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3721,
+      "end": 3755,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3757,
+      "end": 3800,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3802,
+      "end": 3846,
+      "text": "[[Government Watch XML: begin SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3848,
+      "end": 3892,
+      "text": "[[Government Watch XML: begin Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3894,
+      "end": 3931,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "kind": "label",
+      "start": 3933,
+      "end": 3936,
+      "text": "(i)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 3938,
+      "end": 3973,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 3975,
+      "end": 4011,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "kind": "text",
+      "start": 4013,
+      "end": 4193,
+      "text": "the date, if any, on which the offender is to be released on temporary absence, work release, par­ole or statutory release, and an explanation of how that date has been determined,"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Keep[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 4195,
+      "end": 4255,
+      "text": "[[Government Watch XML: inline 1 Keep parent=0 chars=94:98]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Keep[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "Keep",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 94,
+      "source_end": 98,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 4257,
+      "end": 4318,
+      "text": "[[Government Watch XML: inline 2 Ins parent=0 chars=124:179]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "Ins",
+      "inline_ordinal": 2,
+      "inline_parent_ordinal": 0,
+      "source_start": 124,
+      "source_end": 179,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4320,
+      "end": 4354,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4356,
+      "end": 4398,
+      "text": "[[Government Watch XML: end Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4400,
+      "end": 4442,
+      "text": "[[Government Watch XML: end SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4444,
+      "end": 4485,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 4487,
+      "end": 4527,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4529,
+      "end": 4566,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 4568,
+      "end": 4607,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[block_attributes]",
+      "kind": "structure",
+      "start": 4609,
+      "end": 4667,
+      "text": "[[Government Watch XML: attributes Section type=amending]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "block_attributes",
+      "annotation_attributes": {
+        "type": "amending"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4669,
+      "end": 4706,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "kind": "label",
+      "start": 4708,
+      "end": 4709,
+      "text": "2"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4711,
+      "end": 4746,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4748,
+      "end": 4790,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4792,
+      "end": 4829,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 4831,
+      "end": 4834,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4836,
+      "end": 4871,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 4873,
+      "end": 4909,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 4911,
+      "end": 4978,
+      "text": "Subparagraph 142(1)(a)(iv) of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 4980,
+      "end": 5014,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5016,
+      "end": 5059,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5061,
+      "end": 5105,
+      "text": "[[Government Watch XML: begin SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5107,
+      "end": 5151,
+      "text": "[[Government Watch XML: begin Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5153,
+      "end": 5190,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "kind": "label",
+      "start": 5192,
+      "end": 5196,
+      "text": "(iv)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5198,
+      "end": 5233,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5235,
+      "end": 5271,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "kind": "text",
+      "start": 5273,
+      "end": 5469,
+      "text": "eligibility dates and review dates applicable to the offender under this Part in respect of unescorted temporary absences or parole, and an explanation of how those dates have been determined; and"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 5471,
+      "end": 5532,
+      "text": "[[Government Watch XML: inline 1 Ins parent=0 chars=133:191]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "Ins",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 133,
+      "source_end": 191,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5534,
+      "end": 5568,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5570,
+      "end": 5612,
+      "text": "[[Government Watch XML: end Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5614,
+      "end": 5656,
+      "text": "[[Government Watch XML: end SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5658,
+      "end": 5699,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5701,
+      "end": 5741,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 5743,
+      "end": 5785,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5787,
+      "end": 5824,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 5826,
+      "end": 5829,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5831,
+      "end": 5866,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 5868,
+      "end": 5904,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 5906,
+      "end": 5974,
+      "text": "Subparagraph 142(1)(b)(iii) of the Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 5976,
+      "end": 6010,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6012,
+      "end": 6055,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6057,
+      "end": 6101,
+      "text": "[[Government Watch XML: begin SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6103,
+      "end": 6147,
+      "text": "[[Government Watch XML: begin Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6149,
+      "end": 6186,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "kind": "label",
+      "start": 6188,
+      "end": 6193,
+      "text": "(iii)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6195,
+      "end": 6230,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 6232,
+      "end": 6268,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "kind": "text",
+      "start": 6270,
+      "end": 6568,
+      "text": "the date, if any, on which the offender is to be released on unescorted temporary absence, escorted temporary absence if the Board has approved the absence as required by subsection 746.1(2) of the Criminal Code, parole or statutory release, and an explanation of how that date has been determined,"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 6570,
+      "end": 6631,
+      "text": "[[Government Watch XML: inline 1 Ins parent=0 chars=118:120]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "Ins",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 118,
+      "source_end": 120,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/XRefExternal[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 6633,
+      "end": 6722,
+      "text": "[[Government Watch XML: inline 2 XRefExternal parent=0 chars=198:211 reference-type=act]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/XRefExternal[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "XRefExternal",
+      "inline_ordinal": 2,
+      "inline_parent_ordinal": 0,
+      "source_start": 198,
+      "source_end": 211,
+      "annotation_attributes": {
+        "reference-type": "act"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[2]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 6724,
+      "end": 6785,
+      "text": "[[Government Watch XML: inline 3 Ins parent=0 chars=242:297]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/Ins[2]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "Ins",
+      "inline_ordinal": 3,
+      "inline_parent_ordinal": 0,
+      "source_start": 242,
+      "source_end": 297,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6787,
+      "end": 6821,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6823,
+      "end": 6865,
+      "text": "[[Government Watch XML: end Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6867,
+      "end": 6909,
+      "text": "[[Government Watch XML: end SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 6911,
+      "end": 6952,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 6954,
+      "end": 6994,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[2]/@structure[end]",
+      "kind": "structure",
+      "start": 6996,
+      "end": 7033,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 7035,
+      "end": 7074,
+      "text": "[[Government Watch XML: begin Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[heading_level]",
+      "kind": "structure",
+      "start": 7076,
+      "end": 7117,
+      "text": "[[Government Watch XML: Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "heading_level"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[block_attributes]",
+      "kind": "structure",
+      "start": 7119,
+      "end": 7171,
+      "text": "[[Government Watch XML: attributes Heading level=1]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "block_attributes",
+      "annotation_attributes": {
+        "level": "1"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7173,
+      "end": 7214,
+      "text": "[[Government Watch XML: begin TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "kind": "heading",
+      "start": 7216,
+      "end": 7239,
+      "text": "Coordinating Amendments"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/TitleText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7241,
+      "end": 7280,
+      "text": "[[Government Watch XML: end TitleText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]/TitleText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Heading[2]/@structure[end]",
+      "kind": "structure",
+      "start": 7282,
+      "end": 7319,
+      "text": "[[Government Watch XML: end Heading]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Heading[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 7321,
+      "end": 7360,
+      "text": "[[Government Watch XML: begin Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[block_attributes]",
+      "kind": "structure",
+      "start": 7362,
+      "end": 7420,
+      "text": "[[Government Watch XML: attributes Section type=amending]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "block_attributes",
+      "annotation_attributes": {
+        "type": "amending"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7422,
+      "end": 7466,
+      "text": "[[Government Watch XML: begin MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "kind": "marginal_note",
+      "start": 7468,
+      "end": 7479,
+      "text": "2015, c. 11"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/MarginalNote[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7481,
+      "end": 7523,
+      "text": "[[Government Watch XML: end MarginalNote]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/MarginalNote[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7525,
+      "end": 7562,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "kind": "label",
+      "start": 7564,
+      "end": 7565,
+      "text": "3"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7567,
+      "end": 7602,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7604,
+      "end": 7646,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7648,
+      "end": 7685,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "kind": "label",
+      "start": 7687,
+      "end": 7690,
+      "text": "(1)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 7692,
+      "end": 7727,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 7729,
+      "end": 7765,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "kind": "text",
+      "start": 7767,
+      "end": 7862,
+      "text": "In this section, other Act means An Act to Bring Fairness for the Victims of Violent Offenders."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/DefinitionRef[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 7864,
+      "end": 7933,
+      "text": "[[Government Watch XML: inline 1 DefinitionRef parent=0 chars=17:26]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/DefinitionRef[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "inline_tag": "DefinitionRef",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 17,
+      "source_end": 26,
+      "annotation_attributes": {}
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/XRefExternal[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 7935,
+      "end": 8027,
+      "text": "[[Government Watch XML: inline 2 XRefExternal parent=0 chars=33:94 reference-type=standard]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/XRefExternal[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "inline_tag": "XRefExternal",
+      "inline_ordinal": 2,
+      "inline_parent_ordinal": 0,
+      "source_start": 33,
+      "source_end": 94,
+      "annotation_attributes": {
+        "reference-type": "standard"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8029,
+      "end": 8063,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8065,
+      "end": 8105,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 8107,
+      "end": 8149,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8151,
+      "end": 8188,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "kind": "label",
+      "start": 8190,
+      "end": 8193,
+      "text": "(2)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8195,
+      "end": 8230,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8232,
+      "end": 8268,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "kind": "text",
+      "start": 8270,
+      "end": 8357,
+      "text": "If section 6 of the other Act comes into force before subsection 2(2) of this Act, then"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8359,
+      "end": 8393,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8395,
+      "end": 8436,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8438,
+      "end": 8475,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Label[1]",
+      "kind": "label",
+      "start": 8477,
+      "end": 8480,
+      "text": "(a)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8482,
+      "end": 8517,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8519,
+      "end": 8555,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Text[1]",
+      "kind": "text",
+      "start": 8557,
+      "end": 8638,
+      "text": "that subsection 2(2) is deemed never to have come into force and is repealed; and"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8640,
+      "end": 8674,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8676,
+      "end": 8715,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/@structure[begin]",
+      "kind": "structure",
+      "start": 8717,
+      "end": 8758,
+      "text": "[[Government Watch XML: begin Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8760,
+      "end": 8797,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Label[1]",
+      "kind": "label",
+      "start": 8799,
+      "end": 8802,
+      "text": "(b)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 8804,
+      "end": 8839,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 8841,
+      "end": 8877,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Text[1]",
+      "kind": "text",
+      "start": 8879,
+      "end": 8981,
+      "text": "subparagraph 142(1)(c)(i) of the Corrections and Conditional Release Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Text[1]/XRefExternal[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 8983,
+      "end": 9070,
+      "text": "[[Government Watch XML: inline 1 XRefExternal parent=0 chars=33:72 reference-type=act]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Text[1]/XRefExternal[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Text[1]",
+      "inline_tag": "XRefExternal",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 33,
+      "source_end": 72,
+      "annotation_attributes": {
+        "reference-type": "act"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9072,
+      "end": 9106,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9108,
+      "end": 9151,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9153,
+      "end": 9197,
+      "text": "[[Government Watch XML: begin SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9199,
+      "end": 9243,
+      "text": "[[Government Watch XML: begin Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9245,
+      "end": 9282,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "kind": "label",
+      "start": 9284,
+      "end": 9287,
+      "text": "(i)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9289,
+      "end": 9324,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 9326,
+      "end": 9362,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "kind": "text",
+      "start": 9364,
+      "end": 9662,
+      "text": "the date, if any, on which the offender is to be released on unescorted temporary absence, escorted temporary absence if the Board has approved the absence as required by subsection 746.1(2) of the Criminal Code, parole or statutory release, and an explanation of how that date has been determined,"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/XRefExternal[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 9664,
+      "end": 9753,
+      "text": "[[Government Watch XML: inline 1 XRefExternal parent=0 chars=198:211 reference-type=act]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/XRefExternal[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "XRefExternal",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 198,
+      "source_end": 211,
+      "annotation_attributes": {
+        "reference-type": "act"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9755,
+      "end": 9789,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9791,
+      "end": 9833,
+      "text": "[[Government Watch XML: end Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9835,
+      "end": 9877,
+      "text": "[[Government Watch XML: end SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 9879,
+      "end": 9920,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]/@structure[end]",
+      "kind": "structure",
+      "start": 9922,
+      "end": 9961,
+      "text": "[[Government Watch XML: end Paragraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]/Paragraph[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[2]/@structure[end]",
+      "kind": "structure",
+      "start": 9963,
+      "end": 10003,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[2]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/@structure[begin]",
+      "kind": "structure",
+      "start": 10005,
+      "end": 10047,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10049,
+      "end": 10086,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]",
+      "kind": "label",
+      "start": 10088,
+      "end": 10091,
+      "text": "(3)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10093,
+      "end": 10128,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10130,
+      "end": 10166,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]",
+      "kind": "text",
+      "start": 10168,
+      "end": 10412,
+      "text": "If subsection 2(2) of this Act comes into force before section 6 of the other Act, then, on the day on which that section 6 comes into force, subparagraph 142(1)(c)(i) of the Corrections and Conditional Release Act is replaced by the following:"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]/XRefExternal[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 10414,
+      "end": 10503,
+      "text": "[[Government Watch XML: inline 1 XRefExternal parent=0 chars=175:214 reference-type=act]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]/XRefExternal[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]",
+      "inline_tag": "XRefExternal",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 175,
+      "source_end": 214,
+      "annotation_attributes": {
+        "reference-type": "act"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10505,
+      "end": 10539,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10541,
+      "end": 10584,
+      "text": "[[Government Watch XML: begin AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10586,
+      "end": 10630,
+      "text": "[[Government Watch XML: begin SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10632,
+      "end": 10676,
+      "text": "[[Government Watch XML: begin Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10678,
+      "end": 10715,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "kind": "label",
+      "start": 10717,
+      "end": 10720,
+      "text": "(i)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 10722,
+      "end": 10757,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 10759,
+      "end": 10795,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "kind": "text",
+      "start": 10797,
+      "end": 11095,
+      "text": "the date, if any, on which the offender is to be released on unescorted temporary absence, escorted temporary absence if the Board has approved the absence as required by subsection 746.1(2) of the Criminal Code, parole or statutory release, and an explanation of how that date has been determined,"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/XRefExternal[1]/@structure[inline_annotation]",
+      "kind": "structure",
+      "start": 11097,
+      "end": 11186,
+      "text": "[[Government Watch XML: inline 1 XRefExternal parent=0 chars=198:211 reference-type=act]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/XRefExternal[1]",
+      "structure_role": "inline_annotation",
+      "source_block_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "inline_tag": "XRefExternal",
+      "inline_ordinal": 1,
+      "inline_parent_ordinal": 0,
+      "source_start": 198,
+      "source_end": 211,
+      "annotation_attributes": {
+        "reference-type": "act"
+      }
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11188,
+      "end": 11222,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11224,
+      "end": 11266,
+      "text": "[[Government Watch XML: end Subparagraph]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/Subparagraph[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11268,
+      "end": 11310,
+      "text": "[[Government Watch XML: end SectionPiece]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/SectionPiece[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11312,
+      "end": 11353,
+      "text": "[[Government Watch XML: end AmendedText]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]/AmendedText[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[3]/@structure[end]",
+      "kind": "structure",
+      "start": 11355,
+      "end": 11395,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[4]/@structure[begin]",
+      "kind": "structure",
+      "start": 11397,
+      "end": 11439,
+      "text": "[[Government Watch XML: begin Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[4]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[4]/Label[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11441,
+      "end": 11478,
+      "text": "[[Government Watch XML: begin Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[4]/Label[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[4]/Label[1]",
+      "kind": "label",
+      "start": 11480,
+      "end": 11483,
+      "text": "(4)"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[4]/Label[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11485,
+      "end": 11520,
+      "text": "[[Government Watch XML: end Label]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[4]/Label[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[4]/Text[1]/@structure[begin]",
+      "kind": "structure",
+      "start": 11522,
+      "end": 11558,
+      "text": "[[Government Watch XML: begin Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[4]/Text[1]",
+      "structure_role": "begin"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[4]/Text[1]",
+      "kind": "text",
+      "start": 11560,
+      "end": 11781,
+      "text": "If section 6 of the other Act comes into force on the same day as subsection 2(2) of this Act, then that subsection 2(2) is deemed to have come into force before that section 6 and subsection (3) applies as a consequence."
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[4]/Text[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11783,
+      "end": 11817,
+      "text": "[[Government Watch XML: end Text]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[4]/Text[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/Subsection[4]/@structure[end]",
+      "kind": "structure",
+      "start": 11819,
+      "end": 11859,
+      "text": "[[Government Watch XML: end Subsection]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]/Subsection[4]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/Section[3]/@structure[end]",
+      "kind": "structure",
+      "start": 11861,
+      "end": 11898,
+      "text": "[[Government Watch XML: end Section]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]/Section[3]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/Body[1]/@structure[end]",
+      "kind": "structure",
+      "start": 11900,
+      "end": 11934,
+      "text": "[[Government Watch XML: end Body]]",
+      "generated": true,
+      "source_xml_path": "/Bill/Body[1]",
+      "structure_role": "end"
+    },
+    {
+      "path": "/Bill/@structure[end]",
+      "kind": "structure",
+      "start": 11936,
+      "end": 11970,
+      "text": "[[Government Watch XML: end Bill]]",
+      "generated": true,
+      "source_xml_path": "/Bill",
+      "structure_role": "end"
+    }
+  ]
+}

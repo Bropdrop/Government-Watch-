@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e04_c277",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "aa6f0e94176f6cd2564807e435218092f9416eeb01fa7e125f347778482daf96",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-277",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-277/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-277/C-277_1/C-277_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-277/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-277/second-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-06-02",
+        "title": "National Strategy on Brain Injuries Act",
+        "page_title": "Private Member's Bill C-277 (44-1) - First Reading - National Strategy on Brain Injuries Act - Parliament of Canada",
+        "document_id": "11832171",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-277/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-03T01:45:27.621667+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "e9bb4095d5ac731780039694d347f1a473da8136e4330f1803f276cdeb24cf00",
+          "bytes": 35018
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-277/C-277_1/C-277_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-03T01:45:31.126872+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "9c8a0217534ce7e0291100aa16996c73d1c7535fd7426b95ac0c263286d6cd8e",
+          "bytes": 6927
+        }
+      ],
+      "network_requests": 2,
+      "attempt_started_at_utc": "2026-12-03T01:45:24.022998+00:00",
+      "attempt_finished_at_utc": "2026-12-03T01:45:31.127298+00:00"
+    },
+    "new": {
+      "status": "failed",
+      "origin": "bounded_official_https",
+      "error": "Official source request failed (HTTP 302); redirects and retries are disabled.",
+      "discovery": null,
+      "documents": [],
+      "network_requests": 1,
+      "attempt_started_at_utc": "2026-12-03T01:45:31.127319+00:00",
+      "attempt_finished_at_utc": "2026-12-03T01:45:34.412812+00:00"
+    }
+  },
+  "network_requests": 3,
+  "model_api_calls": 0,
+  "status": "incomplete",
+  "freeze_record": {
+    "commit": "1f526941beb16be838c281827e0bd6759a3c45cd",
+    "record_sha256": "08341f9b7e742b830abccb64bcec41e2d6bfac0593b5913ceedc87df7c5956f2",
+    "committed_at_utc": "2026-12-03T01:44:37+00:00"
+  }
+}

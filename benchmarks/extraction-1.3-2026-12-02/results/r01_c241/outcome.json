@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "kind": "retained_source_extraction_profile_comparison",
+  "case_id": "r01_c241",
+  "split": "development_recovery",
+  "recorded_at_utc": "2026-12-03T01:45:01.783951+00:00",
+  "selection": {
+    "path": "selection.json",
+    "sha256": "aa6f0e94176f6cd2564807e435218092f9416eeb01fa7e125f347778482daf96"
+  },
+  "execution": {
+    "frozen": true,
+    "execution_commit": "6c6a3ebb91905bcb731117953cfff2d5b6a03a68",
+    "freeze": {
+      "path": "execution.json",
+      "sha256": "08341f9b7e742b830abccb64bcec41e2d6bfac0593b5913ceedc87df7c5956f2"
+    },
+    "code_sha256": {
+      "pyproject.toml": "7cb565ea87ec6b3cf56a4a695fff828cd0b298717f695b3640f7ed8a572abf0e",
+      "scripts/benchmark_extraction_v13.py": "0f53085917709553104bc22cf5d1c4f0869e092267d6ff78e11a627407dc4c39",
+      "scripts/fetch_extraction_v13_sources.py": "b6c78e6709f2eae70dedd32bcac019e5a05622090074f1740bee1784490d8c6e",
+      "scripts/verify_extraction_v13.py": "9d103d20cfa2696cb2e7109db7c06f6483c2582ecbe065a4e3c5632a344d67bb",
+      "scripts/verify_historical_extraction.py": "50fe37b3629cc459bb6f91d0e5a93bc80de022a596568145846bf19011421495",
+      "scripts/verify_preserved_extraction.py": "61c17d1e7e4692f7526307c802542f741ed6beb5cfbf93dd47b921e9de6c5c8e",
+      "src/government_watch/__init__.py": "4309beb609f5b89454e3c504b9285de6a9bbcbaebc70b2b22465567eb0ef1b35",
+      "src/government_watch/__main__.py": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7",
+      "src/government_watch/acquisition.py": "e6068982c9ca76775c8f36e812cf305f4fc052ffd20ddaaa4adb7677e1812cbd",
+      "src/government_watch/benchmark.py": "691cffad34d665323c1fe7cada61b546626effdc0177a80f4d2196adfe54b87d",
+      "src/government_watch/cli.py": "f0f47bc7a6399688f2bf290350b39224da3475a20ac0ba3e5b06a74d8f17921b",
+      "src/government_watch/contracts.py": "63994d96ddaaa6505031cb26ccb980905c20b393a5cfd477cc33e232d85df83a",
+      "src/government_watch/demo_data/audits.json": "57d8f6f0425030ea2ea22c20b93fc2fb6740f2e4698c387c99a87e997a7c4c77",
+      "src/government_watch/demo_data/candidates.json": "761a7d57c26094b999a6c595067c0cec82f34b157556e9d7e9712e51984e59ad",
+      "src/government_watch/demo_data/pair.json": "47d4f68d9480272a2f70730da0472202e74152bd30009cda7e8167a2c9c54ee5",
+      "src/government_watch/engine.py": "7f5b1f45137afdaea99a24a6288718ad3619dede70cbf67217c8970b76d9fe59",
+      "src/government_watch/evaluation.py": "7216f41b513de7e5d6d7dbca8e8a8291584583ef7a67c0fc0a022a37335417fd",
+      "src/government_watch/parliament_http.py": "a1fdc5f308c611a18bb7520d13e5c2ab228ee418fc7f72ec0c70e2ad3eb859ee",
+      "src/government_watch/parliament_xml.py": "6e33e136da9eb5c9d2aeeadaa6a2524866db9983d33953c50d2c4e75f29ce5a2",
+      "src/government_watch/prompts/analyst.md": "f62849a350a79326beaecf07826874091380d1cf94181a4c362f6021470d4b2b",
+      "src/government_watch/prompts/auditor.md": "a3e5d738b0d7060700ba28d7f157f18485b86f9ec64a0a645d0b84abb6957bf4",
+      "src/government_watch/provider.py": "3b4c4199b98b8046a6e7eb02b59109d900a0c4b63f5e815116b9db604c68afc0",
+      "src/government_watch/render.py": "958414aeca618247016f7e04e5e481410fa5142759afb3119b5ab887eaf68699"
+    },
+    "label": "frozen extraction profiles on retained source bytes"
+  },
+  "source_acquisition": {
+    "status": "downloaded",
+    "manifest": {
+      "path": "development_sources/r01_c241/manifest.json",
+      "sha256": "a1250159f884396f834320cd1f89aa5044b6f5241f5becce0980ebe582ddcf80"
+    },
+    "network_requests": 0,
+    "errors": [],
+    "attempt_started_at_utc": null,
+    "attempt_finished_at_utc": null
+  },
+  "profiles": {
+    "1.2": {
+      "status": "rejected",
+      "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content",
+      "replay_requests": [
+        {
+          "kind": "html",
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/first-reading"
+        },
+        {
+          "kind": "xml",
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_1/C-241_E.xml"
+        }
+      ],
+      "documents": null,
+      "bundle": null
+    },
+    "1.3": {
+      "status": "available",
+      "reason": null,
+      "replay_requests": [
+        {
+          "kind": "html",
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/first-reading"
+        },
+        {
+          "kind": "xml",
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_1/C-241_E.xml"
+        },
+        {
+          "kind": "html",
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-241/third-reading"
+        },
+        {
+          "kind": "xml",
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-241/C-241_3/C-241_E.xml"
+        }
+      ],
+      "documents": {
+        "old": {
+          "unicode_codepoints": 5147,
+          "source_text_codepoints": 1375,
+          "segments": 106,
+          "generated_structure_segments": 86,
+          "source_sha256": "b2fd0689be25f6e99bcf5b5d077072b954a17b3dafa5852490ecdc7b8788694e",
+          "canonical_text_sha256": "7e341ee0ae36508e27419158e0a150f6a165a04ed2d903582923147398f39a92"
+        },
+        "new": {
+          "unicode_codepoints": 5086,
+          "source_text_codepoints": 1375,
+          "segments": 105,
+          "generated_structure_segments": 85,
+          "source_sha256": "0d88b7d9cc7f20ca2804abfd05d51220f8b44df0969baf66bd189d7ca0e0b88a",
+          "canonical_text_sha256": "e8ae234cc018618c22bd09e749644332fb2c67a83eba48ba5e8f857521137854"
+        }
+      },
+      "bundle": {
+        "directory": "1.3/bundle",
+        "files": {
+          "extraction/new.json": {
+            "sha256": "ab8a968024bc3234f26c0a9e721171230e5aa4cbef81ca636f6ec6ad156003ad",
+            "bytes": 42868
+          },
+          "extraction/old.json": {
+            "sha256": "74c4cf8f4b709d927219b09fc8ebd4f9b01156c61d75add9d15d1e6220279323",
+            "bytes": 43531
+          },
+          "manifest.json": {
+            "sha256": "a0c10e8cadff7513ce87c0d1e0515d343b5ddb7282c90e4d5f50b04f8cc848e6",
+            "bytes": 18704
+          },
+          "pair.json": {
+            "sha256": "46af0e72879ec70da2e06d102bb70f941ba373adb479d272b50f01740e4f16b4",
+            "bytes": 12186
+          },
+          "sources/new.html": {
+            "sha256": "531f99238b76f8af2729f7b95daf2d8ce244b9920cafb95f47e798d4a18a5265",
+            "bytes": 27229
+          },
+          "sources/new.xml": {
+            "sha256": "0d88b7d9cc7f20ca2804abfd05d51220f8b44df0969baf66bd189d7ca0e0b88a",
+            "bytes": 3021
+          },
+          "sources/old.html": {
+            "sha256": "1d94d6f7c76278a139e9f8ecbaee7cc1905f864236db9bed9ec872410ca1b3f9",
+            "bytes": 27561
+          },
+          "sources/old.xml": {
+            "sha256": "b2fd0689be25f6e99bcf5b5d077072b954a17b3dafa5852490ecdc7b8788694e",
+            "bytes": 3085
+          },
+          "text/new.txt": {
+            "sha256": "e8ae234cc018618c22bd09e749644332fb2c67a83eba48ba5e8f857521137854",
+            "bytes": 5090
+          },
+          "text/old.txt": {
+            "sha256": "7e341ee0ae36508e27419158e0a150f6a165a04ed2d903582923147398f39a92",
+            "bytes": 5151
+          }
+        },
+        "manifest_sha256": "938f8261b3f9a0b5db608b76d743d16ff7df7c96a7e68e3aa3594cc58a3530be",
+        "pair_sha256": "90ec4c4a609c98259a913cc82151b28fe92b5da5912563f190b1f0312690f460"
+      }
+    }
+  },
+  "network_calls_during_extraction": 0,
+  "model_api_calls": 0,
+  "timestamp_convention": "Bundle creation times are pinned to the recorded case start for reproducible replay."
+}

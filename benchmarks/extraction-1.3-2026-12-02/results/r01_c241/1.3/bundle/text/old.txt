@@ -1,0 +1,211 @@
+[[Government Watch XML: begin Bill]]
+
+[[Government Watch XML: begin Identification]]
+
+[[Government Watch XML: begin LongTitle]]
+
+An Act to amend the Income Tax Act (deduction of travel expenses for tradespersons)
+
+[[Government Watch XML: end LongTitle]]
+
+[[Government Watch XML: end Identification]]
+
+[[Government Watch XML: begin Introduction]]
+
+[[Government Watch XML: begin Summary]]
+
+[[Government Watch XML: begin TitleText]]
+
+SUMMARY
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+This enactment amends the Income Tax Act to allow tradespersons and indentured apprentices to deduct from their income amounts expended for travelling where they were employed in a construction activity at a job site that is located at least 120 km away from their ordinary place of residence.
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=26:40 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Summary]]
+
+[[Government Watch XML: begin Enacts]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+
+[[Government Watch XML: inline 1 Keep parent=0 chars=48:54]]
+
+[[Government Watch XML: inline 2 Keep parent=0 chars=94:100]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Enacts]]
+
+[[Government Watch XML: end Introduction]]
+
+[[Government Watch XML: begin Body]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: attributes Heading level=1]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+R.S., c. 1 (5th Supp.)
+
+[[Government Watch XML: inline 1 HistoricalNote parent=0 chars=0:22]]
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin TitleText]]
+
+Income Tax Act
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section type=amending]]
+
+[[Government Watch XML: begin Label]]
+
+1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Subsection 8(1) of the Income Tax Act is amended by adding the following after paragraph (q):
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=23:37 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: attributes AmendedText change=ins]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Tradesperson’s travel expenses
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(q.1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+where the taxpayer was employed as a duly qualified tradesperson or an indentured apprentice in a construction activity at a job site that was located at least 120 km away from their ordinary place of residence, amounts expended by the taxpayer in the year for travelling to and from the job site, if the taxpayer
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(i)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+was required under the contract of employment to pay those expenses,
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(ii)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+did not receive an allowance in respect of those expenses that is not included in computing the taxpayer’s income for the year, and
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(iii)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+does not claim those expenses as an income deduction or a tax credit for the year under any other provision of this Act;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: attributes Subsection type=amending]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Subsection (1) applies to the 2022 and subsequent taxation years.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end Body]]
+
+[[Government Watch XML: end Bill]]

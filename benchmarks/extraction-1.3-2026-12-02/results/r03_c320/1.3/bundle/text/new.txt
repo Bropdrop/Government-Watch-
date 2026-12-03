@@ -1,0 +1,463 @@
+[[Government Watch XML: begin Bill]]
+
+[[Government Watch XML: begin Identification]]
+
+[[Government Watch XML: begin LongTitle]]
+
+An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)
+
+[[Government Watch XML: end LongTitle]]
+
+[[Government Watch XML: end Identification]]
+
+[[Government Watch XML: begin Introduction]]
+
+[[Government Watch XML: begin Summary]]
+
+[[Government Watch XML: begin TitleText]]
+
+SUMMARY
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+This enactment amends the Corrections and Conditional Release Act to provide that information that is disclosed to the victim of an offence regarding eligibility dates and review dates applicable to the offender in respect of temporary absences, releases or parole must include an explanation of how the dates were determined.
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=26:65 reference-type=act]]
+
+[[Government Watch XML: inline 2 Keep parent=0 chars=258:264]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Summary]]
+
+[[Government Watch XML: begin Enacts]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+
+[[Government Watch XML: inline 1 Keep parent=0 chars=48:54]]
+
+[[Government Watch XML: inline 2 Keep parent=0 chars=94:100]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Enacts]]
+
+[[Government Watch XML: end Introduction]]
+
+[[Government Watch XML: begin Body]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: attributes Heading level=1]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+1992, c. 20
+
+[[Government Watch XML: inline 1 HistoricalNote parent=0 chars=0:11]]
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin TitleText]]
+
+Corrections and Conditional Release Act
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section type=amending]]
+
+[[Government Watch XML: begin Label]]
+
+1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Subparagraph 26(1)(a)(iv) of the Corrections and Conditional Release Act is replaced by the following:
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=33:72 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(iv)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+eligibility dates and review dates applicable to the offender under this Act in respect of temporary absences or parole, and an explanation of how those dates have been determined;
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Subparagraph 26(1)(c)(i) of the Act is replaced by the following: 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(i)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+the date, if any, on which the offender is to be released on temporary absence, work release, par­ole or statutory release, and an explanation of how that date has been determined,
+
+[[Government Watch XML: inline 1 Keep parent=0 chars=94:98]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section type=amending]]
+
+[[Government Watch XML: begin Label]]
+
+2
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Subparagraph 142(1)(a)(iv) of the Act is replaced by the following:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(iv)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+eligibility dates and review dates applicable to the offender under this Part in respect of unescorted temporary absences or parole, and an explanation of how those dates have been determined; and
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Subparagraph 142(1)(b)(iii) of the Act is replaced by the following:
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(iii)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+the date, if any, on which the offender is to be released on unescorted temporary absence, escorted temporary absence if the Board has approved the absence as required by subsection 746.1(2) of the Criminal Code, parole or statutory release, and an explanation of how that date has been determined,
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=198:211 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: attributes Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Coordinating Amendments
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section type=amending]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+2015, c. 11
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+3
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+In this section, other Act means An Act to Bring Fairness for the Victims of Violent Offenders.
+
+[[Government Watch XML: inline 1 DefinitionRef parent=0 chars=17:26]]
+
+[[Government Watch XML: inline 2 XRefExternal parent=0 chars=33:94 reference-type=standard]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+If section 6 of the other Act comes into force before subsection 2(2) of this Act, then
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(a)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+that subsection 2(2) is deemed never to have come into force and is repealed; and
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: begin Paragraph]]
+
+[[Government Watch XML: begin Label]]
+
+(b)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+subparagraph 142(1)(c)(i) of the Corrections and Conditional Release Act is replaced by the following:
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=33:72 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(i)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+the date, if any, on which the offender is to be released on unescorted temporary absence, escorted temporary absence if the Board has approved the absence as required by subsection 746.1(2) of the Criminal Code, parole or statutory release, and an explanation of how that date has been determined,
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=198:211 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Paragraph]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(3)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+If subsection 2(2) of this Act comes into force before section 6 of the other Act, then, on the day on which that section 6 comes into force, subparagraph 142(1)(c)(i) of the Corrections and Conditional Release Act is replaced by the following:
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=175:214 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin SectionPiece]]
+
+[[Government Watch XML: begin Subparagraph]]
+
+[[Government Watch XML: begin Label]]
+
+(i)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+the date, if any, on which the offender is to be released on unescorted temporary absence, escorted temporary absence if the Board has approved the absence as required by subsection 746.1(2) of the Criminal Code, parole or statutory release, and an explanation of how that date has been determined,
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=198:211 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subparagraph]]
+
+[[Government Watch XML: end SectionPiece]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(4)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+If section 6 of the other Act comes into force on the same day as subsection 2(2) of this Act, then that subsection 2(2) is deemed to have come into force before that section 6 and subsection (3) applies as a consequence.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end Body]]
+
+[[Government Watch XML: end Bill]]

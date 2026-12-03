@@ -190,6 +190,27 @@ retention/security records. The freeze must be committed and checked before
 any selected evaluation request. Future evaluation sources and their source-first
 review will be retained separately; this checkpoint has no new-source result.
 
+#### Fresh acquisition retained after freeze
+
+The execution freeze is committed at
+`1f526941beb16be838c281827e0bd6759a3c45cd`, after runtime commit
+`6c6a3ebb91905bcb731117953cfff2d5b6a03a68` and before all fresh requests.
+[Implementation CI 47013997746](https://github.com/Bropdrop/Government-Watch-/actions/runs/47013997746)
+passed on Python 3.11–3.13. The later final head still needs its own full gates.
+
+All six fresh source attempts are retained: **20 requests, 16 source files**.
+C-242 and C-282 have both publications. C-219, C-223, C-277 and C-323 retain the
+first publication and an unsuccessful later request (HTTP 302, no redirect or
+retry). These request failures do not prove publication absence. No selections
+were replaced. The complete denominator remains six.
+
+The frozen development rerun again reconstructs **3/3** under profile 1.3 and
+**0/3** under profile 1.2. Its new final retention report passes against the same
+sealed source requirements; the earlier exploratory report is preserved.
+A fresh separate assistant is inventorying all available evaluation XML/HTML
+before extraction-output access. No evaluation extraction outcome exists at
+this source-acquisition checkpoint. Protected runtime and runners are unchanged.
+
 ### Preserved milestone 5 checkpoint
 
 Working branch: `feat/xml-coverage-profile-1-2`. The protected runtime is frozen
