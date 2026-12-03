@@ -152,6 +152,34 @@ requests lacked attempt timestamps, and a fresh source manifest could claim
 zero requests despite retaining documents. Fixes add attempt-time bounds and
 explicit request accounting; separate before/after replay is being completed.
 
+#### Pre-freeze qualification complete
+
+The integrated offline suite now passes **312 tests**. The separate development
+retention verifier passes all six outputs: **400 exact source blocks, 650/650
+substantive direct text/tail slots, 706 rendered nodes, 137 inline annotations
+and 104 projected attributes**. The 69 omitted publication-metadata slots,
+108 metadata elements and 45 metadata attributes are explicitly accounted for
+in verified raw sources. Ten semantic mutation probes are detected. The
+exploratory review is preserved separately from the later frozen-run binding.
+
+The separate security reproducer passes **38 parser controls, 12 harness
+before/after controls and 2 import-origin controls**. The two record-consistency
+gaps are repaired, positive controls remain accepted, and module locations
+are checked against the protected source tree. These are bounded assistant
+observations, not human or general adversarial qualification.
+
+The first implementation CI checkpoint exposed an integration mistake: the
+historical profile 1.2 security checker binds its old production source hashes
+and cannot run against profile 1.3 files. The preserved-revision wrapper now
+runs both the old extraction benchmark and old security checker at the exact
+merged baseline. No historical record changed. Local replay passes the old
+20 outcomes, 38 source files and 8 bundles, its 14 XML/22 title/3 scaling
+controls, and all 13 current-code legacy reconstructions.
+
+Next: commit the protected runtime and execution freeze before retrieving the
+six fixed evaluation pairs. No selected evaluation source has been retrieved
+at this pre-freeze qualification checkpoint.
+
 ### Preserved milestone 5 checkpoint
 
 Working branch: `feat/xml-coverage-profile-1-2`. The protected runtime is frozen

@@ -19,6 +19,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import sys
 from unittest.mock import patch
 
 from government_watch.acquisition import _read_bound, _verify_transport_record, acquire_pair, verify_bundle
@@ -92,6 +93,17 @@ def code_hashes() -> dict[str, str]:
     # Schemas affect acceptance just as Python does; prompts and packaged input
     # resources also belong to the checked runtime, not an unbound side channel.
     package = ROOT / "src/government_watch"
+    # Bind the imported package location as well as files on disk. Otherwise an
+    # unrelated installed package could execute while this tree's bytes are
+    # recorded. This is an import-consistency check, not interpreter attestation.
+    for name, module in tuple(sys.modules.items()):
+        if name != "government_watch" and not name.startswith("government_watch."):
+            continue
+        origin = getattr(module, "__file__", None)
+        require(isinstance(origin, str), "Runtime module lacks a bound source origin")
+        base = ROOT / "src" / name.replace(".", "/")
+        allowed = {base.with_suffix(".py").resolve(), (base / "__init__.py").resolve()}
+        require(Path(origin).resolve() in allowed, "Runtime import origin differs from the protected source tree")
     paths = REQUIRED_CODE | {path.relative_to(ROOT).as_posix()
                              for path in package.rglob("*")
                              if path.is_file() and path.suffix in {".py", ".json", ".md"}

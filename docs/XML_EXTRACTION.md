@@ -45,7 +45,7 @@ Their offsets still refer to the canonical input text. These segments make the
 rendered block tree, source-block roles and heading levels visible to the
 analyst as well as to a human inspecting the extraction record. They do not
 claim to preserve page formatting or authenticate the source. Profiles 1.2 and 1.3 also
-uses a `definition_continuation` structure role for the supported continued
+use a `definition_continuation` structure role for the supported continued
 definition layout. Its `continues_xml_path` names the associated preceding
 `Definition`; the source path still names the actual `ContinuedDefinition`.
 

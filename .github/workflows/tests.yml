@@ -55,5 +55,7 @@ jobs:
         run: python benchmarks/extraction-1.2-2026-12-02/retention_review/development_verify_retention.py
       - name: Check profile 1.2 sealed evaluation source retention
         run: python benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation_verify_retention.py
-      - name: Reproduce profile 1.2 resource and title controls
-        run: python benchmarks/extraction-1.2-2026-12-02/security_review/reproduce_v12_security.py
+      - name: Reproduce profile 1.3 parser resources and benchmark record controls
+        run: python benchmarks/extraction-1.3-2026-12-02/security_review/reproduce_v13_security.py
+      - name: Recheck the separate C-318 availability investigation
+        run: python benchmarks/extraction-1.3-2026-12-02/availability_c318/verify_diagnostic.py

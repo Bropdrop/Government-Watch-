@@ -132,12 +132,16 @@ def replay_pinned(files: dict[str, bytes]) -> None:
             "deny=lambda *a,**k: (_ for _ in ()).throw(RuntimeError('Network forbidden in preserved replay')); "
             "socket.socket.connect=deny; socket.socket.connect_ex=deny; "
             "socket.create_connection=deny; socket.getaddrinfo=deny; "
-            "sys.path.insert(0,'scripts'); sys.argv=['scripts/verify_extraction_v12.py']; "
-            "runpy.run_path(sys.argv[0],run_name='__main__')"
+            "sys.path.insert(0,'scripts'); target=sys.argv[1]; sys.argv=[target]; "
+            "runpy.run_path(target,run_name='__main__')"
         )
-        result = subprocess.run([sys.executable, "-B", "-c", bootstrap], cwd=checkout,
-                                env=env, timeout=60)
-        require(result.returncode == 0, "Pinned profile 1.2 benchmark replay failed")
+        for script in (
+            "scripts/verify_extraction_v12.py",
+            "benchmarks/extraction-1.2-2026-12-02/security_review/reproduce_v12_security.py",
+        ):
+            result = subprocess.run([sys.executable, "-B", "-c", bootstrap, script],
+                                    cwd=checkout, env=env, timeout=60)
+            require(result.returncode == 0, "Pinned profile 1.2 benchmark or security replay failed")
 
 
 def current_legacy_reconstruction() -> int:
@@ -168,6 +172,7 @@ def main() -> None:
     print(json.dumps({"historical_revision": REVISION,
                       "immutable_files_checked": immutable_count,
                       "profile_1_2_replayed_at_preserved_revision": True,
+                      "profile_1_2_security_replayed_at_preserved_revision": True,
                       "historical_bundles_reconstructed_with_current_code": legacy_count,
                       "network_calls": 0, "model_api_calls": 0}, sort_keys=True))
 
