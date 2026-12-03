@@ -211,6 +211,30 @@ A fresh separate assistant is inventorying all available evaluation XML/HTML
 before extraction-output access. No evaluation extraction outcome exists at
 this source-acquisition checkpoint. Protected runtime and runners are unchanged.
 
+#### Frozen evaluation result
+
+The fresh inventory is sealed at
+`26d1f6203a4bdb5370d9bcfe9396d84678158fa5` before evaluation execution and
+output review. It covers all six selections, eight XMLs, eight HTMLs, 1,388
+XML elements, 1,106 direct text/tail locations and 218 attributes.
+
+**Profiles 1.2 and 1.3 both reconstruct 2/6 fresh pairs: C-242 and C-282.**
+C-219, C-223, C-277 and C-323 remain unavailable after the retained later-request
+failures. There are no parser rejections among the two complete pairs. The
+fresh sample therefore demonstrates no coverage increase. Development remains
+0/3 under profile 1.2 versus 3/3 under profile 1.3; the splits are separate.
+
+The [run](../benchmarks/extraction-1.3-2026-12-02/run.json) and
+[summary](../benchmarks/extraction-1.3-2026-12-02/summary.json) preserve all nine
+selections and eighteen profile outcomes. The offline verifier passes **28
+source files and seven successful bundles**, with zero network/model calls.
+Both old six-pair scores remain 2/6. Protected code is unchanged from the freeze.
+
+Fresh output retention review and its final CI gate are still being completed.
+No fresh source has an amendment under a conditional ancestor, so that scope
+feature has no fresh opportunity in this run; development/control evidence
+must not be described as fresh qualification of it.
+
 ### Preserved milestone 5 checkpoint
 
 Working branch: `feat/xml-coverage-profile-1-2`. The protected runtime is frozen

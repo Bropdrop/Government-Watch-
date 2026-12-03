@@ -9,13 +9,14 @@ eligibility, definitions, penalties and commencement. Every accepted finding
 includes exact quotations. Code checks the quotations; a separate reviewer
 assesses their meaning and context.
 
-**Version `0.5.0a1`: continued definitions, amendment fragments and publication titles.**
-Profile 1.2 recovers all four previously rejected development pairs. On six
-newly selected pairs, both profiles 1.1 and 1.2 reconstruct **2/6**: three pairs
-are rejected and one is unavailable after an HTTP 302 response. **The new sample
-does not demonstrate a coverage increase.** This remains a bounded developer
-alpha; production model API accuracy and independent human accuracy have not
-been evaluated.
+**Version `0.6.0a1`: marginal notes, inline annotations and nested amendment scope.**
+Profile 1.3 recovers all three previously rejected development pairs. On six
+newly selected pairs, both profiles 1.2 and 1.3 reconstruct **2/6**: two complete
+pairs pass and four remain unavailable after later-publication HTTP 302
+responses. **The fresh sample does not demonstrate a coverage increase.**
+Every failure remains counted and all earlier scores are preserved. This is a
+bounded developer alpha; production model API accuracy and independent human
+accuracy have not been evaluated.
 
 ## Try it
 
@@ -44,7 +45,72 @@ Read committed reports:
 
 ## Benchmark and security results
 
-### Profile 1.2 extraction benchmark
+### Profile 1.3 extraction benchmark
+
+The [latest extraction report](benchmarks/extraction-1.3-2026-12-02/RESULTS.md)
+compares profiles 1.2 and 1.3 on identical retained sources:
+
+| Selected split | Complete source pairs | Profile 1.2 reconstructed | Profile 1.3 reconstructed |
+| --- | ---: | ---: | ---: |
+| Three earlier failures used for development | 3/3 | 0/3 | 3/3 |
+| Six new pairs after committed freeze | 2/6 | 2/6 | 2/6 |
+
+The recovered development cases are **C-241, C-291 and C-320**. Bounded leading
+paragraph marginal notes, defined terms containing insertion markup,
+`reference-type="standard"` and paragraph-owned amendments now retain their
+exact wording and structural context. New generated annotations identify inline
+roles, exact source-block character spans, parent relationships and checked
+attributes. They remain distinct from unchanged parliamentary wording.
+
+The fresh selections were fixed before availability lookup or retrieval.
+**C-242 and C-282** reconstruct under both profiles. **C-219, C-223, C-277 and
+C-323** retain their earlier publications and unsuccessful later requests;
+their HTTP 302 responses do not prove publication absence. The client made
+20 requests and retained 16 source files, with no redirects, retries or
+replacement cases. The protected runtime and execution record were committed
+before retrieval, and no protected code changed after the fresh results.
+
+The separate source-first development review passes **400 exact text blocks,
+650 substantive text/tail slots, 706 rendered nodes, 137 inline annotations
+and 104 projected attributes**. Publication metadata retained only in verified
+raw XML is explicitly accounted for. The final frozen artifacts have their own
+[retention binding](benchmarks/extraction-1.3-2026-12-02/retention_review/development-final-review.md),
+separate from the preserved exploratory review. Fresh evaluation retention is
+being completed against its separately sealed source inventory. The fresh
+source set has no amendment under a conditional ancestor, so it cannot
+independently exercise that new scope feature.
+
+The [bounded security review](benchmarks/extraction-1.3-2026-12-02/security_review/README.md)
+passes 38 parser controls, 12 harness before/after controls and two import-origin
+controls. It reproduced and repaired two intermediate benchmark-record gaps:
+failed attempts lacked sufficient chronology, and complete fresh sources could
+claim zero requests. All controls are local and include positive cases; their
+counts are not a general attack-resistance rate.
+
+C-318 has a [separate availability investigation](benchmarks/extraction-1.3-2026-12-02/availability_c318/README.md).
+Fresh evidence retains an error-route redirect and official LEGISinfo records
+listing only first reading and incomplete third reading. The original result
+remains unchanged; this investigation is not a replacement benchmark case.
+
+```sh
+python scripts/verify_extraction_v13.py
+python scripts/verify_preserved_extraction.py
+python scripts/verify_historical_extraction.py
+python benchmarks/extraction-1.3-2026-12-02/retention_review/verify_retention.py --mutation-checks
+python benchmarks/extraction-1.3-2026-12-02/security_review/reproduce_v13_security.py
+python benchmarks/extraction-1.3-2026-12-02/availability_c318/verify_diagnostic.py
+```
+
+The new benchmark replay checks **nine selected pairs, 18 profile outcomes,
+28 retained source files and seven successful bundles**. The historical wrapper
+checks **535 unchanged records**, replays the original profile 1.2 benchmark
+and its source-bound security checks at the preserved revision, and reconstructs
+all **13** historical extraction bundles with current code. Neither previous
+2/6 fresh score is changed. No model API calls or new legislative findings were
+generated; extraction success does not measure semantic precision, recall or
+legal accuracy.
+
+### Preserved profile 1.2 extraction benchmark
 
 The [new extraction report](benchmarks/extraction-1.2-2026-12-02/RESULTS.md)
 compares profiles 1.1 and 1.2 on identical retained sources. Development recovery
@@ -99,9 +165,8 @@ checks. No final independent security sign-off or general attack-resistance rate
 is claimed.
 
 ```sh
-python scripts/verify_extraction_v12.py
+python scripts/verify_preserved_extraction.py
 python scripts/verify_historical_extraction.py
-python benchmarks/extraction-1.2-2026-12-02/security_review/reproduce_v12_security.py
 python benchmarks/extraction-1.2-2026-12-02/retention_review/development_verify_retention.py
 python -B benchmarks/extraction-1.2-2026-12-02/retention_review/evaluation_verify_retention.py
 ```
@@ -179,14 +244,16 @@ the pair offline and rejects inconsistent or changed records. Reports and
 prepared requests retain the checked acquisition provenance when given a bundle
 directory.
 
-New bundles use profile **1.2**. Its canonical text includes generated markers
+New bundles use profile **1.3**. Its canonical text includes generated markers
 for rendered XML ancestry, source-block roles, heading levels and supported
 continued-definition associations. The extraction record distinguishes these
 markers from unchanged logical source wording. Publication-title evidence is
 retained separately from the page's general display title and checked against
 the XML. Exact quotations are checked against canonical comparison input;
-generated context is not parliamentary wording or raw XML layout. Historical
-**1.0** and **1.1** bundles reconstruct with their recorded conventions, and
+generated context is not parliamentary wording or raw XML layout. Profile 1.3
+also retains inline annotation roles, source-block character ranges, parentage
+and checked attributes as separate generated records. Historical **1.0**,
+**1.1** and **1.2** bundles reconstruct with their recorded conventions, and
 mixed-profile pairs fail.
 
 **Automatic extraction currently supports the documented English House-origin
@@ -209,7 +276,7 @@ offline. See [network boundaries](docs/ACQUISITION_SECURITY.md) and
 | --- | --- |
 | Acquisition | Bounded official HTTPS; XML exports must be advertised by matching Parliament pages. |
 | Reconstruction | Source bytes, metadata, canonical text, segments and pair hashes checked offline. |
-| XML context | Profile 1.2 retains rendered block ancestry, source roles and supported continuation relations in generated segments. |
+| XML context | Profile 1.3 retains block ancestry, source roles, continuation relations, inline spans/parentage and checked annotation attributes in generated segments. |
 | Publication titles | Bounded cover/body title evidence is retained separately from general display metadata and matched to XML. |
 | Identity | Matching Parliament, session, bill number and language required. |
 | Scope | Full bill or named clauses, with explicit supplied completeness. |
@@ -349,13 +416,13 @@ python -m unittest discover -s tests -v
 python examples/real/verify_sources.py
 ```
 
-The 268 offline tests pass locally and cover contracts, evidence, provider mocks, CLI, rendering,
+The 312 offline tests pass locally and cover contracts, evidence, provider mocks, CLI, rendering,
 official-source acquisition, XML extraction, manual evaluation, benchmark
 accounting and adversarial code boundaries. The new extraction verifier replays
-all ten selected pairs and twenty profile outcomes, checks 38 retained source
-files and reconstructs eight successful bundles. CI is configured to add the new
-extraction replay, both source-retention checks and the XML/title security
-reproducer on Python 3.11–3.13. Remote CI must be checked at the actual commit;
+all nine selected pairs and eighteen profile outcomes, checks 28 retained source
+files and reconstructs seven successful bundles. The runtime checkpoint passed
+CI on Python 3.11–3.13; final integration also requires the new extraction and
+source-retention gates. Remote CI must be checked at the actual commit;
 local verification and configuration are not a remote CI result. See
 [validation](docs/VALIDATION.md) and [the handoff log](docs/PROGRESS.md).
 
@@ -374,11 +441,10 @@ local verification and configuration are not a remote CI result. See
 
 ## Next milestones
 
-The [read-only failure diagnosis](benchmarks/extraction-1.2-2026-12-02/FAILURE_DIAGNOSIS.md)
-identifies marginal-note/defined-term nesting, external-reference values and
-paragraph amendment scope for the next bounded development task. C-318 needs a
-separate availability investigation. The unchanged 2/6 result on new sources
-makes broader coverage a continuing priority. Broader XML structure/language support,
+The latest six-pair result is limited by four incomplete acquisitions. A future
+milestone should investigate their publication availability separately and
+define any metadata-based sampling policy before retrieving new bill contents.
+All prior failures and fixed denominators must remain visible. Broader XML structure/language support,
 independent human annotations, production-model qualification, amendment/vote
 links, proposed regulations and provincial adapters remain future work. The
 same evidence standards apply to every party and government.

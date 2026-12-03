@@ -59,3 +59,9 @@ jobs:
         run: python benchmarks/extraction-1.3-2026-12-02/security_review/reproduce_v13_security.py
       - name: Recheck the separate C-318 availability investigation
         run: python benchmarks/extraction-1.3-2026-12-02/availability_c318/verify_diagnostic.py
+      - name: Replay the frozen profile 1.3 comparison with every selected failure
+        run: python scripts/verify_extraction_v13.py
+      - name: Verify final profile 1.3 development retention and reviewer mutation controls
+        run: python benchmarks/extraction-1.3-2026-12-02/retention_review/verify_retention.py --mutation-checks
+      - name: Reproduce the sealed fresh source inventory before output assessment
+        run: python benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation_review.py verify-inventory
