@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0",
+  "bundle_type": "parliament_bill_versions",
+  "tool_version": "0.6.0a1",
+  "created_at_utc": "2026-12-03T01:51:11.747285+00:00",
+  "identity": {
+    "parliament": 44,
+    "session": 1,
+    "bill_number": "C-242",
+    "language": "en"
+  },
+  "pair_sha256": "f8bb690c9ae62477a2ff85fe80df22277e5dd69accd3eb8fec66603b5be46f13",
+  "sources": {
+    "old": {
+      "requested_version": "first-reading",
+      "html": {
+        "file": "sources/old.html",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/first-reading",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-12-03T01:45:27.806195+00:00",
+        "sha256": "1f0d0b296bb014dd6a66863f751bdde9c231de8581217b65e3bc5b82859012d0",
+        "status": 200,
+        "bytes": 34082
+      },
+      "xml": {
+        "file": "sources/old.xml",
+        "url": "https://www.parl.ca/Content/Bills/441/Private/C-242/C-242_1/C-242_E.xml",
+        "content_type": "text/xml",
+        "retrieved_at_utc": "2026-12-03T01:45:31.186937+00:00",
+        "sha256": "f35719e0f75da0f5c4f96acf23b5814136600d7efa671ef3f458a82153610ed5",
+        "status": 200,
+        "bytes": 5265
+      },
+      "text": {
+        "file": "text/old.txt",
+        "sha256": "d085fa976c2da991ab270c0f979f2653f9a1704937a86407b0a1276f48b04fd4",
+        "unicode_codepoints": 8997
+      },
+      "extraction": {
+        "file": "extraction/old.json",
+        "sha256": "c78255f177f3a99de74a4077bee74db5ba4e6024cc513dd34883aca3c4e02931"
+      },
+      "extraction_metadata": {
+        "method": "parliament_bill_xml",
+        "version": "1.3",
+        "title": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+        "short_title": "",
+        "publication_slot": "first-reading",
+        "stage": "first-reading-house",
+        "stage_text": null,
+        "chapter": null,
+        "source_sha256": "f35719e0f75da0f5c4f96acf23b5814136600d7efa671ef3f458a82153610ed5",
+        "text_sha256": "d085fa976c2da991ab270c0f979f2653f9a1704937a86407b0a1276f48b04fd4",
+        "scope": "full_bill",
+        "included_sections": [
+          "Identification/LongTitle",
+          "Introduction/Summary",
+          "Introduction/Enacts",
+          "Body"
+        ],
+        "omitted_sections": [
+          {
+            "path": "/Bill/Identification[1]/BillNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/Parliament[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 7
+          },
+          {
+            "path": "/Bill/Identification[1]/ShortTitle[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/RunningHead[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/BillHistory[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 6
+          },
+          {
+            "path": "/Bill/Identification[1]/BillSponsor[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 2
+          },
+          {
+            "path": "/Bill/Identification[1]/BillRefNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          }
+        ],
+        "counts": {
+          "elements": 85,
+          "source_text_chars": 3157,
+          "comments_ignored": 0,
+          "segments": 172,
+          "sections": 6,
+          "definitions": 0,
+          "preambles": 0,
+          "schedules": 0,
+          "page_breaks": 0,
+          "canonical_text_chars": 8997,
+          "empty_preamble_markers": 0,
+          "generated_structure_segments": 137,
+          "clauses": 0,
+          "continued_definitions": 0,
+          "inline_annotations": 7,
+          "block_attribute_annotations": 9
+        },
+        "limits": {
+          "max_bytes": 2000000,
+          "max_depth": 64,
+          "max_elements": 50000,
+          "max_text_chars": 100000,
+          "max_source_text_chars": 2000000
+        },
+        "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF. ContinuedDefinition relation markers bind the observed continuation to its immediately preceding Definition; target XML paths are recorded separately from visible wording. Inline annotations follow each unchanged source block and retain element roles, block-local ordinals/parent ordinals, half-open decoded-code-point spans and supported attributes; ordinal 0 denotes the source block. Rendered block attributes are separately generated context. Annotation spans are relative to the source block, not canonical document offsets, and markers do not classify legal effect.",
+        "limitations": [
+          "Only the documented observed English House bill XML vocabulary is supported.",
+          "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+          "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+          "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+          "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+          "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+        ]
+      },
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-242",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-242/C-242_1/C-242_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/royal-assent"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2022-02-08",
+        "title": "Reuniting Families Act",
+        "page_title": "Private Member's Bill C-242 (44-1) - First Reading - Reuniting Families Act - Parliament of Canada",
+        "document_id": "11552747",
+        "institution": "House of Commons",
+        "discovery_profile": "1.2",
+        "display_title": "Reuniting Families Act",
+        "publication_title": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+        "publication_title_evidence": {
+          "layout": "legacy_title_tables",
+          "title": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+          "publication_label": "BILL C-242",
+          "comparison_convention": "Whitespace collapse and U+2019 to ASCII apostrophe only; source strings retained.",
+          "cover": {
+            "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]",
+            "selector": "legacy-cover-title",
+            "text": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+            "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/div[1]"
+          },
+          "body": {
+            "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/div[1]",
+            "selector": "legacy-body-title",
+            "text": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+            "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/div[1]"
+          }
+        }
+      }
+    },
+    "new": {
+      "requested_version": "third-reading",
+      "html": {
+        "file": "sources/new.html",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/third-reading",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at_utc": "2026-12-03T01:45:34.706828+00:00",
+        "sha256": "e3f3000e13fc75cce987beaae1f7c113c4570a0947c1376ba5768d586f9eceba",
+        "status": 200,
+        "bytes": 31670
+      },
+      "xml": {
+        "file": "sources/new.xml",
+        "url": "https://www.parl.ca/Content/Bills/441/Private/C-242/C-242_3/C-242_E.xml",
+        "content_type": "text/xml",
+        "retrieved_at_utc": "2026-12-03T01:45:37.675973+00:00",
+        "sha256": "dc224b96e6fdff833b7f436330a24ff831472cff788adcca92d785892bf8307f",
+        "status": 200,
+        "bytes": 5518
+      },
+      "text": {
+        "file": "text/new.txt",
+        "sha256": "8807978234a04794e330e27792752479209e0182231f4265c2c6006913ad84b8",
+        "unicode_codepoints": 9216
+      },
+      "extraction": {
+        "file": "extraction/new.json",
+        "sha256": "8c7d16da18d2cb0d17263d0dc277c85e82302a84f894910686319bb5f07379cb"
+      },
+      "extraction_metadata": {
+        "method": "parliament_bill_xml",
+        "version": "1.3",
+        "title": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+        "short_title": "",
+        "publication_slot": "third-reading",
+        "stage": "third-reading-house",
+        "stage_text": null,
+        "chapter": null,
+        "source_sha256": "dc224b96e6fdff833b7f436330a24ff831472cff788adcca92d785892bf8307f",
+        "text_sha256": "8807978234a04794e330e27792752479209e0182231f4265c2c6006913ad84b8",
+        "scope": "full_bill",
+        "included_sections": [
+          "Identification/LongTitle",
+          "Introduction/Summary",
+          "Introduction/Enacts",
+          "Body"
+        ],
+        "omitted_sections": [
+          {
+            "path": "/Bill/Identification[1]/BillNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/Parliament[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 7
+          },
+          {
+            "path": "/Bill/Identification[1]/ShortTitle[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/RunningHead[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          },
+          {
+            "path": "/Bill/Identification[1]/BillHistory[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 6
+          },
+          {
+            "path": "/Bill/Identification[1]/BillRefNumber[1]",
+            "reason": "publication metadata, represented separately from substantive text",
+            "element_count": 1
+          }
+        ],
+        "counts": {
+          "elements": 83,
+          "source_text_chars": 3500,
+          "comments_ignored": 0,
+          "segments": 170,
+          "sections": 6,
+          "definitions": 0,
+          "preambles": 0,
+          "schedules": 0,
+          "page_breaks": 0,
+          "canonical_text_chars": 9216,
+          "empty_preamble_markers": 0,
+          "generated_structure_segments": 135,
+          "clauses": 0,
+          "continued_definitions": 0,
+          "inline_annotations": 7,
+          "block_attribute_annotations": 7
+        },
+        "limits": {
+          "max_bytes": 2000000,
+          "max_depth": 64,
+          "max_elements": 50000,
+          "max_text_chars": 100000,
+          "max_source_text_chars": 2000000
+        },
+        "text_convention": "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF. ContinuedDefinition relation markers bind the observed continuation to its immediately preceding Definition; target XML paths are recorded separately from visible wording. Inline annotations follow each unchanged source block and retain element roles, block-local ordinals/parent ordinals, half-open decoded-code-point spans and supported attributes; ordinal 0 denotes the source block. Rendered block attributes are separately generated context. Annotation spans are relative to the source block, not canonical document offsets, and markers do not classify legal effect.",
+        "limitations": [
+          "Only the documented observed English House bill XML vocabulary is supported.",
+          "Unsupported schedules, tables, images, formula markup, deletion markup, and other structures fail closed.",
+          "Publication metadata and the navigational table of provisions are excluded from the canonical substantive text and listed explicitly.",
+          "XML line-ending and entity decoding applies; structural indentation, comments, and empty page-break markers are not substantive text.",
+          "The parser checks supplied bytes and metadata consistency; it does not fetch or authenticate a live source.",
+          "An assent-stage publication does not by itself determine current consolidated law or commencement of every provision."
+        ]
+      },
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-242",
+        "language": "en",
+        "version": "third-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/third-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-242/C-242_3/C-242_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/first-reading"
+          },
+          {
+            "id": "second-reading",
+            "label": "Second Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/second-reading"
+          },
+          {
+            "id": "third-reading",
+            "label": "Third Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/third-reading"
+          },
+          {
+            "id": "royal-assent",
+            "label": "Royal Assent",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-242/royal-assent"
+          }
+        ],
+        "version_label": "Third Reading",
+        "version_tab_label": "Third Reading",
+        "stage_label_en": "Third Reading",
+        "stage_label_fr": "troisième lecture",
+        "published_at": "2022-10-26",
+        "title": "Reuniting Families Act",
+        "page_title": "Private Member's Bill C-242 (44-1) - Third Reading - Reuniting Families Act - Parliament of Canada",
+        "document_id": "12017947",
+        "institution": "House of Commons",
+        "discovery_profile": "1.2",
+        "display_title": "Reuniting Families Act",
+        "publication_title": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+        "publication_title_evidence": {
+          "layout": "named_long_titles",
+          "title": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+          "publication_label": "BILL C-242",
+          "comparison_convention": "Whitespace collapse and U+2019 to ASCII apostrophe only; source strings retained.",
+          "cover": {
+            "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]/div[1]",
+            "selector": "en-LongTitle-cover-mem",
+            "text": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+            "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/h1[1]/div[1]"
+          },
+          "body": {
+            "path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[4]/td[1]/p[1]",
+            "selector": "en-LongTitle-body",
+            "text": "An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)",
+            "label_path": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/table[1]/tbody[1]/tr[3]/td[1]/p[1]"
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Offline reconstruction checks saved bytes, metadata and extraction consistency; it does not authenticate a publisher signature or the recorded retrieval time.",
+    "Publication stages describe these documents, not current law or commencement.",
+    "The extractor supports a bounded, documented XML vocabulary and rejects unsupported structures.",
+    "No semantic analysis, independent review or model accuracy measurement occurs during acquisition."
+  ]
+}

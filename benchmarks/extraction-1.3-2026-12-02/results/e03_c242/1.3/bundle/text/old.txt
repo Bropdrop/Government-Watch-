@@ -1,0 +1,343 @@
+[[Government Watch XML: begin Bill]]
+
+[[Government Watch XML: begin Identification]]
+
+[[Government Watch XML: begin LongTitle]]
+
+An Act to amend the Immigration and Refugee Protection Act (temporary resident visas for parents and grandparents)
+
+[[Government Watch XML: end LongTitle]]
+
+[[Government Watch XML: end Identification]]
+
+[[Government Watch XML: begin Introduction]]
+
+[[Government Watch XML: begin Summary]]
+
+[[Government Watch XML: begin TitleText]]
+
+SUMMARY
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+This enactment amends the Immigration and Refugee Protection Act to allow a parent or grandparent who applies for a temporary resident visa as a visitor to purchase private health insurance outside Canada and to stay in Canada for a period of five years.
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=26:64 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+It also requires the Minister of Citizenship and Immigration to prepare and table a report on reducing the minimum income requirement that the child or grandchild must meet in order for the visiting parent or grandparent to be able to enter and remain in Canada for an extended period.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Summary]]
+
+[[Government Watch XML: begin Enacts]]
+
+[[Government Watch XML: begin Provision]]
+
+[[Government Watch XML: begin Text]]
+
+Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+
+[[Government Watch XML: inline 1 Keep parent=0 chars=48:54]]
+
+[[Government Watch XML: inline 2 Keep parent=0 chars=94:100]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Provision]]
+
+[[Government Watch XML: end Enacts]]
+
+[[Government Watch XML: end Introduction]]
+
+[[Government Watch XML: begin Body]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: attributes Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Short Title
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Short title
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+This Act may be cited as the Reuniting Families Act.
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=29:51 reference-type=act]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: attributes Heading level=1]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+2001, c. 27
+
+[[Government Watch XML: inline 1 HistoricalNote parent=0 chars=0:11]]
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin TitleText]]
+
+Immigration and Refugee Protection Act
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section type=amending]]
+
+[[Government Watch XML: begin Label]]
+
+2
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Immigration and Refugee Protection Act is amended by adding the following after sec­tion 15:
+
+[[Government Watch XML: inline 1 XRefExternal parent=0 chars=4:42 reference-type=act]]
+
+[[Government Watch XML: inline 2 Keep parent=0 chars=88:96]]
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section change=ins]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Health insurance policy
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+15.1
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+A health insurance policy purchased from an insurance company outside Canada that is approved by the Minister satisfies any requirement in an instruction given under subsection 15(4) that a foreign national who applies for a temporary resident visa in order to visit their Canadian citizen or permanent resident child or grandchild for an extended period must have private health insurance.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section type=amending]]
+
+[[Government Watch XML: begin Label]]
+
+3
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+Section 29 of the Act is amended by adding the following after subsection (2): 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: begin AmendedText]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: attributes Subsection change=ins]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Extended period
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(3)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+In the case of a temporary resident who is authorized to enter and remain in Canada for an extended period in order to visit a Canadian citizen or permanent resident who is their child or grandchild, the period referred to in subsection (2) is five years. 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end AmendedText]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Heading]]
+
+[[Government Watch XML: Heading level=1]]
+
+[[Government Watch XML: attributes Heading level=1]]
+
+[[Government Watch XML: begin TitleText]]
+
+Report to Parliament
+
+[[Government Watch XML: end TitleText]]
+
+[[Government Watch XML: end Heading]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section type=amending]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Report
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+4
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin Label]]
+
+(1)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister of Citizenship and Immigration must prepare a report on reducing the minimum income requirement that the child or grandchild of a foreign national must meet in order for the foreign national to be able to enter and remain in Canada for an extended period to visit that child or grandchild. 
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Tabling
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(2)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister must cause the report to be tabled in each House of Parliament no later than one year after this Act receives royal assent or, if either House is not then sitting, on any of the first 15 days on which that House is sitting.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: begin Subsection]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Publication
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+(3)
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+The Minister must publish the report on the website of the Department of Citizenship and Immigration within 10 days after the day on which it is tabled in a House of Parliament.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Subsection]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: begin Section]]
+
+[[Government Watch XML: attributes Section type=amending]]
+
+[[Government Watch XML: begin MarginalNote]]
+
+Explanation
+
+[[Government Watch XML: end MarginalNote]]
+
+[[Government Watch XML: begin Label]]
+
+5
+
+[[Government Watch XML: end Label]]
+
+[[Government Watch XML: begin Text]]
+
+If, within two years after this Act receives royal assent, the Minister of Citizenship and Immigration does not reduce the minimum income requirement that the child or grandchild of a foreign national must meet in order for the foreign national to be able to enter and remain in Canada for an extended period to visit that child or grandchild, the Minister must table in each House of Parliament a statement of the reasons for not doing so.
+
+[[Government Watch XML: end Text]]
+
+[[Government Watch XML: end Section]]
+
+[[Government Watch XML: end Body]]
+
+[[Government Watch XML: end Bill]]

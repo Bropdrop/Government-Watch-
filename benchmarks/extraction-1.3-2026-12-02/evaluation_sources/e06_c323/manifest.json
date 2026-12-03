@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "case_id": "e06_c323",
+  "split": "post_freeze_evaluation",
+  "selection_sha256": "aa6f0e94176f6cd2564807e435218092f9416eeb01fa7e125f347778482daf96",
+  "sources": {
+    "old": {
+      "status": "downloaded",
+      "origin": "bounded_official_https",
+      "error": null,
+      "discovery": {
+        "parliament": 44,
+        "session": 1,
+        "bill_number": "C-323",
+        "language": "en",
+        "version": "first-reading",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-323/first-reading",
+        "xml_url": "https://www.parl.ca/Content/Bills/441/Private/C-323/C-323_1/C-323_E.xml",
+        "versions": [
+          {
+            "id": "first-reading",
+            "label": "First Reading",
+            "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-323/first-reading"
+          }
+        ],
+        "version_label": "First Reading",
+        "version_tab_label": "First Reading",
+        "stage_label_en": "First Reading",
+        "stage_label_fr": "première lecture",
+        "published_at": "2023-03-09",
+        "title": "An Act to amend the Excise Tax Act (mental health services)",
+        "page_title": "Private Member's Bill C-323 (44-1) - First Reading - An Act to amend the Excise Tax Act (mental health services) - Parliament of Canada",
+        "document_id": "12273931",
+        "institution": "House of Commons"
+      },
+      "documents": [
+        {
+          "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-323/first-reading",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at_utc": "2026-12-03T01:45:40.949608+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.html",
+          "kind": "html",
+          "sha256": "c1572540b2b773ee51c042db77b942d328083337fc2330f3c6f605da03684f0f",
+          "bytes": 28987
+        },
+        {
+          "url": "https://www.parl.ca/Content/Bills/441/Private/C-323/C-323_1/C-323_E.xml",
+          "content_type": "text/xml",
+          "retrieved_at_utc": "2026-12-03T01:45:44.214504+00:00",
+          "http_status": 200,
+          "inherited_from": null,
+          "file": "sources/old.xml",
+          "kind": "xml",
+          "sha256": "7ed069006259f9a814ee777d4cb22290774532d689f79a1596e5138f43a71ff9",
+          "bytes": 4043
+        }
+      ],
+      "network_requests": 2,
+      "attempt_started_at_utc": "2026-12-03T01:45:37.769564+00:00",
+      "attempt_finished_at_utc": "2026-12-03T01:45:44.214853+00:00"
+    },
+    "new": {
+      "status": "failed",
+      "origin": "bounded_official_https",
+      "error": "Official source request failed (HTTP 302); redirects and retries are disabled.",
+      "discovery": null,
+      "documents": [],
+      "network_requests": 1,
+      "attempt_started_at_utc": "2026-12-03T01:45:44.214861+00:00",
+      "attempt_finished_at_utc": "2026-12-03T01:45:49.210794+00:00"
+    }
+  },
+  "network_requests": 3,
+  "model_api_calls": 0,
+  "status": "incomplete",
+  "freeze_record": {
+    "commit": "1f526941beb16be838c281827e0bd6759a3c45cd",
+    "record_sha256": "08341f9b7e742b830abccb64bcec41e2d6bfac0593b5913ceedc87df7c5956f2",
+    "committed_at_utc": "2026-12-03T01:44:37+00:00"
+  }
+}

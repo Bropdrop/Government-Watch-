@@ -36,6 +36,7 @@ class XmlProfile12Tests(unittest.TestCase):
         original, request = self.source(case, side)
         if root is not None:
             raw = ET.tostring(root, encoding="utf-8")
+        options.setdefault("extraction_version", "1.2")
         return parse_bill_xml(original if raw is None else raw, **request, **options)
 
     def tree(self, case="e05_c295", side="old"):
@@ -66,7 +67,7 @@ class XmlProfile12Tests(unittest.TestCase):
         visit(root.find("Body"))
         return blocks
 
-    def test_default_profile_retains_all_eight_development_xml_wording_and_offsets(self):
+    def test_profile_12_retains_all_eight_development_xml_wording_and_offsets(self):
         for case in CASES:
             for side in ("old", "new"):
                 with self.subTest(case=case, side=side):

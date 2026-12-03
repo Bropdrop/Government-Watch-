@@ -1,5 +1,158 @@
 # Alpha validation record
 
+## Milestone 6: version 0.6.0a1
+
+December 2, 2026 (America/Halifax; fresh request records use UTC December 3).
+**312 offline tests pass locally.** Profile 1.3 recovers C-241, C-291 and C-320
+with bounded marginal-note placement, defined-term insertion annotations,
+external-reference values and paragraph-contained amendment scope. Exact
+logical text blocks remain contiguous; separately typed generated context
+records inline roles, Unicode spans, parent ordinals and checked attributes.
+Profiles 1.0–1.2 retain their historical reconstruction behavior.
+
+| Split | Complete source pairs | Profile 1.2 reconstructed | Profile 1.3 reconstructed |
+| --- | ---: | ---: | ---: |
+| Three retained failures used for development | 3/3 | 0/3 | 3/3 |
+| Six new pairs retrieved after freeze | 2/6 | 2/6 | 2/6 |
+
+**The fresh sample does not demonstrate increased extraction coverage.**
+C-242 and C-282 are available under both profiles. C-219, C-223, C-277 and C-323
+remain unavailable after later-publication HTTP 302 responses. These failures
+are counted in the six-case denominator and do not establish publication
+absence. No redirects, retries or replacements were used. There are no parser
+rejections among the two complete fresh pairs; incomplete pairs received no
+complete-pair extraction assessment. Acquisition retained **20 fresh requests
+and 16 source files**. Development reused twelve prior files without requests.
+No model API calls or new legislative findings were generated.
+
+Selection was committed at `d0c2c390d0ce40d85eb065d6a262933b5706ea76` before
+availability lookup or retrieval. Runtime and 23 protected files are bound to
+`6c6a3ebb91905bcb731117953cfff2d5b6a03a68`. The execution record was committed at
+`1f526941beb16be838c281827e0bd6759a3c45cd` before new requests. The fresh source
+inventory was sealed at `26d1f6203a4bdb5370d9bcfe9396d84678158fa5` before fresh
+extraction/output inspection. Protected code was not changed after evaluation.
+The [execution record](../benchmarks/extraction-1.3-2026-12-02/execution.json),
+[run](../benchmarks/extraction-1.3-2026-12-02/run.json),
+[summary](../benchmarks/extraction-1.3-2026-12-02/summary.json) and
+[results](../benchmarks/extraction-1.3-2026-12-02/RESULTS.md) retain these bindings.
+
+### Separate source retention
+
+The development source inventory was sealed at
+`9be175568d131b06b591d54778d5000db300cae6` before its reviewer saw outputs.
+The final frozen-bundle review passes **400 exact source blocks, 650/650
+substantive direct slots, 706 rendered nodes, 137 inline annotations and 104
+projected attributes**. Source wording totals **32,979 code points**. It
+separately accounts for 69 publication-metadata slots, 108 metadata elements and
+45 metadata attributes retained in checked raw XML. Ten semantic mutation
+controls detect their intended error without relying on hash rejection.
+The original exploratory review remains unchanged and a new
+[final report](../benchmarks/extraction-1.3-2026-12-02/retention_review/development-final-review.md)
+binds the actual frozen artifacts. The verifier uses standard-library logic
+and source-derived expectations, without importing production parsing code.
+
+The fresh inventory covers **all six selections, eight XMLs and eight HTMLs,
+1,388 XML elements, 1,106 direct text/tail slots and 218 attributes**. Its SHA-256
+is `e2a4316ae4929f67d0dcd295bff5ca6ca2fb6f005d3a58e8f7b91b30c1f015fb`.
+Every lexical node/text range was reproduced before output inspection. The
+completed [fresh review](../benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation-review.md)
+passes **4,396 source-bound checks** with zero failures. Across the four
+successful source versions it verifies **100 exact reading blocks, 176
+structural nodes, 28 inline annotations and 509 canonical segments**. All 20
+marginal notes, eight heading scopes and six amendment containers preserve
+their ownership and full ancestry. The four incomplete pairs retain null
+retention scores; their partial sources contribute no positive pair result.
+
+The review distinguishes 146 non-whitespace occurrences retained exactly in
+canonical text from 46 identification-metadata occurrences retained only in
+the archived XML. It likewise accounts for 33 canonically annotated attributes
+and 30 metadata/root attributes retained in the archive. No unexplained
+non-whitespace omission was found. Every inspected version preserves its XML
+long title and separate HTML discovery title provenance.
+
+The complete fresh pairs contain no conditional amendment ancestor, nested
+inline wrapper, paragraph marginal note, defined-term annotation, `Ins` element
+or `SectionPiece` block. Those features have zero opportunities in the reviewed
+outputs and remain supported by development/control evidence only. More
+complex retained first readings do not qualify a pair whose later source is
+unavailable.
+
+These are procedurally separate assistant reviews, not independent human,
+legal or production-model qualification. Raw archival recoverability and
+canonical substantive retention are distinct claims.
+
+### Bounded security and record consistency
+
+The [separate review](../benchmarks/extraction-1.3-2026-12-02/security_review/README.md)
+passes **38 parser controls, 12 harness before/after controls and 2 import-origin
+controls**, plus 14 focused test methods in the ordinary suite. Exact default
+boundaries are checked at 2,000,000/2,000,001 XML bytes, depth 64/65, canonical
+code points 100,000/100,001 and tree-parser elements 50,000/50,001. The last is
+not a claim that 50,000 annotations can be fully rendered below the separate
+canonical bound. For 100/200/400 repeated term/insertion pairs, deterministic
+text-helper visits are 919/1,819/3,619. These bounded observations establish no
+universal complexity or attack-resistance rate.
+
+Two concrete intermediate record gaps were reproduced and repaired before
+freeze: an unavailable execution could predate the freeze, and a complete
+fresh acquisition could claim zero requests. Attempt starts/finishes, source
+response times, sequential request timing, execution time and request counts
+now reconcile. Positive controls remain accepted. An import-location guard
+checks that loaded package modules correspond to the protected source tree;
+it does not attest Python, dependencies or loaded bytecode. Exact intermediate
+scripts and observations remain archived. Recorded clocks, Git bindings and
+hashes establish consistency, not authenticated external activity.
+
+### C-318 availability, kept separate
+
+The [separate diagnostic](../benchmarks/extraction-1.3-2026-12-02/availability_c318/README.md)
+retains four bounded direct requests and full raw responses. The selected
+third-reading request redirects to Parliament's error route and was not
+followed. Official LEGISinfo HTML/JSON list only first reading, mark third
+reading incomplete and record that its order was discharged April 30, 2024.
+This supports unavailability on the inspected official surfaces; it does not
+prove absence from every archive or alter the earlier benchmark result.
+
+### Replay and CI
+
+The new offline verifier passes **9 selected pairs, 18 profile outcomes,
+28 retained source files and 7 successful bundles**, with zero network/model
+calls. Both previous six-pair 2/6 scores, all original sources and all old
+runners remain unchanged. The preserved-history wrapper byte-checks **535
+files**, runs the old profile 1.2 benchmark and security checks at merged
+revision `e9c19efec10aff0d03888ab35b5dc976cc0ee1f6`, then reconstructs **13**
+historical bundles with current code. Profile 1.1 retains its separate original
+revision replay. The first implementation CI caught an incorrect attempt to
+run the source-hash-bound old security record on new source code; the pinned
+wrapper corrected that integration without changing any historical evidence.
+
+[Runtime CI 47013997746](https://github.com/Bropdrop/Government-Watch-/actions/runs/47013997746)
+passed on Python 3.11–3.13 at the exact frozen runtime.
+[Outcome CI 47015379202](https://github.com/Bropdrop/Government-Watch-/actions/runs/47015379202)
+also passed at `58e678c310a09703e67396bc0135262c717a651d`. The completed fresh
+output-review gate is included in subsequent workflow runs. Final branch and
+merge checks are recorded through
+[PR #6](https://github.com/Bropdrop/Government-Watch-/pull/6) and its linked
+Actions runs. Local checks or workflow configuration alone do not establish
+a passing remote result at another commit.
+
+```sh
+python -m unittest discover -s tests -v
+python scripts/verify_extraction_v13.py
+python scripts/verify_preserved_extraction.py
+python scripts/verify_historical_extraction.py
+python benchmarks/extraction-1.3-2026-12-02/retention_review/verify_retention.py --mutation-checks
+python benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation_review.py verify-review
+python benchmarks/extraction-1.3-2026-12-02/security_review/reproduce_v13_security.py
+python benchmarks/extraction-1.3-2026-12-02/availability_c318/verify_diagnostic.py
+```
+
+All replay commands require the project's retained files; revision checks need
+complete local Git history. This remains an extraction and source-consistency
+milestone. It does not measure semantic precision/recall, current law, legal
+effect, human accuracy, publisher authentication or general adversarial safety.
+No model API spending or deployment occurred.
+
 ## Milestone 5: version 0.5.0a1
 
 December 2, 2026. **268 offline tests pass locally.** Extraction profile 1.2

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "result": "pass",
+  "scope": "separate_retained_availability_diagnostic_not_benchmark_rescoring",
+  "diagnostic_manifest_sha256": "da2a99d4613822ae51d81ff553d6c61c50bdc2440842d1fa690cf73adbaea82e",
+  "previous_manifest_sha256": "ce2b8190443b056d722a5b7b078077cf88a4594ed3c27d6803d3ae71851f9f32",
+  "previous_result_unchanged": "incomplete; selected later publication HTTP302",
+  "request_count": 4,
+  "retained_body_count": 4,
+  "retained_body_bytes": 191896,
+  "source_hashes": {
+    "third-reading": "d0f4686b67e69d9404c6f9153a9660e805ef08cb273a2bc8354a0b386616b373",
+    "first-reading": "df65291215158fdc1078b57720f2d07bde10b562a99bf9dade6ff9a55309a6cb",
+    "legisinfo": "7294382fea6882af7e30ea008777d742551d74577b8ab881b829cb14e4bb3301",
+    "legisinfo-json": "900a53e9e5fe819b3368e3b63e1c26abf21b24592a68ec8611fedce081c93167"
+  },
+  "third_reading": {
+    "http_status": 302,
+    "redirect_location": "/ErrorPage/Default.aspx?Url=https%3a%2f%2fwww.parl.ca%2fdocumentviewer%2fen%2f44-1%2fbill%2fC-318%2fthird-reading",
+    "destination_class": "official_error_route_not_publication_route",
+    "redirect_followed": false
+  },
+  "first_reading": {
+    "http_status": 200,
+    "same_bytes_as_previous_snapshot": true,
+    "advertised_publication_tabs": [
+      "/documentviewer/en/44-1/bill/C-318/first-reading"
+    ]
+  },
+  "legisinfo": {
+    "bill_id": 12260777,
+    "status": "Bill not proceeded with",
+    "latest_event_datetime_as_recorded": "2024-04-30T10:00:00",
+    "third_reading_completed": false,
+    "third_reading_state": "Not completed",
+    "third_reading_passed_datetime": null,
+    "publications": [
+      {
+        "PublicationId": 12273580,
+        "PublicationTypeNameEn": "First Reading"
+      }
+    ],
+    "note_confirms_order_discharge_under_standing_order_79": true
+  },
+  "interpretation": "The selected third-reading publication was not obtained; the inspected official publication surfaces list only first reading and official status records no completed third reading. This is stronger evidence than the prior HTTP302 alone, not proof about every possible archive.",
+  "network_calls_during_verification": 0,
+  "model_api_calls": 0
+}

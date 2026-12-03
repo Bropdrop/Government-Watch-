@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "run_id": "extraction-1.3-2026-12-02",
+  "baseline_commit": "e9c19efec10aff0d03888ab35b5dc976cc0ee1f6",
+  "selection_method": "Fixed purposive identifiers and first-to-third publication slots selected before availability lookup, retrieval or inspection. The six selections remain even if unavailable or rejected; no replacement.",
+  "development_origin": "Three retained profile 1.2 XML failures from extraction-1.2-2026-12-02. Exact sources and original retrieval records reused.",
+  "evaluation_policy": "Retrieve only after implementation and execution freeze are committed. No protected-code tuning, retry or replacement after evaluation.",
+  "profiles": [
+    "1.2",
+    "1.3"
+  ],
+  "semantic_accuracy_measured": false,
+  "cases": [
+    {
+      "case_id": "r01_c241",
+      "split": "development_recovery",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-241",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": "e01_c241"
+    },
+    {
+      "case_id": "r02_c291",
+      "split": "development_recovery",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-291",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": "e04_c291"
+    },
+    {
+      "case_id": "r03_c320",
+      "split": "development_recovery",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-320",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": "e06_c320"
+    },
+    {
+      "case_id": "e01_c219",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-219",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e02_c223",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-223",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e03_c242",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-242",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e04_c277",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-277",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e05_c282",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-282",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    },
+    {
+      "case_id": "e06_c323",
+      "split": "post_freeze_evaluation",
+      "parliament": 44,
+      "session": 1,
+      "bill_number": "C-323",
+      "language": "en",
+      "old_version": "first-reading",
+      "new_version": "third-reading",
+      "prior_case_id": null
+    }
+  ]
+}

@@ -90,7 +90,7 @@ def _crosscheck(discovery: dict[str, Any], parsed: dict[str, Any], identity: dic
         raise ContractError("Official HTML and XML publication stages disagree")
     page_title = " ".join(discovery["title"].split())
     extraction = parsed["extraction"]
-    if extraction["version"] == "1.2":
+    if extraction["version"] in {"1.2", "1.3"}:
         if (discovery.get("discovery_profile") != "1.2"
                 or not isinstance(discovery.get("publication_title"), str)
                 or _publication_title_key(discovery["publication_title"]) != _publication_title_key(extraction["title"])):
@@ -124,11 +124,16 @@ def _pair(identity: dict[str, Any], versions: dict[str, str], parsed: dict[str, 
         "legislative body; duplicate table of provisions and publication metadata are "
         "documented separately in the extraction record."
     )
-    if profiles in ({"1.1"}, {"1.2"}):
+    if profiles in ({"1.1"}, {"1.2"}, {"1.3"}):
         description += (
             " Canonical text includes explicitly labeled Government Watch XML structure markers "
             "for the rendered block tree, source-block roles and heading levels. These are parser-generated context, "
             "not legislative words; the remaining source-text segments preserve logical XML wording exactly."
+        )
+    if profiles == {"1.3"}:
+        description += (
+            " Separately typed generated annotations retain supported inline tags, parentage, "
+            "exact source-block character spans and checked XML attributes."
         )
     pair = {
         "schema_version": "1.0", "comparison_id": identifier,
@@ -207,7 +212,7 @@ def acquire_pair(*, parliament: int, session: int, bill_number: str,
     for side in ("old", "new"):
         html = transport.fetch(urls[side], kind="html")
         discovery = discover_document(html.raw, urls[side],
-                                      discovery_profile="1.2" if extraction_version == "1.2" else "1.0")
+                                      discovery_profile="1.2" if extraction_version in {"1.2", "1.3"} else "1.0")
         if side == "old" and new_version not in {v["id"] for v in discovery["versions"]}:
             raise ContractError("Requested later publication is not advertised by the official page")
         xml = transport.fetch(discovery["xml_url"], kind="xml")
@@ -230,7 +235,7 @@ def acquire_pair(*, parliament: int, session: int, bill_number: str,
             "extraction": {"file": paths["extraction"], "sha256": _sha(extraction)},
             "extraction_metadata": parsed[side]["extraction"],
         }
-        if extraction_version == "1.2":
+        if extraction_version in {"1.2", "1.3"}:
             sources[side]["discovery"] = discovery
     pair = _pair(identity, versions, parsed)
     manifest = {
@@ -355,7 +360,7 @@ def verify_bundle(directory: str | Path) -> dict[str, Any]:
     for side in ("old", "new"):
         source = manifest["sources"][side]
         expected_keys = {"requested_version", "html", "xml", "text", "extraction", "extraction_metadata"}
-        if profiles[side] == "1.2":
+        if profiles[side] in {"1.2", "1.3"}:
             expected_keys.add("discovery")
         _keys(source, expected_keys,
               "acquisition source")
@@ -363,8 +368,8 @@ def verify_bundle(directory: str | Path) -> dict[str, Any]:
         url = build_document_url(**identity, version=versions[side])
         html = _read_bound(root, f"sources/{side}.html")
         discovery = discover_document(html, url,
-                                      discovery_profile="1.2" if profiles[side] == "1.2" else "1.0")
-        if profiles[side] == "1.2" and canonical_hash(source["discovery"]) != canonical_hash(discovery):
+                                      discovery_profile="1.2" if profiles[side] in {"1.2", "1.3"} else "1.0")
+        if profiles[side] in {"1.2", "1.3"} and canonical_hash(source["discovery"]) != canonical_hash(discovery):
             raise ContractError("Publication discovery record does not reconstruct from retained HTML")
         advertised[side] = {item["id"] for item in discovery["versions"]}
         _verify_transport_record(source["html"], f"sources/{side}.html", html, url)

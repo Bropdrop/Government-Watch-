@@ -19,7 +19,7 @@ parse_bill_xml(
     language: str,
     source_url: str,
     expected_version: str,
-    extraction_version: str = "1.2",
+    extraction_version: str = "1.3",
 ) -> dict
 ```
 
@@ -37,15 +37,15 @@ The return value contains:
   nested amendment instructions remain distinguishable. Offsets are Python
   Unicode code points, start inclusive and end exclusive.
 
-Source-text segments preserve exact logical XML wording. In profiles **1.1/1.2**,
+Source-text segments preserve exact logical XML wording. In profiles **1.1/1.2/1.3**,
 separate structure segments also carry `generated: true`,
 `source_xml_path`, and `structure_role`. Their `kind` is `structure`; their
 `path` ends in a virtual `@structure[role]` location, not an actual XML attribute.
 Their offsets still refer to the canonical input text. These segments make the
 rendered block tree, source-block roles and heading levels visible to the
 analyst as well as to a human inspecting the extraction record. They do not
-claim to preserve page formatting or authenticate the source. Profile 1.2 also
-uses a `definition_continuation` structure role for the supported continued
+claim to preserve page formatting or authenticate the source. Profiles 1.2 and 1.3 also
+use a `definition_continuation` structure role for the supported continued
 definition layout. Its `continues_xml_path` names the associated preceding
 `Definition`; the source path still names the actual `ContinuedDefinition`.
 
@@ -56,15 +56,17 @@ retrieved, or that an outside entity authenticated the downloaded bytes.
 
 ## Extraction profiles and historical reconstruction
 
-New parsing and acquisition default to **1.2**. The optional
-`acquire_pair(..., extraction_version="1.0")` or `"1.1"` API supports explicit historical
+New parsing and acquisition default to **1.3**. The optional
+`acquire_pair(..., extraction_version="1.0")`, `"1.1"` or `"1.2"` API supports explicit historical
 reconstruction; unknown versions or invalid selector types are rejected before
 transport. The CLI uses the current default.
 
-Profiles **1.0 and 1.1** retain their original allowlists, rendering, counts,
+Profiles **1.0, 1.1 and 1.2** retain their original allowlists, rendering, counts,
 conventions and rejection behavior. In particular, the ten saved 1.1 document
 extractions from the preceding coverage benchmark remain exact. The newer
-grammar, continuation relation and additional 1.2 counts are not backported.
+grammar, continuation relation and additional counts are not backported. All
+twelve saved profile 1.2 document extractions from its six successful bundles
+also reproduce exactly. The three retained 1.2 first rejections remain unchanged.
 
 Profile **1.0** retains the original allowlist, rendering, counts, conventions
 and omissions. Its original bundles and the December 2 analysis pilot reproduce
@@ -76,7 +78,7 @@ not make every XML containment distinction visible to an analyst.
 extraction metadata. It then reconstructs and compares the entire extraction
 file, canonical text, metadata and pair. Missing or unsupported profiles fail;
 there is no fallback to a newer parser. A comparison bundle containing **mixed
-1.0/1.1/1.2 profiles is rejected**, even if its component files have consistent
+1.0/1.1/1.2/1.3 profiles is rejected**, even if its component files have consistent
 hashes. This prevents a convention upgrade from masquerading as a bill change.
 
 ## Observed publication versions
@@ -139,7 +141,7 @@ Separate block strings are joined with **two LF characters**, followed by one
 final LF. This convention is explicit and versioned; it does not claim to
 reproduce page layout or raw XML byte positions.
 
-In profiles 1.1 and 1.2, the same source strings are interleaved with stable, explicitly
+In profiles 1.1, 1.2 and 1.3, the same source strings are interleaved with stable, explicitly
 generated structure markers, for example:
 
 ```text
@@ -187,7 +189,7 @@ limit, and cannot be supplied as fake source markup to escape that limit.
 
 **Quotes are exact against the canonical comparison input.** Generated marker
 text is structural context, not parliamentary legislative wording. Every new
-1.1/1.2 pair's scope description and extraction convention make that distinction
+1.1/1.2/1.3 pair's scope description and extraction convention make that distinction
 explicit. Source-text segments retain their original logical wording and XML
 paths for inspection; the raw XML is also retained in an acquisition bundle.
 
@@ -312,6 +314,102 @@ be injected by splitting that prefix across the newly supported inline forms.
 Profile 1.2 adds `clauses` and `continued_definitions` counts. Historical
 profiles retain their original count dictionaries and text conventions.
 
+## Observed profile 1.3 additions
+
+The retained C-241, C-291 and C-320 first/third-publication failures are
+development cases. Their sources and previous outcomes remain in
+[`benchmarks/extraction-1.2-2026-12-02/`](../benchmarks/extraction-1.2-2026-12-02/).
+Recovering these known failures does not revise that evaluation's 2/6 result or
+establish coverage on new sources. C-318's incomplete retrieval is a separate
+availability investigation, with no parser change or redirected transport
+implied by this grammar extension.
+
+| Observed form | Profile 1.3 treatment |
+| --- | --- |
+| `Paragraph/MarginalNote` | Allow one optional note before the required `Label`, then `Text`. Preserve its exact wording, marginal-note role and enclosing paragraph. Duplicate or later notes fail. |
+| `MarginalNote/DefinedTermEn` | Preserve both the note's block role and the term's inline role; do not convert it to operative wording or a definition reference. |
+| `DefinedTermEn/Ins`, `DefinitionRef/Ins` | Preserve contiguous block wording and record the term/reference and nested insertion as distinct, source-bound annotations. `Ins` remains a leaf; unknown, recursive and deletion markup fail. |
+| `XRefExternal reference-type="standard"` | Permit exactly `act` or `standard` and retain the value in visible generated context and annotation metadata. A missing type or any other value fails under 1.3. No external reference is fetched. |
+| `Paragraph/AmendedText` | After optional note, required label and required text, allow exactly one trailing amendment container or the existing sequence of subparagraphs. Mixed subparagraph/amendment suffixes, repeated amendments and reordered children fail. |
+
+The nested replacement remains inside its paragraph's generated begin/end
+markers. In C-320 this retains the relationship between the conditional
+subsection, the paragraph instruction and its replacement. Moving the amendment
+to a sibling under the subsection changes canonical context even if the ordered
+source words are identical. This records XML scope, not a legal determination
+of whether a condition has been satisfied.
+
+`DefinedTermEn`, `DefinitionRef`, `Ins` and `XRefExternal` must contain nonempty,
+non-whitespace decoded text in profile 1.3. Surrounding populated wording does
+not make an empty semantic annotation acceptable. All former profile rules,
+including continuation association, fragment families and unsupported content
+rejection, remain in force.
+
+### Inline spans and attributes
+
+Each source text block remains a single unchanged, contiguous source segment.
+For each inline descendant, profile 1.3 then emits a generated
+`inline_annotation` segment after that source segment and before the block's
+closing marker. The records follow XML preorder. For example,
+`é😀<DefinedTermEn>a<Ins>&amp;β</Ins>z</DefinedTermEn>!` retains the exact decoded
+source block `é😀a&βz!`, followed by:
+
+```text
+[[Government Watch XML: inline 1 DefinedTermEn parent=0 chars=2:6]]
+
+[[Government Watch XML: inline 2 Ins parent=1 chars=3:5]]
+```
+
+The markers describe these fields:
+
+| Field | Meaning |
+| --- | --- |
+| `source_xml_path` | Exact path of the annotated inline element. |
+| `source_block_xml_path` | Path of the complete source segment that contains it. |
+| `inline_tag` | Checked XML element name, such as `DefinedTermEn`, `DefinitionRef` or `Ins`. |
+| `inline_ordinal` | One-based preorder number within this source block. |
+| `inline_parent_ordinal` | Ordinal of its immediate inline parent; zero means the source block itself. |
+| `source_start`, `source_end` | Half-open decoded Unicode-code-point span relative to the source block, excluding the inline element's own tail. |
+| `annotation_attributes` | All permitted attributes on that inline element, with exact values. |
+
+The segment's ordinary `start` and `end` still locate the **generated marker**
+in the canonical document. They are different coordinate systems from
+`source_start`/`source_end`. Ranges refer to logical XML text after standard XML
+entity and line-ending processing, not raw XML bytes or rendered-page pixels.
+
+Every supported inline node is represented, including presentation wrappers,
+historical-note text and zero-length `PageBreak` markers. A reference's marker
+also includes its checked attribute, for example
+`reference-type=standard`. Parent ordinals distinguish a nested insertion from
+an adjacent insertion with the same words. Code-point spans distinguish equal
+terms at different positions without searching for text matches. Both the
+markers and their metadata preserve these distinctions.
+
+Rendered block attributes receive their own generated `block_attributes`
+segment immediately after the block's opening/heading/relation markers. Its
+`annotation_attributes` dictionary contains every checked attribute on that
+rendered block. For example:
+
+```text
+[[Government Watch XML: attributes AmendedText change=ins]]
+```
+
+This retains source annotations, including insertion, heading and formatting
+attributes. It does not classify all annotation or formatting changes as
+substantive legislative changes. The interpretation layer still needs separate
+qualification. Non-rendered publication metadata remains separately represented
+according to the existing omission rules.
+
+All these segments use the existing reserved marker prefix. Encoded or split
+source impersonations reject before rendering. Generated annotations count
+against the same 100,000-character canonical limit; an input with acceptable
+raw bytes can therefore fail because its explicit context is too large.
+Inline-span traversal reads each text and tail once, using preorder ordinals
+rather than repeated subtree scans or repeated-word searches. The existing
+depth, element and byte limits apply before annotation generation. Profile 1.3
+adds `inline_annotations` and `block_attribute_annotations` counts; historical
+profiles gain neither these fields nor their markers.
+
 ## Supported boundary and rejection behavior
 
 The current allowlist covers only the observed English House publication
@@ -407,3 +505,14 @@ forgery through the new continuation/inline branches. A deterministic operation
 count also checks that large bounded definition fragments do not cause pairwise
 sibling-term scans before the canonical-size rejection; it uses no timing
 threshold.
+
+The twenty profile 1.3 regression tests cover all six development XMLs and the
+twelve exact historical 1.2 document outputs; unchanged historical first
+rejections; paragraph-note placement, duplicate labels and amendment ordering;
+defined-term/reference/insertion distinctions; Unicode/entity/tail spans and
+repeated words; explicit external-reference values; nested amendment scope;
+empty/unknown/recursive markup; attribute and marker impersonation; the exact
+100,000/100,001 canonical-character and depth-64/65 boundaries; and an
+element-count boundary containing one hundred inline annotations. Positive
+controls accompany rejection cases. These bounded checks are not a general
+security guarantee or a semantic-accuracy result.

@@ -1,0 +1,518 @@
+{
+  "schema_version": "1.0",
+  "scope": "bounded_offline_parser_and_record_consistency_controls",
+  "parser_controls": [
+    {
+      "id": "unicode_repeated_terms_nested_insertion_zero_width_pagebreak",
+      "expected": "accepted",
+      "observed": "accepted",
+      "input_sha256": "342212921155e701bdebc6d03a9b8b22dca6983820fdab0b7bc933a6bc8c6854",
+      "canonical_sha256": "a888b2f43b000e6b8575e68cbeac8c950c09c1c79ae4196182cd3d7cadfd7694",
+      "canonical_codepoints": 1279,
+      "source_sequence_sha256": "aa30d9b2c6f165acb8072fbfdd362535978e52019d4161504b67efafbb90c44c",
+      "inline_annotation_count": 5
+    },
+    {
+      "id": "insertion_relocation_same_repeated_word",
+      "expected": "distinct_context_same_wording",
+      "observed": "distinct_context_same_wording",
+      "left_input_sha256": "71ffc5b50a17e59488c4cc9621247d8909db27413d1b469a2b783b7d026a8fe7",
+      "right_input_sha256": "f16c67a2a60418f7a28989a22417b4628714d1f3f7b35733929566d63660f7d6",
+      "left_canonical_sha256": "40fcb8eafbcd3cb4aa46d5d84d69097ad569e9fab7b7adc7b82fd987939be56f",
+      "right_canonical_sha256": "d21ae6fa096c134ea241b329c969b979f534186eff11f4ad9f0c08a7f7401fd4"
+    },
+    {
+      "id": "nested_vs_adjacent_insertion_same_words",
+      "expected": "distinct_context_same_wording",
+      "observed": "distinct_context_same_wording",
+      "left_input_sha256": "5541054748c02fe9e0de011b2fb56c9155f14f7d6ab699a811191b4a31354223",
+      "right_input_sha256": "20ad803df2f1c4ace5102ce52d79cd76beebcbb90f4c58b89d1a02951016889a",
+      "left_canonical_sha256": "22845e222216f1d6bc0603891c2b7490b2afc93ca0c6d4ff40f8b839bcf4f14b",
+      "right_canonical_sha256": "2ec3018dbce8c5afd655c72d1d2cd64b37fd42f497a37b236a3614b82c562766"
+    },
+    {
+      "id": "defined_term_vs_reference_same_words",
+      "expected": "distinct_context_same_wording",
+      "observed": "distinct_context_same_wording",
+      "left_input_sha256": "4f5e24ecacb31265f21ec1bc3373a7e1cf54c08047250d9e06c685c283d630f9",
+      "right_input_sha256": "06f505fa2d007efd04144d36b98f25b79c880e750babdaef0e5195399ec0de0e",
+      "left_canonical_sha256": "81d3b20e9a5367c8123cd3d86e9ebc2b4c2d722d5a865160ee0cadcf110f8cbe",
+      "right_canonical_sha256": "415ba07525f3a9c9fde2da73993a6906f5dd9e31d5e99a7a41e0150f4257d13d"
+    },
+    {
+      "id": "external_reference_type_distinguished",
+      "expected": "distinct_context_same_wording",
+      "observed": "distinct_context_same_wording",
+      "left_input_sha256": "818991544be5574fea93089f00715335b691f60ef7c016136424ed885bd6cba3",
+      "right_input_sha256": "35536f61ec27107eb639d6959ffcd8833ced8e2e473123bbde3f2e0654b1b6ca",
+      "left_canonical_sha256": "2c12cafaf7f3f81a901bdffe9e531dd0d6982481ba43d56e6bc1613a2bf55f34",
+      "right_canonical_sha256": "45b16cd3a2ad2f5371fbbaf01e187f28823329df426b3ac1ee5ace5d3b6db583"
+    },
+    {
+      "id": "block_insertion_attribute_distinguished",
+      "expected": "distinct_context_same_wording",
+      "observed": "distinct_context_same_wording",
+      "left_input_sha256": "0d9350f4ebb48606b1f8af25711d485dbdc76547c5fb3f42c5c96782d594b80d",
+      "right_input_sha256": "2760fced0aace96b60ece1ccb7f04b7698641c715c68fa5f75dcd122b2903dba",
+      "left_canonical_sha256": "05d338bdf19423ddfd89f600fa86fecb95c54306bc58f23156af72c35296ddcf",
+      "right_canonical_sha256": "b8bf1050d5159fd3faebdea8a60ee3edc8ea61163bce7fb43274d0d3c5f8a053"
+    },
+    {
+      "id": "leading_paragraph_note_with_nested_term_insertion",
+      "expected": "accepted",
+      "observed": "accepted",
+      "input_sha256": "eebc3584e68512955411e0271599b57469e15c9de2d45f83b2adde9a2f4b66f6",
+      "canonical_sha256": "34ebf90a6937569f4121c49cbc9a78fed23bf9e7f477c96df9042a7fcb583974",
+      "canonical_codepoints": 1417,
+      "source_sequence_sha256": "465f114a443551b186ca5d883d56594c65010c6f8171e341df41c4fb82a48757",
+      "inline_annotation_count": 2
+    },
+    {
+      "id": "duplicate_note",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "e5829369b61139d6e8405e2f7939b1f4ea87e0d18986fdaa7c91d81aa5e19b15",
+      "reason": "Official bill XML: unsupported paragraph marginal note, label, text, or amendment order"
+    },
+    {
+      "id": "note_after_label",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "312a081cdcab6d0595a04fcf9dbf54995254edba3268022cfe727efae564fbd0",
+      "reason": "Official bill XML: unsupported paragraph marginal note, label, text, or amendment order"
+    },
+    {
+      "id": "note_after_text",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "8dbfe356bd4d235c0c7cc49c3475908c52f2ba1c7c8065fa4f0197442e662f5b",
+      "reason": "Official bill XML: unsupported paragraph marginal note, label, text, or amendment order"
+    },
+    {
+      "id": "duplicate_paragraph_text",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "d0c1a8ceed453c86103738fb6036a149d64d10f94f9197015130d3a7e3480bbb",
+      "reason": "Official bill XML: unsupported paragraph marginal note, label, text, or amendment order"
+    },
+    {
+      "id": "nested_amendment_cannot_escape_condition",
+      "expected": "distinct_context_same_wording",
+      "observed": "distinct_context_same_wording",
+      "left_input_sha256": "46a0d15a454193910fc07c247d3ce4137b29329d47a756ee4b4dd55d352b7341",
+      "right_input_sha256": "7f1802eee7641ce4dcfe2e2ce5ee0a1cd2d9f0b0bea77d0cd0f0e8f783059b45",
+      "left_canonical_sha256": "c1d98b46e8c6064c12aeb1bc303e55cbb6fd7b4e8b1189b750cf381635a079bc",
+      "right_canonical_sha256": "4249a079e384014d7643d2711bda6f66de1638604889d269d07cdf8de5d03d67"
+    },
+    {
+      "id": "duplicate_amendment",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "989a98109269d942d448d292bf02be19175902769505dbb7088995a6d1e78aeb",
+      "reason": "Official bill XML: unsupported paragraph marginal note, label, text, or amendment order"
+    },
+    {
+      "id": "mixed_subparagraph_amendment",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "ab1611989c2ee9413ed2bf4440c0e26915223aaad207b02a844ee41bf8269ae7",
+      "reason": "Official bill XML: unsupported paragraph marginal note, label, text, or amendment order"
+    },
+    {
+      "id": "amendment_before_condition",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "695a656c1e88cca084c35fd7c32e8417593bef0b10659de8600744eca82ae727",
+      "reason": "Official bill XML: unsupported paragraph marginal note, label, text, or amendment order"
+    },
+    {
+      "id": "term_with_nested_reference",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "4e090824eb548c711046716a7935429e955080f9dc6563dead9913c7e9f3d1a6",
+      "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content"
+    },
+    {
+      "id": "insertion_with_nested_term",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "f94b68622883255874d2b3a3459f938a55430fefb528063763039a9d0eef4c99",
+      "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content"
+    },
+    {
+      "id": "nested_insertions",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "c24edf70167c3310dffa72826feaa9f135a1e5d75da4595b9b442bcf4c412be3",
+      "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content"
+    },
+    {
+      "id": "empty_insertion",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "61f39ede51c361ff25f5442ea0fc3666162aeca7e442838813a7fdaaa11d220b",
+      "reason": "Official bill XML: empty term, insertion, or external-reference annotation"
+    },
+    {
+      "id": "empty_defined_term",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "7ce910398fba6f6101ddea5a0f9393df8de6cebd153327c1f61de6f6101d68c1",
+      "reason": "Official bill XML: empty term, insertion, or external-reference annotation"
+    },
+    {
+      "id": "empty_definition_reference",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "93bb24837dc521bce69a06853c2b2f46f45025d1183e83687a9db9a578bec34b",
+      "reason": "Official bill XML: empty term, insertion, or external-reference annotation"
+    },
+    {
+      "id": "missing_external_type",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "234322dc5bd2c2595bf6994e98496bb273fd6a785ecfb47d02e4dbab9a0243f5",
+      "reason": "Official bill XML: external-reference type is required by this extraction profile"
+    },
+    {
+      "id": "unknown_external_type",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "2f3ed76ef525c60abb9b4ee7668b9c288c45e7a0986e56f9c2a1c2d51fe060ae",
+      "reason": "Official bill XML: unsupported attribute value or publication stage"
+    },
+    {
+      "id": "external_reference_url_attribute",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "0141c036ad1bb1bc7b4e1f43d5e7564bd56867c37f2af8e5eead59f9b0adfaba",
+      "reason": "Official bill XML: unsupported attribute; extraction stopped to avoid losing meaning"
+    },
+    {
+      "id": "deletion_in_term",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "0319c6822452929f50e2204efc3bdce21058fb2bc16084e3004b740b38987e49",
+      "reason": "Official bill XML: unsupported parent-child structure; extraction stopped to avoid losing content"
+    },
+    {
+      "id": "reserved_marker_across_inline_boundaries",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "d47da98267f5e263a0965c8aed8c5b45a1223cb3e83ddf0c5569bde476c1c7b5",
+      "reason": "Official bill XML: source text collides with reserved structural context markers"
+    },
+    {
+      "id": "reserved_marker_entity_encoded",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "ece3d70a9cefde6240e80cc99a10d85f877fe8e7895b31c320ffa62a09a4ffdf",
+      "reason": "Official bill XML: source text collides with reserved structural context markers"
+    },
+    {
+      "id": "default_byte_limit_exact_2000000",
+      "expected": "accepted",
+      "observed": "accepted",
+      "input_sha256": "8e53e9f9d978b88b3888ef2e5d5c48c1247b57f2d8c123404f03b6b352a52ba7",
+      "canonical_sha256": "05d338bdf19423ddfd89f600fa86fecb95c54306bc58f23156af72c35296ddcf",
+      "canonical_codepoints": 934,
+      "source_sequence_sha256": "f5c6678b59f388017b956909e6675eae0ea7d67ba5d31147f1bb63d9785f4f35",
+      "inline_annotation_count": 0
+    },
+    {
+      "id": "default_byte_limit_plus_one",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "a048745151900ef4bb41f656cdc911fb21695cd2b2aac7f3cc8b6bd530410166",
+      "reason": "Official bill XML: empty, invalid, or oversized input"
+    },
+    {
+      "id": "default_depth_limit_exact_64",
+      "expected": "accepted",
+      "observed": "accepted",
+      "input_sha256": "5e9dee381b416af971da6d405bc5e1666b98609f110d72177af923e634ae5f29",
+      "canonical_sha256": "6c780d6de0489aa187dd8770c664eac3dcc58a9ef370eaa4dbe329f56398b54f",
+      "canonical_codepoints": 10924,
+      "source_sequence_sha256": "05ba23eeca54fadd250f9b9bf69940466f1fa59f4ffd2b8ccbe2fa0582991a0d",
+      "inline_annotation_count": 0
+    },
+    {
+      "id": "default_depth_limit_plus_one",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "6395ee89c8643cfb4ee7d10c66ecb66d38db1c4a257f65093c419f10318388c0",
+      "reason": "Official bill XML: XML resource limit exceeded"
+    },
+    {
+      "id": "default_canonical_limit_exact_100000",
+      "expected": "accepted",
+      "observed": "accepted",
+      "input_sha256": "a62c2d3c573fb9df7c77e52809c2391cc01162783bbba4e4b8988730ca5539e0",
+      "canonical_sha256": "002998b7903c89ab0c77d11c2489e0e911a68396dce7b75808a2b2b4b0d5b174",
+      "canonical_codepoints": 100000,
+      "source_sequence_sha256": "cc92540479b9693d175b7d8701f367df7437ae923e9893d95a0055778562d4de",
+      "inline_annotation_count": 0
+    },
+    {
+      "id": "default_canonical_limit_plus_one",
+      "expected": "rejected",
+      "observed": "rejected",
+      "input_sha256": "cfc76fa1fa826b5188d3e04386567e4b606ff576fcc650a2095d80b74e1e3920",
+      "reason": "Official bill XML: canonical text exceeds the supported comparison size"
+    },
+    {
+      "id": "default_element_parser_limit_exact_50000",
+      "expected": "tree_accepted",
+      "observed": "tree_accepted",
+      "input_sha256": "dc6df57ad8f53015c6acc8d5f8c6bd9334d8b3c8c044a29fac30e315afc4308a",
+      "elements": 50000,
+      "scope": "XML tree parser only"
+    },
+    {
+      "id": "default_element_parser_limit_plus_one",
+      "expected": "rejected",
+      "observed": "rejected",
+      "reason": "Official bill XML: XML resource limit exceeded"
+    },
+    {
+      "id": "bounded_inline_scaling_100",
+      "expected": "accepted",
+      "observed": "accepted",
+      "input_sha256": "f625081a644f1f9122254fb2dced28a667b97a0eb48e5ec46282033a32daa3d2",
+      "pairs": 100,
+      "inline_annotations": 200,
+      "text_subtree_element_visits": 919,
+      "canonical_codepoints": 14950
+    },
+    {
+      "id": "bounded_inline_scaling_200",
+      "expected": "accepted",
+      "observed": "accepted",
+      "input_sha256": "3572bfcddf421ac4e2609b7a8489650970705f1a17624d604f7613d99ba3f354",
+      "pairs": 200,
+      "inline_annotations": 400,
+      "text_subtree_element_visits": 1819,
+      "canonical_codepoints": 29350
+    },
+    {
+      "id": "bounded_inline_scaling_400",
+      "expected": "accepted",
+      "observed": "accepted",
+      "input_sha256": "e07dfd84fa2f44229001d9fe6cc72c2590c72cbe2d444d61b2d9b44ba08dd63c",
+      "pairs": 400,
+      "inline_annotations": 800,
+      "text_subtree_element_visits": 3619,
+      "canonical_codepoints": 58150
+    }
+  ],
+  "harness_controls": [
+    {
+      "id": "failed_before_freeze",
+      "before": {
+        "status": "accepted",
+        "profile_statuses": {
+          "1.2": "unavailable",
+          "1.3": "unavailable"
+        }
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "Recorded evaluation execution predates the committed freeze"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "downloaded_zero_requests",
+      "before": {
+        "status": "accepted",
+        "source_status": "downloaded",
+        "declared_network_requests": 0,
+        "retained_documents": 4
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "Fresh source request count does not account for retained documents"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "failed_zero_requests",
+      "before": {
+        "status": "accepted",
+        "source_status": "incomplete",
+        "declared_network_requests": 0,
+        "retained_documents": 0
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "Fresh source request count does not account for retained documents"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "failed_reversed_attempt_interval",
+      "before": {
+        "status": "accepted",
+        "source_status": "incomplete",
+        "declared_network_requests": 2,
+        "retained_documents": 0
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "Evaluation request attempt predates freeze or has reversed times"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "downloaded_outside_attempt_interval",
+      "before": {
+        "status": "accepted",
+        "source_status": "downloaded",
+        "declared_network_requests": 4,
+        "retained_documents": 4
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "Source retrieval is outside its recorded request attempt"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "failed_before_attempt_finished",
+      "before": {
+        "status": "accepted",
+        "profile_statuses": {
+          "1.2": "unavailable",
+          "1.3": "unavailable"
+        }
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "Recorded evaluation execution predates a completed source attempt"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "failed_missing_attempt_metadata",
+      "before": {
+        "status": "accepted",
+        "source_status": "incomplete",
+        "declared_network_requests": 2,
+        "retained_documents": 0
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "A recorded UTC timestamp is required"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "failed_overlapping_side_attempts",
+      "before": {
+        "status": "accepted",
+        "source_status": "incomplete",
+        "declared_network_requests": 2,
+        "retained_documents": 0
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "Selected publication requests must retain sequential timing"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "missing_before_freeze",
+      "before": {
+        "status": "accepted",
+        "profile_statuses": {
+          "1.2": "unavailable",
+          "1.3": "unavailable"
+        }
+      },
+      "after": {
+        "status": "rejected",
+        "reason": "Recorded evaluation execution predates the committed freeze"
+      },
+      "positive_control": false
+    },
+    {
+      "id": "failed_after_attempt",
+      "before": {
+        "status": "accepted",
+        "profile_statuses": {
+          "1.2": "unavailable",
+          "1.3": "unavailable"
+        }
+      },
+      "after": {
+        "status": "accepted",
+        "profile_statuses": {
+          "1.2": "unavailable",
+          "1.3": "unavailable"
+        }
+      },
+      "positive_control": true
+    },
+    {
+      "id": "downloaded_two_requests",
+      "before": {
+        "status": "accepted",
+        "source_status": "downloaded",
+        "declared_network_requests": 4,
+        "retained_documents": 4
+      },
+      "after": {
+        "status": "accepted",
+        "source_status": "downloaded",
+        "declared_network_requests": 4,
+        "retained_documents": 4
+      },
+      "positive_control": true
+    },
+    {
+      "id": "missing_after_freeze",
+      "before": {
+        "status": "accepted",
+        "profile_statuses": {
+          "1.2": "unavailable",
+          "1.3": "unavailable"
+        }
+      },
+      "after": {
+        "status": "accepted",
+        "profile_statuses": {
+          "1.2": "unavailable",
+          "1.3": "unavailable"
+        }
+      },
+      "positive_control": true
+    }
+  ],
+  "import_origin_controls": [
+    {
+      "id": "matching_imported_package_source_location",
+      "expected": "accepted",
+      "observed": "accepted"
+    },
+    {
+      "id": "mismatched_imported_module_source_location",
+      "expected": "rejected",
+      "observed": "rejected",
+      "reason": "Runtime import origin differs from the protected source tree"
+    }
+  ],
+  "network_calls": 0,
+  "model_api_calls": 0,
+  "source_sha256": {
+    "src/government_watch/parliament_xml.py": "6e33e136da9eb5c9d2aeeadaa6a2524866db9983d33953c50d2c4e75f29ce5a2",
+    "scripts/benchmark_extraction_v13.py": "0f53085917709553104bc22cf5d1c4f0869e092267d6ff78e11a627407dc4c39",
+    "scripts/fetch_extraction_v13_sources.py": "b6c78e6709f2eae70dedd32bcac019e5a05622090074f1740bee1784490d8c6e",
+    "scripts/verify_extraction_v13.py": "9d103d20cfa2696cb2e7109db7c06f6483c2582ecbe065a4e3c5632a344d67bb",
+    "scripts/verify_preserved_extraction.py": "2cd5949c256b67a951a11304a13d09e78d9e2e903bf3806bcdea2853b2ce4540"
+  },
+  "archive_sha256": {
+    "before_binding_benchmark.py": "6f00fe378ae72c0b3ec2f4f3a85456293b5941d24acecc6a3eb2160d55d90690",
+    "before_binding_fetch.py": "153555165cc30c959ba3de433c78a790775c64b93604dd2607be0fd82387c975",
+    "before_import_origin_guard_results.json": "3615c9d5b97ef4709f08c811a59deaaac4da6d7f697e72967b25e1e1ed6da4ee"
+  }
+}
