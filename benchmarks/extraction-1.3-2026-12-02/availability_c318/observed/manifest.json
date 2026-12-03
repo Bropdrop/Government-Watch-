@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "kind": "separate_c318_publication_availability_diagnostic",
+  "started_at_utc": "2026-12-03T01:30:45.805890+00:00",
+  "boundaries": {
+    "maximum_requests": 4,
+    "maximum_body_bytes_per_response": 2000000,
+    "network_operation_timeout_seconds": 20,
+    "automatic_redirects": false,
+    "automatic_retries": false,
+    "model_api_calls": 0,
+    "all_response_bodies_are_diagnostic_evidence_not_accepted_publications": true,
+    "timeout_is_not_a_total_wall_clock_guarantee": true
+  },
+  "requests": [
+    {
+      "id": "third-reading",
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/third-reading",
+      "started_at_utc": "2026-12-03T01:30:45.805922+00:00",
+      "http_status": 302,
+      "response_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/third-reading",
+      "reason": "Found",
+      "headers": [
+        [
+          "date",
+          "Thu, 03 Dec 2026 01:30:52 GMT"
+        ],
+        [
+          "content-type",
+          "text/html; charset=utf-8"
+        ],
+        [
+          "server",
+          "envoy"
+        ],
+        [
+          "access-control-expose-headers",
+          "Request-Context"
+        ],
+        [
+          "cache-control",
+          "private"
+        ],
+        [
+          "location",
+          "/ErrorPage/Default.aspx?Url=https%3a%2f%2fwww.parl.ca%2fdocumentviewer%2fen%2f44-1%2fbill%2fC-318%2fthird-reading"
+        ],
+        [
+          "set-cookie",
+          "language=en; expires=Fri, 03-Dec-2027 01:30:51 GMT; path=/; HttpOnly"
+        ],
+        [
+          "x-aspnetmvc-version",
+          "5.3"
+        ],
+        [
+          "x-aspnet-version",
+          "4.0.30319"
+        ],
+        [
+          "request-context",
+          "appId=cid-v1:87272453-c708-4716-96f1-343a284a6ce0"
+        ],
+        [
+          "x-powered-by",
+          "ASP.NET"
+        ],
+        [
+          "x-envoy-upstream-service-time",
+          "180"
+        ],
+        [
+          "connection",
+          "close"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "redirect_location": "/ErrorPage/Default.aspx?Url=https%3a%2f%2fwww.parl.ca%2fdocumentviewer%2fen%2f44-1%2fbill%2fC-318%2fthird-reading",
+      "body_file": "sources/third-reading.html",
+      "body_bytes": 230,
+      "body_sha256": "d0f4686b67e69d9404c6f9153a9660e805ef08cb273a2bc8354a0b386616b373",
+      "body_complete": true,
+      "body_limit_exceeded": false,
+      "finished_at_utc": "2026-12-03T01:30:52.086029+00:00"
+    },
+    {
+      "id": "first-reading",
+      "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/first-reading",
+      "started_at_utc": "2026-12-03T01:30:52.086523+00:00",
+      "http_status": 200,
+      "response_url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-318/first-reading",
+      "reason": "OK",
+      "headers": [
+        [
+          "date",
+          "Thu, 03 Dec 2026 01:30:55 GMT"
+        ],
+        [
+          "content-type",
+          "text/html; charset=utf-8"
+        ],
+        [
+          "content-length",
+          "109470"
+        ],
+        [
+          "server",
+          "envoy"
+        ],
+        [
+          "access-control-expose-headers",
+          "Request-Context"
+        ],
+        [
+          "cache-control",
+          "private"
+        ],
+        [
+          "set-cookie",
+          "language=en; expires=Fri, 03-Dec-2027 01:30:55 GMT; path=/; HttpOnly"
+        ],
+        [
+          "x-aspnetmvc-version",
+          "5.3"
+        ],
+        [
+          "x-aspnet-version",
+          "4.0.30319"
+        ],
+        [
+          "request-context",
+          "appId=cid-v1:87272453-c708-4716-96f1-343a284a6ce0"
+        ],
+        [
+          "x-powered-by",
+          "ASP.NET"
+        ],
+        [
+          "x-envoy-upstream-service-time",
+          "165"
+        ],
+        [
+          "connection",
+          "close"
+        ]
+      ],
+      "redirect_location": null,
+      "body_file": "sources/first-reading.html",
+      "body_bytes": 109470,
+      "body_sha256": "df65291215158fdc1078b57720f2d07bde10b562a99bf9dade6ff9a55309a6cb",
+      "body_complete": true,
+      "body_limit_exceeded": false,
+      "finished_at_utc": "2026-12-03T01:30:56.078150+00:00"
+    },
+    {
+      "id": "legisinfo",
+      "url": "https://www.parl.ca/legisinfo/en/bill/44-1/c-318",
+      "started_at_utc": "2026-12-03T01:30:56.078458+00:00",
+      "http_status": 200,
+      "response_url": "https://www.parl.ca/legisinfo/en/bill/44-1/c-318",
+      "reason": "OK",
+      "headers": [
+        [
+          "date",
+          "Thu, 03 Dec 2026 01:30:59 GMT"
+        ],
+        [
+          "content-type",
+          "text/html; charset=utf-8"
+        ],
+        [
+          "server",
+          "envoy"
+        ],
+        [
+          "request-context",
+          "appId=cid-v1:41932c10-c91b-44ff-a846-1dc47a7d7ae2"
+        ],
+        [
+          "x-envoy-upstream-service-time",
+          "221"
+        ],
+        [
+          "connection",
+          "close"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ]
+      ],
+      "redirect_location": null,
+      "body_file": "sources/legisinfo.html",
+      "body_bytes": 49604,
+      "body_sha256": "7294382fea6882af7e30ea008777d742551d74577b8ab881b829cb14e4bb3301",
+      "body_complete": true,
+      "body_limit_exceeded": false,
+      "finished_at_utc": "2026-12-03T01:30:59.562531+00:00"
+    },
+    {
+      "id": "legisinfo-json",
+      "url": "https://www.parl.ca/legisinfo/en/bill/44-1/c-318/json",
+      "started_at_utc": "2026-12-03T01:30:59.562932+00:00",
+      "http_status": 200,
+      "response_url": "https://www.parl.ca/legisinfo/en/bill/44-1/c-318/json",
+      "reason": "OK",
+      "headers": [
+        [
+          "date",
+          "Thu, 03 Dec 2026 01:31:02 GMT"
+        ],
+        [
+          "content-type",
+          "text/json; charset=utf-8"
+        ],
+        [
+          "content-length",
+          "32592"
+        ],
+        [
+          "server",
+          "envoy"
+        ],
+        [
+          "request-context",
+          "appId=cid-v1:41932c10-c91b-44ff-a846-1dc47a7d7ae2"
+        ],
+        [
+          "content-disposition",
+          "attachment; filename=download.json; filename*=UTF-8''download.json"
+        ],
+        [
+          "x-envoy-upstream-service-time",
+          "67"
+        ],
+        [
+          "connection",
+          "close"
+        ]
+      ],
+      "redirect_location": null,
+      "body_file": "sources/legisinfo-json.json",
+      "body_bytes": 32592,
+      "body_sha256": "900a53e9e5fe819b3368e3b63e1c26abf21b24592a68ec8611fedce081c93167",
+      "body_complete": true,
+      "body_limit_exceeded": false,
+      "finished_at_utc": "2026-12-03T01:31:02.886139+00:00"
+    }
+  ],
+  "network_requests": 4,
+  "finished_at_utc": "2026-12-03T01:31:02.886456+00:00"
+}

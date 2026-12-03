@@ -49,8 +49,8 @@ jobs:
         run: python benchmarks/extraction-2026-12-02/retention_review/evaluation_verify_retention.py
       - name: Reproduce structural collisions and their repaired distinctions
         run: python benchmarks/extraction-2026-12-02/security_review/reproduce_structural_probes.py
-      - name: Replay the frozen extraction profile 1.2 comparison
-        run: python scripts/verify_extraction_v12.py
+      - name: Preserve all earlier records and replay profile 1.2 at its original revision
+        run: python scripts/verify_preserved_extraction.py
       - name: Check profile 1.2 development source retention
         run: python benchmarks/extraction-1.2-2026-12-02/retention_review/development_verify_retention.py
       - name: Check profile 1.2 sealed evaluation source retention

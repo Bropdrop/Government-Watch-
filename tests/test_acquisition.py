@@ -87,7 +87,7 @@ class AcquisitionTests(unittest.TestCase):
             modern = create_bundle(Path(temp) / "modern")
             legacy = create_bundle(Path(temp) / "legacy", extraction_version="1.0")
             for side in ("old", "new"):
-                self.assertEqual(modern["manifest"]["sources"][side]["extraction_metadata"]["version"], "1.2")
+                self.assertEqual(modern["manifest"]["sources"][side]["extraction_metadata"]["version"], "1.3")
                 self.assertEqual(legacy["manifest"]["sources"][side]["extraction_metadata"]["version"], "1.0")
                 self.assertNotEqual(modern["pair"][side]["text"], legacy["pair"][side]["text"])
                 self.assertIn("[[Government Watch XML:", modern["pair"][side]["text"])

@@ -20,8 +20,8 @@ from .contracts import ContractError
 
 
 METHOD = "parliament_bill_xml"
-EXTRACTION_VERSION = "1.2"
-SUPPORTED_EXTRACTION_VERSIONS = frozenset({"1.0", "1.1", "1.2"})
+EXTRACTION_VERSION = "1.3"
+SUPPORTED_EXTRACTION_VERSIONS = frozenset({"1.0", "1.1", "1.2", "1.3"})
 MAX_BYTES = 2_000_000
 MAX_DEPTH = 64
 MAX_ELEMENTS = 50_000
@@ -171,6 +171,19 @@ ATTRIBUTES_1_2["Provision"]["pointsize"] = {"10"}
 ATTRIBUTES_1_2["AmendedText"] = {"change": {"ins"}}
 ATTRIBUTES_1_2["ContinuedDefinition"] = {"change": {"ins"}}
 ATTRIBUTES_1_2["Heading"]["type"] = {"transitional"}
+
+# The C-241/C-291/C-320 retained failures motivate these independently versioned
+# additions. The former profiles' vocabulary and output remain unchanged.
+CHILDREN_1_3 = {name: set(children) for name, children in CHILDREN_1_2.items()}
+CHILDREN_1_3["Paragraph"].update({"MarginalNote", "AmendedText"})
+CHILDREN_1_3["MarginalNote"].add("DefinedTermEn")
+CHILDREN_1_3["DefinedTermEn"].add("Ins")
+CHILDREN_1_3["DefinitionRef"].add("Ins")
+ATTRIBUTES_1_3 = {
+    name: {key: None if values is None else set(values) for key, values in attrs.items()}
+    for name, attrs in ATTRIBUTES_1_2.items()
+}
+ATTRIBUTES_1_3["XRefExternal"]["reference-type"].add("standard")
 
 EMBEDDED_ENACTING_FORMULAS = frozenset({
     "Now, therefore, Her Majesty, by and with the advice and consent of the Senate "
@@ -410,9 +423,10 @@ def _continued_definition_targets(root: Element) -> dict[int, Element]:
 def _validate_structure(root: Element, extraction_version: str) -> tuple[set[int], dict[int, Element]]:
     if root.tag != "Bill" or [child.tag for child in root] != ["Identification", "Introduction", "Body"]:
         _fail("unsupported root or top-level structure")
-    children = {"1.0": CHILDREN, "1.1": CHILDREN_1_1, "1.2": CHILDREN_1_2}[extraction_version]
+    children = {"1.0": CHILDREN, "1.1": CHILDREN_1_1, "1.2": CHILDREN_1_2,
+                "1.3": CHILDREN_1_3}[extraction_version]
     allowed_attributes = {"1.0": ATTRIBUTES, "1.1": ATTRIBUTES_1_1,
-                          "1.2": ATTRIBUTES_1_2}[extraction_version]
+                          "1.2": ATTRIBUTES_1_2, "1.3": ATTRIBUTES_1_3}[extraction_version]
     empty_markers = set() if extraction_version == "1.0" else _empty_preamble_markers(root)
     parents = {id(child): node for node in root.iter() for child in node}
     for node in root.iter():
@@ -431,16 +445,27 @@ def _validate_structure(root: Element, extraction_version: str) -> tuple[set[int
                 _fail("unsupported metadata date-time format")
         if any(child.tag not in children[node.tag] for child in node):
             _fail("unsupported parent-child structure; extraction stopped to avoid losing content")
-        if extraction_version in {"1.1", "1.2"}:
+        if extraction_version in {"1.1", "1.2", "1.3"}:
             if node.tag == "Heading" and "level" not in node.attrib:
                 _fail("heading level is required by this extraction profile")
             if node.tag in BLOCK_LEAVES and STRUCTURE_MARKER_PREFIX in _text(node):
                 _fail("source text collides with reserved structural context markers")
             if node.tag in {"Paragraph", "Subparagraph"}:
                 tags = [child.tag for child in node]
-                if tags[:2] != ["Label", "Text"] or any(tag != "Subparagraph" for tag in tags[2:]):
+                if extraction_version == "1.3" and node.tag == "Paragraph":
+                    # A marginal note heads this paragraph, never a later child.
+                    # The replacement is confined to one trailing amendment
+                    # container; do not mix it with sibling subparagraphs.
+                    if tags[:1] == ["MarginalNote"]:
+                        tags = tags[1:]
+                    suffix = tags[2:]
+                    valid_suffix = (all(tag == "Subparagraph" for tag in suffix)
+                                    or suffix == ["AmendedText"])
+                    if tags[:2] != ["Label", "Text"] or not valid_suffix:
+                        _fail("unsupported paragraph marginal note, label, text, or amendment order")
+                elif tags[:2] != ["Label", "Text"] or any(tag != "Subparagraph" for tag in tags[2:]):
                     _fail("unsupported paragraph label, text, or subparagraph order")
-        if extraction_version == "1.2":
+        if extraction_version in {"1.2", "1.3"}:
             tags = [child.tag for child in node]
             if node.tag == "Clause" and tags != ["Label", "Text"]:
                 _fail("unsupported clause label or text order")
@@ -458,6 +483,11 @@ def _validate_structure(root: Element, extraction_version: str) -> tuple[set[int
             if (node.tag == "Heading" and "type" in node.attrib
                     and (parents[id(node)].tag != "Body" or node.attrib.get("level") != "1")):
                 _fail("unsupported transitional heading in this parent structure")
+        if extraction_version == "1.3":
+            if node.tag in {"DefinedTermEn", "DefinitionRef", "Ins", "XRefExternal"} and not _text(node).strip():
+                _fail("empty term, insertion, or external-reference annotation")
+            if node.tag == "XRefExternal" and "reference-type" not in node.attrib:
+                _fail("external-reference type is required by this extraction profile")
         if (node.tag == "Heading" and node.attrib.get("level") == "3"
                 and parents[id(node)].tag != "AmendedText"):
             _fail("unsupported heading level in this parent structure")
@@ -487,7 +517,7 @@ def _validate_structure(root: Element, extraction_version: str) -> tuple[set[int
         _optional(introduction, tag)
     if not any(child.tag == "Section" for child in _one(root, "Body")):
         _fail("no substantive bill sections found")
-    continuations = _continued_definition_targets(root) if extraction_version == "1.2" else {}
+    continuations = _continued_definition_targets(root) if extraction_version in {"1.2", "1.3"} else {}
     return empty_markers, continuations
 
 
@@ -520,7 +550,7 @@ def parse_bill_xml(
 
     Returned offsets are Python Unicode code points. Each segment preserves its
     logical XML source text exactly, or is explicitly labeled generated structure
-    in profiles 1.1/1.2. The canonical text joins segments with two LF characters and
+    in profiles 1.1/1.2/1.3. The canonical text joins segments with two LF characters and
     adds a final LF. XML's standard entity and line-ending processing occurs
     before source strings are recorded. Profile 1.0 remains available for exact
     historical reconstruction; mixed profiles must not form a comparison pair.
@@ -623,31 +653,98 @@ def parse_bill_xml(
             generated=True, source_xml_path=paths[id(node)], structure_role=role, **relation,
         )
 
+    def attribute_text(attributes: dict[str, str]) -> str:
+        # Attribute names and values have already passed the finite vocabulary
+        # checks. The namespace spelling is fixed, not taken from source syntax.
+        return " ".join(f"{'xml:lang' if key == XML_LANG else key}={value}"
+                        for key, value in sorted(attributes.items()))
+
+    def block_attributes(node: Element) -> None:
+        if not node.attrib:
+            return
+        attributes = dict(sorted(node.attrib.items()))
+        append_value(
+            f"{STRUCTURE_MARKER_PREFIX} attributes {node.tag} {attribute_text(attributes)}]]",
+            f"{paths[id(node)]}/@structure[block_attributes]", "structure",
+            generated=True, source_xml_path=paths[id(node)],
+            structure_role="block_attributes", annotation_attributes=attributes,
+        )
+
+    def inline_annotations(block: Element) -> None:
+        """Retain inline roles without inserting characters into source wording.
+
+        One source segment is still the complete decoded block. The following
+        generated records describe each inline element in preorder using a
+        block-local ordinal, its parent's ordinal (0 means the source block),
+        and a half-open code-point span relative to that block. Traversal reads
+        each text/tail once; no repeated subtree concatenation or range search
+        is used. Equal words, repeated occurrences and nested insertion spans
+        therefore cannot make the association ambiguous.
+        """
+        entries: list[dict[str, Any]] = []
+        position = len(block.text or "")
+
+        def visit(node: Element, parent_ordinal: int) -> None:
+            nonlocal position
+            ordinal = len(entries) + 1
+            entry = {"node": node, "ordinal": ordinal, "parent": parent_ordinal,
+                     "start": position, "end": None}
+            entries.append(entry)
+            position += len(node.text or "")
+            for child in node:
+                visit(child, ordinal)
+                position += len(child.tail or "")
+            entry["end"] = position
+
+        for child in block:
+            visit(child, 0)
+            position += len(child.tail or "")
+        for entry in entries:
+            node = entry["node"]
+            attributes = dict(sorted(node.attrib.items()))
+            label = (f"inline {entry['ordinal']} {node.tag} parent={entry['parent']} "
+                     f"chars={entry['start']}:{entry['end']}")
+            if attributes:
+                label += " " + attribute_text(attributes)
+            append_value(
+                f"{STRUCTURE_MARKER_PREFIX} {label}]]",
+                f"{paths[id(node)]}/@structure[inline_annotation]", "structure",
+                generated=True, source_xml_path=paths[id(node)],
+                structure_role="inline_annotation", source_block_xml_path=paths[id(block)],
+                inline_tag=node.tag, inline_ordinal=entry["ordinal"],
+                inline_parent_ordinal=entry["parent"], source_start=entry["start"],
+                source_end=entry["end"], annotation_attributes=attributes,
+            )
+
     def render(node: Element) -> None:
         if id(node) in empty_markers:
             return
         # The complete rendered block tree must be visible to the analyst.
         # Merely marking selected new containers permits unmarked parentage or
         # source-block-role changes to collapse to identical input text.
-        if extraction_version in {"1.1", "1.2"}:
+        if extraction_version in {"1.1", "1.2", "1.3"}:
             structure(node, "begin")
             if node.tag == "Heading":
                 structure(node, "heading_level")
             if id(node) in continuations:
                 structure(node, "definition_continuation")
+            if extraction_version == "1.3":
+                block_attributes(node)
         if node.tag in BLOCK_LEAVES:
             append_value(_text(node), paths[id(node)], BLOCK_LEAVES[node.tag])
+            if extraction_version == "1.3":
+                inline_annotations(node)
         else:
             for child in node:
                 render(child)
-        if extraction_version in {"1.1", "1.2"}:
+        if extraction_version in {"1.1", "1.2", "1.3"}:
             structure(node, "end")
 
-    if extraction_version in {"1.1", "1.2"}:
+    if extraction_version in {"1.1", "1.2", "1.3"}:
         structure(root, "begin")
         structure(identity, "begin")
     render(_one(identity, "LongTitle"))
-    if extraction_version in {"1.1", "1.2"}:
+    if extraction_version in {"1.1", "1.2", "1.3"}:
         structure(identity, "end")
     included = ["Identification/LongTitle"]
     omitted = [
@@ -661,7 +758,7 @@ def parse_bill_xml(
         "element_count": 1,
     } for node in root.iter() if id(node) in empty_markers)
     introduction = _one(root, "Introduction")
-    if extraction_version in {"1.1", "1.2"}:
+    if extraction_version in {"1.1", "1.2", "1.3"}:
         structure(introduction, "begin")
     for child in introduction:
         if child.tag == "TableOfProvisions":
@@ -671,12 +768,12 @@ def parse_bill_xml(
         else:
             included.append("Introduction/" + child.tag)
             render(child)
-    if extraction_version in {"1.1", "1.2"}:
+    if extraction_version in {"1.1", "1.2", "1.3"}:
         structure(introduction, "end")
     body = _one(root, "Body")
     included.append("Body")
     render(body)
-    if extraction_version in {"1.1", "1.2"}:
+    if extraction_version in {"1.1", "1.2", "1.3"}:
         structure(root, "end")
     text = "\n\n".join(segment["text"] for segment in segments) + "\n"
     if len(text) > MAX_TEXT_CHARS:
@@ -688,12 +785,15 @@ def parse_bill_xml(
         "schedules": 0, "page_breaks": sum(n.tag == "PageBreak" for n in root.iter()),
         "canonical_text_chars": len(text),
     }
-    if extraction_version in {"1.1", "1.2"}:
+    if extraction_version in {"1.1", "1.2", "1.3"}:
         counts["empty_preamble_markers"] = len(empty_markers)
         counts["generated_structure_segments"] = sum(s["kind"] == "structure" for s in segments)
-    if extraction_version == "1.2":
+    if extraction_version in {"1.2", "1.3"}:
         counts["clauses"] = body_tags["Clause"]
         counts["continued_definitions"] = len(continuations)
+    if extraction_version == "1.3":
+        counts["inline_annotations"] = sum(s.get("structure_role") == "inline_annotation" for s in segments)
+        counts["block_attribute_annotations"] = sum(s.get("structure_role") == "block_attributes" for s in segments)
     return {
         "document": {
             "parliament": parliament, "session": session, "bill_number": bill_number,
@@ -716,7 +816,9 @@ def parse_bill_xml(
                 if extraction_version == "1.0" else
                 "Exact logical XML source-text segments plus explicitly labeled, parser-generated XML structure segments for the rendered block tree, source-block roles and Heading levels; markers are structural context, not legislative wording. This does not reproduce page formatting or omitted metadata/navigation. Inline adjacency is preserved; segments are joined by two LF characters plus one final LF."
                 + (" ContinuedDefinition relation markers bind the observed continuation to its immediately preceding Definition; target XML paths are recorded separately from visible wording."
-                   if extraction_version == "1.2" else "")
+                   if extraction_version in {"1.2", "1.3"} else "")
+                + (" Inline annotations follow each unchanged source block and retain element roles, block-local ordinals/parent ordinals, half-open decoded-code-point spans and supported attributes; ordinal 0 denotes the source block. Rendered block attributes are separately generated context. Annotation spans are relative to the source block, not canonical document offsets, and markers do not classify legal effect."
+                   if extraction_version == "1.3" else "")
             ),
             "limitations": [
                 "Only the documented observed English House bill XML vocabulary is supported.",

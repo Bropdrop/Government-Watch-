@@ -121,6 +121,37 @@ fresh source-first review, reproducible replay and exact-head CI before merge.
 No model API spending or deployment. No new evaluation source has been fetched
 at this selection checkpoint.
 
+#### Development checkpoint
+
+[Draft PR #6](https://github.com/Bropdrop/Government-Watch-/pull/6) tracks this
+milestone. Selection is committed at
+`d0c2c390d0ce40d85eb065d6a262933b5706ea76`. A separate assistant inventoried all
+six development XMLs and six HTMLs before seeing outputs. The inventory covers
+951 elements, 719 direct text/tail slots and 149 attributes, and is sealed at
+`9be175568d131b06b591d54778d5000db300cae6` before output review.
+
+The new profile reconstructs all **3/3 development pairs** in an exploratory
+offline run; profile 1.2 still rejects all three. Version 0.6.0a1 preserves
+contiguous exact wording and adds explicit inline annotation spans/parentage,
+reference types and rendered block attributes. The first integrated run passed
+**298 tests**. New source-retention and security reviews are still in progress;
+this is not the final frozen benchmark or a fresh-source coverage result.
+
+The preserved-history wrapper checks **535 unchanged files**, replays the prior
+profile 1.2 run at the merged baseline and reconstructs all **13** historical
+extraction bundles using current code. The original scores remain unchanged.
+
+C-318 now has separately retained official status/availability evidence. Its
+fresh 302 points to Parliament's error route; no redirect was followed. The
+official LEGISinfo record lists only First Reading and marks third reading
+incomplete, with the third-reading order discharged April 30, 2024. This supports
+unavailability on the inspected surfaces; it does not alter the earlier failure.
+
+Focused review also reproduced two pre-freeze record-consistency gaps: failed
+requests lacked attempt timestamps, and a fresh source manifest could claim
+zero requests despite retaining documents. Fixes add attempt-time bounds and
+explicit request accounting; separate before/after replay is being completed.
+
 ### Preserved milestone 5 checkpoint
 
 Working branch: `feat/xml-coverage-profile-1-2`. The protected runtime is frozen
