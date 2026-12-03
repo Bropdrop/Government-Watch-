@@ -99,7 +99,7 @@ verifies them and current code reconstructs all five prior 1.1 bundles.
 
 ## Current checkpoint
 
-### Milestone 6 in progress: extraction profile 1.3
+### Milestone 6: extraction profile 1.3, version 0.6.0a1
 
 The continuation starts from verified `main`
 `e9c19efec10aff0d03888ab35b5dc976cc0ee1f6` (PR #5 merged). The prior submitted
@@ -109,13 +109,14 @@ head passed 268 tests on Python 3.11–3.13. Working branch:
 The [new protocol](../benchmarks/extraction-1.3-2026-12-02/PROTOCOL.md) and
 [selection](../benchmarks/extraction-1.3-2026-12-02/selection.json) fix three
 development failures (C-241, C-291, C-320) and six new first-to-third pairs
-(C-219, C-223, C-242, C-277, C-282, C-323) before their retrieval or inspection.
+(C-219, C-223, C-242, C-277, C-282, C-323). The six fresh selections were fixed
+before their retrieval or inspection; the development sources were already retained.
 The development task covers marginal-note placement, defined-term insertion
 annotations, external-reference values and nested amendment scope. C-318
 availability is investigated separately. All previous sources and scores remain
 unchanged; both earlier fresh evaluations stay at 2/6.
 
-Current gates: development implementation, separate source-first retention and
+The milestone gates are development implementation, separate source-first retention and
 focused security review, committed runtime/freeze, fresh retrieval/evaluation,
 fresh source-first review, reproducible replay and exact-head CI before merge.
 No model API spending or deployment. No new evaluation source has been fetched
@@ -230,10 +231,35 @@ selections and eighteen profile outcomes. The offline verifier passes **28
 source files and seven successful bundles**, with zero network/model calls.
 Both old six-pair scores remain 2/6. Protected code is unchanged from the freeze.
 
-Fresh output retention review and its final CI gate are still being completed.
-No fresh source has an amendment under a conditional ancestor, so that scope
-feature has no fresh opportunity in this run; development/control evidence
-must not be described as fresh qualification of it.
+#### Completed fresh retention and final integration
+
+The separate fresh reviewer completed **4,396 source-bound checks with zero
+failures**, reproducing its JSON/Markdown reports byte-for-byte. C-242 and
+C-282 pass; the other four selections retain null retention scores. The review
+checks **100 exact reading blocks, 176 structural nodes, 28 inline annotations,
+509 canonical segments, 20 marginal notes, eight heading scopes and six
+amendment containers** across the four successful source versions. It
+explicitly separates 146 canonical non-whitespace source occurrences from
+46 archived metadata occurrences and finds no unexplained wording omission.
+The sealed inventory and source notes remain unchanged. The final review hash
+is `b346f6641e273f28b5633bb994dd12191da755d6d8d9ad77b3cde127fc5a2b5e`.
+
+The complete fresh pairs provide zero examples of conditional amendment
+ancestry, nested inline wrappers, paragraph marginal notes, defined-term
+annotations, `Ins` elements or `SectionPiece` blocks. Development/control
+evidence must not be described as fresh qualification of those features.
+
+The new [results report](../benchmarks/extraction-1.3-2026-12-02/RESULTS.md)
+and [validation record](VALIDATION.md) collect the completed observations.
+The final workflow includes the independent fresh review as a read-only gate:
+`python benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation_review.py verify-review`.
+Outcome checkpoint `58e678c310a09703e67396bc0135262c717a651d` passed
+[CI 47015379202](https://github.com/Bropdrop/Government-Watch-/actions/runs/47015379202)
+on Python 3.11–3.13. Subsequent branch and merge checks are recorded through
+[PR #6](https://github.com/Bropdrop/Government-Watch-/pull/6). Merge requires all
+gates at the final branch commit and preserves selection/freeze ancestry.
+No protected runtime changed after evaluation; no model API spending or
+deployment occurred.
 
 ### Preserved milestone 5 checkpoint
 
@@ -285,17 +311,24 @@ Replay the review without writes using
 | `9afcb41f8cf1789aa986c55b88052c159f239845` | Profile 1.2 execution freeze committed before six new-source retrieval attempts. |
 | `2549f27d1b45cddbc50eee0378772300b9696b8a` | All ten profile 1.2 comparison outcomes and 38 retained source files. |
 | `7f8bd36733f6fd5c57cb6591b5f2c871d1905c79` | Fresh evaluation source inventory sealed before output review. |
+| `e9c19efec10aff0d03888ab35b5dc976cc0ee1f6` | Merged profile 1.2 milestone; profile 1.3 baseline. |
+| `d0c2c390d0ce40d85eb065d6a262933b5706ea76` | Fixed three development and six fresh profile 1.3 selections before retrieval. |
+| `9be175568d131b06b591d54778d5000db300cae6` | Profile 1.3 development source inventory sealed before output review. |
+| `6c6a3ebb91905bcb731117953cfff2d5b6a03a68` | Frozen profile 1.3 runtime and runners after bounded security repairs. |
+| `1f526941beb16be838c281827e0bd6759a3c45cd` | Execution freeze committed before fresh retrieval. |
+| `26d1f6203a4bdb5370d9bcfe9396d84678158fa5` | All fresh available sources inventoried before extraction-output access. |
+| `58e678c310a09703e67396bc0135262c717a651d` | All nine profile 1.3 comparison outcomes retained, with unchanged prior scores. |
 
 Later documentation/report checkpoints are recorded in Git history.
 
 ## Next
 
-1. Use the [read-only failure diagnosis](../benchmarks/extraction-1.2-2026-12-02/FAILURE_DIAGNOSIS.md)
-   to scope marginal-note/defined-term nesting, external-reference values and
-   paragraph amendment support. Investigate C-318 availability separately.
-   Follow development with another fixed list and committed execution before
-   new source retrieval. Preserve both six-pair 2/6 results unchanged; recovery
-   of known failures stays separate from any claim about new sources.
+1. Investigate C-219, C-223, C-277 and C-323 publication availability separately.
+   Define any metadata-based selection policy before retrieving new bill
+   contents, then commit another fixed selection and execution freeze.
+   Preserve all three six-pair 2/6 results and every failed selection. New forms
+   without fresh complete-source examples need separate future qualification;
+   development recovery stays separate from new-source coverage.
 2. Independent human reference annotations and a production-model run with an
    explicit model and bounded budget. No model API requests or credits were used
    during this build; assistant-mediated results are labeled separately.

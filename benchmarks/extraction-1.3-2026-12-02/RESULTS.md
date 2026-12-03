@@ -12,8 +12,8 @@ demonstrates no coverage improvement over profile 1.2.
 The [summary](summary.json), [run record](run.json), [selection](selection.json)
 and [protocol](PROTOCOL.md) retain the full accounting. No model API calls,
 deployment or new legislative findings were generated. This report measures
-extraction availability and source consistency, with the fresh retention review
-explicitly pending below.
+extraction availability and source consistency. Separate development and fresh
+source-first retention reviews are complete within the scopes below.
 
 ## Coverage and denominator
 
@@ -143,24 +143,44 @@ reviewer's semantic projection checks, not ten additional production attacks.
 This remains procedurally separate assistant review, without independent human
 or legal qualification.
 
-### Pending: final fresh-output retention review
+### Completed fresh-output retention review
 
-**The source inventory is sealed; final fresh-output retention review is pending
-at this report checkpoint. No fresh retention pass is claimed here.** Replace
-this subsection with the completed, artifact-bound review and its replay result
-before milestone acceptance.
+The [independent fresh review](retention_review/evaluation-review.md) passes
+**4,396 source-bound checks with zero failures** and reproduces its JSON and
+Markdown reports byte-for-byte. It derives expectations from the sealed source
+inventory using only standard-library logic, without production parser imports.
 
 The [fresh source inventory](retention_review/evaluation-source-notes.md)
 covers all eight retained XMLs and eight HTML files, including incomplete pairs:
 **1,388 XML elements, 1,106 direct text/tail slots and 218 attributes**. Successful
-pair retention can be scored only for C-242 and C-282; the four unavailable pairs
-must remain null/unscored.
+pair retention passes for C-242 and C-282; the four unavailable pairs remain
+null/unscored. No first reading alone is treated as a successful pair.
+
+| Reviewed fresh evidence, across four source versions | Count |
+| --- | ---: |
+| Exact canonical reading blocks | 100/100 |
+| Structural block elements with full ancestry | 176/176 |
+| Inline annotations with correct ownership, roles and spans | 28/28 |
+| Canonical segments with checked offsets and hashes | 509/509 |
+| Marginal notes / heading scopes / amendment containers | 20 / 8 / 6 |
+| Unexplained non-whitespace omissions | 0 |
+
+The review distinguishes **146** non-whitespace source occurrences retained
+exactly in canonical text from **46** metadata occurrences retained only in raw
+XML. Of 63 source attributes, 33 appear in canonical annotations and 30 belong
+to archived metadata/root identity. Archive recoverability is not counted as
+canonical retention. C-242's discovery title and publication long title retain
+their separate provenance, and C-282's stable operative wording retains
+distinct source annotations and surrounding structure.
 
 The inventoried cohort contains **no amendment container under a conditional
 ancestor**. C-242 has conditional wording in a section without such a container.
 Consequently this evaluation supplies no fresh source opportunity to qualify
-conditional amendment-container scope. Partial-source inventories also cannot
-qualify complex forms as successfully extracted pairs.
+conditional amendment-container scope. The complete pairs also have no nested
+inline wrappers, paragraph marginal notes, defined-term annotations, `Ins`
+elements or `SectionPiece` blocks. Partial-source inventories cannot qualify
+these complex forms as successfully extracted pairs. All such zero-opportunity
+features remain explicitly unexercised in the fresh retention review.
 
 ## Bounded security findings
 
@@ -212,22 +232,30 @@ bundles are three development bundles plus two fresh pairs under both profiles;
 they are not seven independent source-pair successes.
 
 The preserved-history wrapper checks **535 unchanged files** and reconstructs
-**13 saved historical bundles**, while replaying earlier benchmarks and their
-bound security records at preserved code revisions. Both previous fresh
-evaluation scores remain **2/6**, as do the original analysis-pilot records.
+**13 saved historical bundles**, while replaying the profile 1.2 benchmark and
+its bound security record at the preserved baseline. A separate historical
+wrapper replays profile 1.1 at its original revision. Both previous fresh
+evaluation scores remain **2/6**. The original analysis-pilot records also
+remain unchanged.
 
 ```sh
 python -m unittest discover -s tests -v
 python scripts/verify_extraction_v13.py
 python scripts/verify_preserved_extraction.py
+python scripts/verify_historical_extraction.py
+python benchmarks/extraction-1.3-2026-12-02/retention_review/verify_retention.py --mutation-checks
+python benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation_review.py verify-review
 python benchmarks/extraction-1.3-2026-12-02/security_review/reproduce_v13_security.py
 python benchmarks/extraction-1.3-2026-12-02/availability_c318/verify_diagnostic.py
 ```
 
 Replay uses complete local Git history and retained bytes, without network or
 model calls. The source-retention reports provide their separate replay
-procedures. Final acceptance also requires completed fresh retention and
-commit-specific Python 3.11–3.13 CI before merge; local success or workflow
+procedures. Python 3.11–3.13 CI passed at both the frozen runtime and retained
+outcome checkpoints. The completed fresh review is included in subsequent CI;
+final branch and merge checks are linked from
+[PR #6](https://github.com/Bropdrop/Government-Watch-/pull/6). Acceptance requires
+all gates at the final branch commit before merge. Local success or workflow
 configuration alone does not establish remote success.
 
 This remains a developer alpha. Semantic precision/recall, independent human

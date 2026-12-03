@@ -65,3 +65,5 @@ jobs:
         run: python benchmarks/extraction-1.3-2026-12-02/retention_review/verify_retention.py --mutation-checks
       - name: Reproduce the sealed fresh source inventory before output assessment
         run: python benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation_review.py verify-inventory
+      - name: Reproduce the independent fresh source-to-output retention review
+        run: python benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation_review.py verify-review

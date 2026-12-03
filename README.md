@@ -75,10 +75,14 @@ The separate source-first development review passes **400 exact text blocks,
 and 104 projected attributes**. Publication metadata retained only in verified
 raw XML is explicitly accounted for. The final frozen artifacts have their own
 [retention binding](benchmarks/extraction-1.3-2026-12-02/retention_review/development-final-review.md),
-separate from the preserved exploratory review. Fresh evaluation retention is
-being completed against its separately sealed source inventory. The fresh
-source set has no amendment under a conditional ancestor, so it cannot
-independently exercise that new scope feature.
+separate from the preserved exploratory review. The separately sealed
+[fresh retention review](benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation-review.md)
+passes **100 exact reading blocks, 176 structural nodes, 28 inline annotations
+and 509 canonical segments** in the two complete pairs, with no unexplained
+wording omissions. The four incomplete pairs retain null retention scores.
+The complete fresh pairs contain no conditional amendment ancestor, nested
+inline wrapper, paragraph marginal note, defined-term annotation, `Ins` element
+or `SectionPiece` block; they do not independently qualify those features.
 
 The [bounded security review](benchmarks/extraction-1.3-2026-12-02/security_review/README.md)
 passes 38 parser controls, 12 harness before/after controls and two import-origin
@@ -97,6 +101,7 @@ python scripts/verify_extraction_v13.py
 python scripts/verify_preserved_extraction.py
 python scripts/verify_historical_extraction.py
 python benchmarks/extraction-1.3-2026-12-02/retention_review/verify_retention.py --mutation-checks
+python benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation_review.py verify-review
 python benchmarks/extraction-1.3-2026-12-02/security_review/reproduce_v13_security.py
 python benchmarks/extraction-1.3-2026-12-02/availability_c318/verify_diagnostic.py
 ```
@@ -112,7 +117,7 @@ legal accuracy.
 
 ### Preserved profile 1.2 extraction benchmark
 
-The [new extraction report](benchmarks/extraction-1.2-2026-12-02/RESULTS.md)
+The [preserved profile 1.2 report](benchmarks/extraction-1.2-2026-12-02/RESULTS.md)
 compares profiles 1.1 and 1.2 on identical retained sources. Development recovery
 and newly selected evaluation pairs are counted separately:
 
@@ -184,7 +189,7 @@ check consistency; they do not authenticate clocks or publisher signatures.
 The [earlier extraction report](benchmarks/extraction-2026-12-02/RESULTS.md)
 remains unchanged: profile 1.1 recovered its three development pairs and
 reconstructed **2/6** additional pairs, C-244 and C-284. Its four rejections
-became this milestone's development inputs. The original sources, outcomes and
+became the profile 1.2 milestone's development inputs. The original sources, outcomes and
 three runners remain byte-identical. The historical wrapper checks 129 retained
 files, replays the frozen earlier revision and reconstructs all five saved 1.1
 bundles with current code. Recovery in the new corpus never rewrites the old
@@ -420,10 +425,11 @@ The 312 offline tests pass locally and cover contracts, evidence, provider mocks
 official-source acquisition, XML extraction, manual evaluation, benchmark
 accounting and adversarial code boundaries. The new extraction verifier replays
 all nine selected pairs and eighteen profile outcomes, checks 28 retained source
-files and reconstructs seven successful bundles. The runtime checkpoint passed
-CI on Python 3.11–3.13; final integration also requires the new extraction and
-source-retention gates. Remote CI must be checked at the actual commit;
-local verification and configuration are not a remote CI result. See
+files and reconstructs seven successful bundles. The runtime and retained-outcome
+checkpoints passed CI on Python 3.11–3.13. The workflow includes the completed
+fresh source-to-output review; final branch and merge checks are linked from
+[PR #6](https://github.com/Bropdrop/Government-Watch-/pull/6). Local verification
+and configuration are distinct from remote results at each commit. See
 [validation](docs/VALIDATION.md) and [the handoff log](docs/PROGRESS.md).
 
 - Supplied pair files retain caller assertions. Supported acquisition bundles

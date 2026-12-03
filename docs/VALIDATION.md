@@ -55,10 +55,27 @@ The fresh inventory covers **all six selections, eight XMLs and eight HTMLs,
 1,388 XML elements, 1,106 direct text/tail slots and 218 attributes**. Its SHA-256
 is `e2a4316ae4929f67d0dcd295bff5ca6ca2fb6f005d3a58e8f7b91b30c1f015fb`.
 Every lexical node/text range was reproduced before output inspection. The
-fresh output review is being completed separately. The four incomplete pairs
-must remain null/unscored for pair retention. No retained fresh source has an
-amendment under a conditional ancestor; that new scope feature has zero fresh
-source opportunities and is supported by development/control evidence only.
+completed [fresh review](../benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation-review.md)
+passes **4,396 source-bound checks** with zero failures. Across the four
+successful source versions it verifies **100 exact reading blocks, 176
+structural nodes, 28 inline annotations and 509 canonical segments**. All 20
+marginal notes, eight heading scopes and six amendment containers preserve
+their ownership and full ancestry. The four incomplete pairs retain null
+retention scores; their partial sources contribute no positive pair result.
+
+The review distinguishes 146 non-whitespace occurrences retained exactly in
+canonical text from 46 identification-metadata occurrences retained only in
+the archived XML. It likewise accounts for 33 canonically annotated attributes
+and 30 metadata/root attributes retained in the archive. No unexplained
+non-whitespace omission was found. Every inspected version preserves its XML
+long title and separate HTML discovery title provenance.
+
+The complete fresh pairs contain no conditional amendment ancestor, nested
+inline wrapper, paragraph marginal note, defined-term annotation, `Ins` element
+or `SectionPiece` block. Those features have zero opportunities in the reviewed
+outputs and remain supported by development/control evidence only. More
+complex retained first readings do not qualify a pair whose later source is
+unavailable.
 
 These are procedurally separate assistant reviews, not independent human,
 legal or production-model qualification. Raw archival recoverability and
@@ -110,10 +127,14 @@ run the source-hash-bound old security record on new source code; the pinned
 wrapper corrected that integration without changing any historical evidence.
 
 [Runtime CI 47013997746](https://github.com/Bropdrop/Government-Watch-/actions/runs/47013997746)
-passed on Python 3.11–3.13 at the exact frozen runtime. Final branch and merge
-checks are recorded through [PR #6](https://github.com/Bropdrop/Government-Watch-/pull/6)
-and its linked Actions runs. Local checks or workflow configuration alone do
-not establish a passing remote result at another commit.
+passed on Python 3.11–3.13 at the exact frozen runtime.
+[Outcome CI 47015379202](https://github.com/Bropdrop/Government-Watch-/actions/runs/47015379202)
+also passed at `58e678c310a09703e67396bc0135262c717a651d`. The completed fresh
+output-review gate is included in subsequent workflow runs. Final branch and
+merge checks are recorded through
+[PR #6](https://github.com/Bropdrop/Government-Watch-/pull/6) and its linked
+Actions runs. Local checks or workflow configuration alone do not establish
+a passing remote result at another commit.
 
 ```sh
 python -m unittest discover -s tests -v
@@ -121,6 +142,7 @@ python scripts/verify_extraction_v13.py
 python scripts/verify_preserved_extraction.py
 python scripts/verify_historical_extraction.py
 python benchmarks/extraction-1.3-2026-12-02/retention_review/verify_retention.py --mutation-checks
+python benchmarks/extraction-1.3-2026-12-02/retention_review/evaluation_review.py verify-review
 python benchmarks/extraction-1.3-2026-12-02/security_review/reproduce_v13_security.py
 python benchmarks/extraction-1.3-2026-12-02/availability_c318/verify_diagnostic.py
 ```
